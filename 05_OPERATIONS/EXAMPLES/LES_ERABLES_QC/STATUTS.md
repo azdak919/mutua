@@ -3,7 +3,7 @@
 **Juridiction :** Canada > Québec (CA/QC)
 **Loi applicable :** Loi sur les coopératives (RLRQ, c. C-67.2), Titre II.1 (art. 226.1+)
 **Version COOP-OS :** 1.0-beta_CA-QC
-**Basé sur :** [`03_JURISDICTIONS/CA/QC/STATUTS_TYPE.md`](../../03_JURISDICTIONS/CA/QC/STATUTS_TYPE.md)
+**Basé sur :** [`06_RELEASES/v1.0-beta_CA-QC.md`](../../../06_RELEASES/v1.0-beta_CA-QC.md)
 **Statut du document :** Hypothétique — Démonstration COOP-OS
 
 > **Avertissement :** Ce document est hypothétique et produit à titre d'illustration du cadre COOP-OS. Il ne constitue pas un avis juridique et n'a pas été déposé auprès du Registraire des entreprises du Québec. Tout document équivalent destiné à un dépôt officiel doit être validé par un conseiller juridique qualifié.
@@ -86,7 +86,7 @@ Toute personne ou société — notamment les organisations communautaires, les 
 
 **Note légale :** La coopérative comporte plus de deux catégories de membres, satisfaisant à l'exigence minimale de l'article 226.1. Les membres de soutien n'ont pas droit à la ristourne. Ils peuvent être fondateurs, à condition de constituer une minorité des signataires fondateurs.
 
-**Correspondance COOP-OS :** Voir [`CONCORDANCE.md`](../../03_JURISDICTIONS/CA/QC/CONCORDANCE.md), Section 3, pour la correspondance entre les catégories de membres et les rôles COOP-OS (Contributor, Domain Maintainer, Lead Maintainer).
+**Correspondance COOP-OS :** Voir [`CONCORDANCE.md`](../../../03_JURISDICTIONS/CA/QC/CONCORDANCE.md), Section 3, pour la correspondance entre les catégories de membres et les rôles COOP-OS (Contributor, Domain Maintainer, Lead Maintainer).
 
 ---
 
@@ -243,7 +243,7 @@ Les modalités de fonctionnement de la coopérative, incluant les processus de g
 
 ## Article 14 — Cadre opérationnel
 
-La coopérative adopte le Cooperative OS (COOP-OS), version 1.0-beta_CA-QC, comme cadre opérationnel de gouvernance, dans le respect de la loi applicable et des présents statuts. En cas de conflit, la hiérarchie des normes définie dans [`CONCORDANCE.md`](../../03_JURISDICTIONS/CA/QC/CONCORDANCE.md), Section 5, s'applique.
+La coopérative adopte le Cooperative OS (COOP-OS), version 1.0-beta_CA-QC, comme cadre opérationnel de gouvernance, dans le respect de la loi applicable et des présents statuts. En cas de conflit, la hiérarchie des normes définie dans [`CONCORDANCE.md`](../../../03_JURISDICTIONS/CA/QC/CONCORDANCE.md), Section 5, s'applique.
 
 ---
 
@@ -259,4 +259,4 @@ La coopérative adopte le Cooperative OS (COOP-OS), version 1.0-beta_CA-QC, comm
 
 ---
 
-*Ce document est hypothétique et produit à titre de démonstration du Cooperative OS. Basé sur le Cooperative OS — Sous licence COSL-1.0 — Charles Tison. Document source : [`03_JURISDICTIONS/CA/QC/STATUTS_TYPE.md`](../../03_JURISDICTIONS/CA/QC/STATUTS_TYPE.md).*
+*Ce document est hypothétique et produit à titre de démonstration du Cooperative OS. Basé sur le Cooperative OS — Sous licence COSL-1.0 — Charles Tison. Document source : [`06_RELEASES/v1.0-beta_CA-QC.md`](../../../06_RELEASES/v1.0-beta_CA-QC.md).*
