@@ -32,6 +32,8 @@ COOP-OS/
 │   └── CA/
 │       └── QC/
 │           ├── .bot_state/                        🤖  (bot runtime state, JSON hashes)
+│           ├── RFC/                               🤖  (jurisdiction-local RFCs — bot-generated)
+│           │   └── README.md                      ✅
 │           ├── REFERENCE_LEGALE.md                ✅
 │           ├── CONCORDANCE.md                     ✅
 │           ├── CONCORDANCE_BOT.md                 🤖  (bot config — parseable by automation)
@@ -42,7 +44,7 @@ COOP-OS/
 │           └── REGLEMENT_REGIE_INTERNE.md         ✅
 │
 ├── 04_RFC/
-│   └── RFC_TEMPLATE.md                            ✅
+│   └── RFC_TEMPLATE.md                            ✅  (main-project RFCs only)
 │
 ├── 05_OPERATIONS/
 │   ├── MEETING_PROTOCOL.md                        🔲
@@ -58,7 +60,9 @@ COOP-OS/
 │   └── BOTS/
 │       ├── bot_utils.py                           🤖
 │       ├── concordance_bot.py                     🤖
-│       └── language_compliance_bot.py             🤖
+│       ├── language_compliance_bot.py             🤖
+│       ├── release_bot.py                         🤖
+│       └── repo_health_bot.py                     🤖  (structural health checks + RFC generation)
 │
 ├── 08_ADOPTERS/                                   ✅  (registry of COOP-OS adopting organizations)
 │   ├── README.md                                  ✅  (adopter registry index and how-to-register)
