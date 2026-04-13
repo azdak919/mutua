@@ -1,0 +1,116 @@
+# COOP-OS: Cooperative Operating System
+
+**Version:** 1.0-draft
+**Maintainer:** Charles Tison
+**License:** [COSL-1.0](./LICENSE.md) (Cooperative Operating System License)
+
+---
+
+## 1. What is COOP-OS?
+
+COOP-OS is a modular, open organizational framework for cooperative enterprises. It provides a complete governance architecture — from foundational charter to daily operations — that any cooperative can adopt, adapt, and build upon.
+
+The framework is designed to be:
+
+- **Replicable** — Any cooperative, anywhere, can implement it.
+- **Modular** — Local laws and cultural context plug into a universal core.
+- **Transparent** — Every rule, process, and decision structure is documented and auditable.
+- **Resilient** — Governance integrity is protected against drift, capture, or erosion over time.
+
+---
+
+## 2. Design Principles
+
+COOP-OS is grounded in three operational principles:
+
+- **Evidence-based decision-making** — Decisions are grounded in verifiable facts and structured reasoning, not assumptions or precedent alone. Every governance choice should be traceable to a clear rationale.
+- **Institutional neutrality** — The framework serves the organization's stated mission and the collective interest of its members. Governance structures are designed to resist capture by any individual, faction, or external influence.
+- **Deliberative process** — Critical decisions follow structured reflection periods to prevent reactive or emotionally driven outcomes. Speed is never prioritized over soundness.
+
+---
+
+## 3. Directory Structure
+
+The repository follows a modular hierarchy designed for clarity and maintainability:
+
+```text
+COOP-OS/
+├── 00_CORE/           # Foundational elements (Mission, Charter, Core Principles)
+├── 01_GOVERNANCE/     # Governance mechanics (Roles, Decision-making, Accountability)
+├── 02_LEGAL/          # Legal framework templates (Bylaws, Internal regulations)
+├── 03_JURISDICTIONS/  # Jurisdiction-specific adaptations (e.g., Quebec, EU, etc.)
+├── 04_RFC/            # Requests for Comments — proposals for system evolution
+├── 05_OPERATIONS/     # Operational templates (Meetings, Reporting, Processes)
+├── 06_RELEASES/       # Versioned stable snapshots of the System
+└── 99_ARCHIVE/        # Deprecated documents and historical records
+```
+
+---
+
+## 4. Core Protection
+
+Certain elements are considered foundational and cannot be removed from any implementation. They may be adapted to local context, but their intent must be preserved:
+
+1. **Purpose-driven mission** — The cooperative exists to serve a defined collective purpose.
+2. **Structured governance** — Decision-making follows a documented, accountable framework.
+3. **Economic accountability** — Members bear meaningful responsibility proportional to their participation.
+4. **Indivisible reserves** — A portion of surplus is allocated to reserves that cannot be distributed to individuals.
+
+See [Section 4 of the COSL-1.0](./LICENSE.md) for the full legal formulation.
+
+---
+
+## 5. How to Adopt
+
+1. **Read the Core** — Start with `00_CORE/` to understand the foundational principles.
+2. **Review Governance** — Examine `01_GOVERNANCE/` for the decision-making and accountability structures.
+3. **Localize** — Use `03_JURISDICTIONS/` to find or create an adaptation for your legal context. If your jurisdiction is not yet covered, you can contribute one (see Section 7).
+4. **Adapt Legal Documents** — Use `02_LEGAL/` as templates and adjust to comply with local cooperative law.
+5. **Implement Operations** — Deploy templates from `05_OPERATIONS/` for day-to-day management.
+6. **Attribute** — Include the required COSL-1.0 attribution in your documentation.
+
+---
+
+## 6. Versioning and Releases
+
+Stable versions of the framework are published in `06_RELEASES/` as numbered snapshots.
+
+The versioning follows a simple scheme:
+
+- **Major versions** (1.0, 2.0) — Structural changes to the core framework.
+- **Minor versions** (1.1, 1.2) — Additions, clarifications, or new jurisdiction modules.
+- **Drafts** — Working documents not yet validated by the Maintainer.
+
+---
+
+## 7. Contributing
+
+COOP-OS evolves through a structured proposal process:
+
+1. **Submit an RFC** — Create a proposal in `04_RFC/` following the provided template.
+2. **State the change clearly** — What is being modified and why.
+3. **Provide a rationale** — Ground your proposal in evidence or operational experience.
+4. **Allow review** — Proposals are reviewed by the Maintainer and, where applicable, by the community.
+
+All contributions must comply with the [COSL-1.0](./LICENSE.md) license.
+
+---
+
+## 8. Roadmap
+
+- [ ] Complete `00_CORE/` foundational documents
+- [ ] Draft initial governance mechanics in `01_GOVERNANCE/`
+- [ ] Create Quebec jurisdiction module (`03_JURISDICTIONS/QC/`)
+- [ ] Publish RFC template in `04_RFC/`
+- [ ] Release version 1.0 stable
+
+---
+
+## 9. Contact
+
+**Maintainer:** Charles Tison
+**Project:** COOP-OS — Cooperative Operating System
+
+---
+
+> *"Based on the Cooperative OS — Licensed under COSL-1.0 — Charles Tison"*
