@@ -3,12 +3,12 @@
 **Juridiction :** Canada > Québec (CA/QC)
 **Loi applicable :** Loi sur les coopératives (RLRQ, c. C-67.2)
 **Version COOP-OS :** 1.0-beta_CA-QC
-**Basé sur :** [`03_JURISDICTIONS/CA/QC/REGLEMENT_REGIE_INTERNE.md`](../../03_JURISDICTIONS/CA/QC/REGLEMENT_REGIE_INTERNE.md)
+**Basé sur :** [`06_RELEASES/v1.0-beta_CA-QC.md`](../../../06_RELEASES/v1.0-beta_CA-QC.md)
 **Statut du document :** Hypothétique — Démonstration COOP-OS
 
 > **Avertissement :** Ce document est hypothétique et produit à titre d'illustration du cadre COOP-OS. Il ne constitue pas un avis juridique et n'a pas été adopté en assemblée générale d'une coopérative existante.
 
-> **Hiérarchie :** En cas de conflit entre le présent règlement et la loi, la loi prévaut. Voir [`CONCORDANCE.md`](../../03_JURISDICTIONS/CA/QC/CONCORDANCE.md), Section 5.
+> **Hiérarchie :** En cas de conflit entre le présent règlement et la loi, la loi prévaut. Voir [`CONCORDANCE.md`](../../../03_JURISDICTIONS/CA/QC/CONCORDANCE.md), Section 5.
 
 > **Attribution :** *« Basé sur le Cooperative OS — Sous licence COSL-1.0 — Charles Tison »*
 
@@ -33,7 +33,7 @@ Dans le présent règlement, à moins que le contexte n'indique un sens différe
 - **« Assemblée »** : l'assemblée générale des membres de la Coopérative (annuelle ou extraordinaire).
 - **« COOP-OS »** : le Cooperative Operating System, cadre opérationnel de gouvernance adopté par la Coopérative, version 1.0-beta_CA-QC.
 - **« CORE »** : les principes fondamentaux du COOP-OS, définis dans le document `00_CORE/MISSION_AND_PRINCIPLES.md`.
-- **« Maintainer »** : rôle opérationnel défini par le COOP-OS. La correspondance avec les fonctions légales est établie dans le document [`CONCORDANCE.md`](../../03_JURISDICTIONS/CA/QC/CONCORDANCE.md).
+- **« Maintainer »** : rôle opérationnel défini par le COOP-OS. La correspondance avec les fonctions légales est établie dans le document [`CONCORDANCE.md`](../../../03_JURISDICTIONS/CA/QC/CONCORDANCE.md).
 - **« RFC »** : Request for Comments — proposition formelle de changement soumise au processus délibératif COOP-OS.
 
 ### 1.2 Cadre opérationnel
@@ -373,7 +373,7 @@ Le Comité CPE est chargé de :
 
 ## Article 21 — Gouvernance opérationnelle
 
-La Coopérative intègre le cadre COOP-OS comme couche opérationnelle de gouvernance, en complément des structures légales. La correspondance entre les rôles et processus COOP-OS et les structures légales est définie dans le document [`CONCORDANCE.md`](../../03_JURISDICTIONS/CA/QC/CONCORDANCE.md).
+La Coopérative intègre le cadre COOP-OS comme couche opérationnelle de gouvernance, en complément des structures légales. La correspondance entre les rôles et processus COOP-OS et les structures légales est définie dans le document [`CONCORDANCE.md`](../../../03_JURISDICTIONS/CA/QC/CONCORDANCE.md).
 
 ## Article 22 — Contribution vérifiée
 
@@ -513,4 +513,4 @@ Le présent règlement entre en vigueur à la date de son adoption par l'Assembl
 
 ---
 
-*Ce document est hypothétique et produit à titre de démonstration du Cooperative OS. Basé sur le Cooperative OS — Sous licence COSL-1.0 — Charles Tison. Document source : [`03_JURISDICTIONS/CA/QC/REGLEMENT_REGIE_INTERNE.md`](../../03_JURISDICTIONS/CA/QC/REGLEMENT_REGIE_INTERNE.md).*
+*Ce document est hypothétique et produit à titre de démonstration du Cooperative OS. Basé sur le Cooperative OS — Sous licence COSL-1.0 — Charles Tison. Document source : [`06_RELEASES/v1.0-beta_CA-QC.md`](../../../06_RELEASES/v1.0-beta_CA-QC.md).*
