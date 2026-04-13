@@ -1,12 +1,13 @@
 # COOP-OS — Repository Structure
 
-**Last updated:** 2026-04-12
+**Last updated:** 2026-04-13
 
 | Status | Meaning |
 |---|---|
 | ✅ | Completed |
 | 🔲 | To be produced |
 | 📁 | Empty directory (planned) |
+| 🤖 | Automation tooling (not governance documents) |
 
 ---
 
@@ -30,11 +31,12 @@ COOP-OS/
 ├── 03_JURISDICTIONS/
 │   └── CA/
 │       └── QC/
+│           ├── .bot_state/                        🤖  (bot runtime state, JSON hashes)
 │           ├── REFERENCE_LEGALE.md                ✅
 │           ├── CONCORDANCE.md                     ✅
-│           ├── CONCORDANCE_BOT.md                 ✅
+│           ├── CONCORDANCE_BOT.md                 🤖  (bot config — parseable by automation)
 │           ├── CONFORMITE_LINGUISTIQUE.md         ✅
-│           ├── LANGUAGE_COMPLIANCE_BOT.md         ✅
+│           ├── LANGUAGE_COMPLIANCE_BOT.md         🤖  (bot config — parseable by automation)
 │           ├── LEXIQUE.md                         ✅
 │           ├── STATUTS_TYPE.md                    ✅
 │           └── REGLEMENT_REGIE_INTERNE.md         ✅
@@ -51,8 +53,15 @@ COOP-OS/
 ├── 06_RELEASES/
 │   └── RELEASE_PROCESS.md                         🔲
 │
+├── 07_AUTOMATION/                                 🤖  (maintenance scripts — not governance docs)
+│   └── BOTS/
+│       ├── bot_utils.py                           🤖
+│       ├── concordance_bot.py                     🤖
+│       └── language_compliance_bot.py             🤖
+│
 ├── 99_ARCHIVE/                                    📁
 │
+├── AGENTS.md                                      ✅  (AI tool context — see this file first)
 ├── LICENSE.md                                     ✅
 ├── README.md                                      ✅
 └── TREE.md                                        ✅
@@ -60,7 +69,7 @@ COOP-OS/
 
 ---
 
-**Progress:** 18/23 documents completed
+**Progress:** 19/24 governance documents completed
 
 ### Documents remaining
 
