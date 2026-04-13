@@ -1,0 +1,131 @@
+# AGENTS.md — Context for AI tools and automated agents
+
+This file is intended for AI assistants (GitHub Copilot, Claude, ChatGPT, and others)
+working in or contributing to this repository.
+
+---
+
+## What COOP-OS is — and is not
+
+**COOP-OS is not a software project.**
+
+The name "Operating System" is an organizational metaphor, not a technical claim.
+COOP-OS is a **modular governance framework** — a structured set of documents,
+templates, and legal adapters that any cooperative enterprise can adopt to govern itself.
+
+Think of it as the equivalent of an OS for organizations:
+- `00_CORE/` is the kernel — the non-negotiable foundational principles.
+- `01_GOVERNANCE/` is the process scheduler — authority, roles, and decision-making.
+- `02_LEGAL/` and `03_JURISDICTIONS/` are device drivers — adapters to local legal systems.
+- `04_RFC/` is the patch system — a structured process for evolving the framework.
+- `05_OPERATIONS/` is the user space — operational templates for day-to-day management.
+- `06_RELEASES/` is the release track — versioned stable snapshots.
+- `07_AUTOMATION/` is the maintenance tooling — scripts that help keep legal references current.
+
+The **core product** is the governance documents (Markdown files). A new cooperative
+adopts COOP-OS by reading, adapting, and implementing those documents — not by running code.
+
+---
+
+## Repository structure summary
+
+```text
+COOP-OS/
+├── 00_CORE/              Foundational principles: mission, charter, core values
+├── 01_GOVERNANCE/        Governance mechanics: roles, decision process, contribution
+├── 02_LEGAL/             Jurisdiction-agnostic legal templates (bylaws, internal rules)
+├── 03_JURISDICTIONS/     Jurisdiction-specific modules (e.g. CA/QC)
+│   └── CA/QC/            Quebec module: legal concordance, bylaws, internal rules,
+│                         language compliance, lexicon, bot-parseable state files
+├── 04_RFC/               Request for Comments — proposals for framework evolution
+├── 05_OPERATIONS/        Operational document templates and toolbox
+├── 06_RELEASES/          Versioned stable snapshots of the framework
+├── 07_AUTOMATION/        Maintenance scripts — NOT part of the governance framework
+│   └── BOTS/             Python bots that monitor law changes and trigger RFCs
+├── 99_ARCHIVE/           Deprecated documents and historical records
+├── AGENTS.md             This file
+├── LICENSE.md            COSL-1.0 — Cooperative Operating System License
+├── README.md             Project overview and adoption guide
+└── TREE.md               Annotated repository map with completion status
+```
+
+---
+
+## Automation scripts — what they do and what they are not
+
+The Python scripts in `07_AUTOMATION/BOTS/` are **maintenance helpers**, not product code.
+Their sole purpose is to reduce the manual effort of tracking law changes:
+
+- **`concordance_bot.py`** — Monitors cooperative law source pages for each jurisdiction.
+  When content changes, it auto-generates an RFC draft and a GitHub issue for human review.
+- **`language_compliance_bot.py`** — Monitors language law source pages (e.g. Charte de la
+  langue française in Quebec). Also checks organization-size thresholds to flag newly
+  applicable obligations.
+- **`bot_utils.py`** — Shared utilities (fetching, hashing, RFC generation, git, GitHub API).
+
+These scripts are triggered by GitHub Actions workflows in `.github/workflows/`.
+They write state to `03_JURISDICTIONS/**/.bot_state/` (JSON hash files, committed to repo).
+
+**Do not treat these scripts as the primary output of the project.**
+The primary output is the governance framework documents.
+
+---
+
+## How law changes flow through the system
+
+```
+External law source (e.g. LégisQuébec)
+        │
+        ▼
+Automation bot detects hash change
+        │
+        ▼
+Bot generates RFC draft in 04_RFC/ + GitHub issue
+        │
+        ▼
+Domain Maintainer (Legal) reviews the change
+        │
+        ▼
+RFC deliberation (72-hour cooling-off protocol)
+        │
+        ▼
+Governance documents updated (03_JURISDICTIONS/, 02_LEGAL/, etc.)
+        │
+        ▼
+New release published in 06_RELEASES/
+```
+
+---
+
+## Key concepts for AI contributors
+
+| Concept | What it means |
+|---|---|
+| **Core** | The non-negotiable foundational layer (`00_CORE/`). Do not propose changes that weaken it. |
+| **RFC** | The only legitimate way to propose changes to the framework. Use the template in `04_RFC/`. |
+| **Jurisdiction module** | A folder under `03_JURISDICTIONS/` adapting the universal framework to a local legal system. |
+| **Concordance** | The mapping between COOP-OS concepts and local legal equivalents. |
+| **72-hour cooling-off** | Mandatory reflection period before any major decision is finalized. |
+| **Maintainer** | A role, not a person per se. Authority is earned through contribution, not assigned. |
+| **COSL-1.0** | The project's own license — cooperative-aligned, share-alike, with core protections. |
+
+---
+
+## What to do and not do when contributing
+
+**Do:**
+- Treat all Markdown files in `00_CORE/` through `06_RELEASES/` as governance documents,
+  not software documentation.
+- Follow the RFC process for any proposed structural changes.
+- Maintain the CAPS naming convention for all folders.
+- Keep legal references language-accurate (French for Quebec law, English for the framework).
+
+**Do not:**
+- Add software dependencies or infrastructure unless they serve the automation layer (`07_AUTOMATION/`).
+- Modify core principles (`00_CORE/`) without following the amendment process in the Charter.
+- Conflate the automation bots with the governance framework — they serve it, they are not it.
+- Introduce proprietary tooling that would undermine data sovereignty (see `05_OPERATIONS/TOOLBOX/`).
+
+---
+
+*This file is maintained as part of COOP-OS and governed by the [COSL-1.0](./LICENSE.md).*
