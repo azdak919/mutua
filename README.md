@@ -49,6 +49,7 @@ COOP-OS/
 ├── 05_OPERATIONS/     # Operational templates (Meetings, Reporting, Processes)
 ├── 06_RELEASES/       # Versioned stable snapshots of the System
 ├── 07_AUTOMATION/     # Maintenance scripts — monitors law changes, auto-generates RFCs
+├── 08_ADOPTERS/       # Registry of organizations that have adopted COOP-OS
 └── 99_ARCHIVE/        # Deprecated documents and historical records
 ```
 
@@ -75,6 +76,7 @@ See [Section 4 of the COSL-1.0](./LICENSE.md) for the full legal formulation.
 4. **Adapt Legal Documents** — Use `02_LEGAL/` as templates and adjust to comply with local cooperative law.
 5. **Implement Operations** — Deploy templates from `05_OPERATIONS/` for day-to-day management.
 6. **Attribute** — Include the required COSL-1.0 attribution in your documentation.
+7. **Register** — Once your adapted documents are ready, publish them in `08_ADOPTERS/` by submitting a pull request (see [`08_ADOPTERS/README.md`](./08_ADOPTERS/README.md) for instructions). This satisfies the COSL-1.0 share-alike requirement and adds your cooperative to the community registry.
 
 ---
 
@@ -105,11 +107,14 @@ All contributions must comply with the [COSL-1.0](./LICENSE.md) license.
 
 ## 8. Roadmap
 
-- [ ] Complete `00_CORE/` foundational documents
-- [ ] Draft initial governance mechanics in `01_GOVERNANCE/`
-- [ ] Create Quebec jurisdiction module (`03_JURISDICTIONS/QC/`)
-- [ ] Publish RFC template in `04_RFC/`
-- [ ] Release version 1.0 stable
+- [x] Complete `00_CORE/` foundational documents
+- [x] Draft initial governance mechanics in `01_GOVERNANCE/`
+- [x] Create Quebec jurisdiction module (`03_JURISDICTIONS/CA/QC/`)
+- [x] Publish RFC template in `04_RFC/`
+- [x] Release version 1.0-beta (CA/QC module)
+- [ ] Complete `02_LEGAL/` universal templates
+- [ ] Complete `05_OPERATIONS/` operational templates
+- [ ] Grow `08_ADOPTERS/` registry with real-world cooperative implementations
 
 ---
 

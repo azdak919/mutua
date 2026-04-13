@@ -21,6 +21,7 @@ Think of it as the equivalent of an OS for organizations:
 - `05_OPERATIONS/` is the user space — operational templates for day-to-day management.
 - `06_RELEASES/` is the release track — versioned stable snapshots.
 - `07_AUTOMATION/` is the maintenance tooling — scripts that help keep legal references current.
+- `08_ADOPTERS/` is the community registry — organizations that have adopted COOP-OS and published their adapted statutes.
 
 The **core product** is the governance documents (Markdown files). A new cooperative
 adopts COOP-OS by reading, adapting, and implementing those documents — not by running code.
@@ -42,6 +43,8 @@ COOP-OS/
 ├── 06_RELEASES/          Versioned stable snapshots of the framework
 ├── 07_AUTOMATION/        Maintenance scripts — NOT part of the governance framework
 │   └── BOTS/             Python bots that monitor law changes and trigger RFCs
+├── 08_ADOPTERS/          Registry of organizations that have adopted COOP-OS
+│   └── <SLUG_JUR>/       Each adopter has its own subfolder with completed statutes
 ├── 99_ARCHIVE/           Deprecated documents and historical records
 ├── AGENTS.md             This file
 ├── LICENSE.md            COSL-1.0 — Cooperative Operating System License
@@ -108,6 +111,7 @@ New release published in 06_RELEASES/
 | **72-hour cooling-off** | Mandatory reflection period before any major decision is finalized. |
 | **Maintainer** | A role, not a person per se. Authority is earned through contribution, not assigned. |
 | **COSL-1.0** | The project's own license — cooperative-aligned, share-alike, with core protections. |
+| **Adopter** | An organization that has implemented COOP-OS and published its adapted documents in `08_ADOPTERS/`. |
 
 ---
 
