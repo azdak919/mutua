@@ -71,7 +71,7 @@ Organizations may add any additional documents (policies, procedures, reports) i
 
 | Organisation | Juridiction | Type | Domaine | Version COOP-OS |
 |---|---|---|---|---|
-| *(aucune organisation réelle enregistrée pour l'instant)* | — | — | — | — |
+| *(no real organization registered yet — see [`05_OPERATIONS/EXAMPLES/`](../05_OPERATIONS/EXAMPLES/) for demo)* | — | — | — | — |
 
 > **Note :** L'exemple hypothétique « Coopérative de solidarité Habitat Intergénérationnel Les Érables » a été déplacé vers [`05_OPERATIONS/EXAMPLES/LES_ERABLES_QC/`](../05_OPERATIONS/EXAMPLES/LES_ERABLES_QC/) — il illustre le processus d'adoption sans représenter une organisation réelle.
 

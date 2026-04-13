@@ -1,7 +1,8 @@
 # Cooperative Operating System License (COSL-1.0)
 
-**Version 1.0 — Draft**
-**Initial Author and Maintainer: Charles Tison**
+**Version:** 1.0 — Draft
+**Maintainer:** Charles Tison
+**Last updated:** 2026-04-13
 
 ---
 

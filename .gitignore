@@ -1,7 +1,13 @@
 __pycache__/
 *.pyc
 *.pyo
+*.pyd
 .DS_Store
 desktop.ini
+Thumbs.db
 ~*
+*.swp
+*.swo
 .drive.metadata/
+.env
+
