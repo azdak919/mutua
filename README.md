@@ -31,7 +31,13 @@ COOP-OS is grounded in three operational principles:
 
 ## 3. Directory Structure
 
-The repository follows a modular hierarchy designed for clarity and maintainability:
+The repository follows a modular hierarchy designed for clarity and maintainability.
+The numbered folders (`00_` through `06_`) contain governance and organizational documents —
+the actual product. `07_AUTOMATION/` contains maintenance tooling and is clearly separated
+from the governance layer.
+
+For a detailed explanation of the project's purpose and structure — especially useful for
+AI tools and automated agents — see [`AGENTS.md`](./AGENTS.md).
 
 ```text
 COOP-OS/
@@ -42,6 +48,7 @@ COOP-OS/
 ├── 04_RFC/            # Requests for Comments — proposals for system evolution
 ├── 05_OPERATIONS/     # Operational templates (Meetings, Reporting, Processes)
 ├── 06_RELEASES/       # Versioned stable snapshots of the System
+├── 07_AUTOMATION/     # Maintenance scripts — monitors law changes, auto-generates RFCs
 └── 99_ARCHIVE/        # Deprecated documents and historical records
 ```
 
