@@ -1,6 +1,6 @@
 # COOP-OS — Repository Structure
 
-**Last updated:** 2026-04-13
+**Last updated:** 2026-04-13 (rev 2)
 
 | Status | Meaning |
 |---|---|
@@ -15,16 +15,19 @@
 COOP-OS/
 │
 ├── 00_CORE/
+│   ├── README.md                                  ✅
 │   ├── MISSION_AND_PRINCIPLES.md                  ✅
 │   └── CONSTITUTIONAL_CHARTER.md                  ✅
 │
 ├── 01_GOVERNANCE/
+│   ├── README.md                                  ✅
 │   ├── GOVERNANCE_FRAMEWORK.md                    ✅
 │   ├── DECISION_PROCESS.md                        ✅
 │   ├── ROLES.md                                   ✅
 │   └── CONTRIBUTION_GUIDELINES.md                 ✅
 │
 ├── 02_LEGAL/
+│   ├── README.md                                  ✅
 │   ├── BYLAWS_TEMPLATE.md                         🔲
 │   └── INTERNAL_RULES_TEMPLATE.md                 🔲
 │
@@ -44,19 +47,28 @@ COOP-OS/
 │           └── REGLEMENT_REGIE_INTERNE.md         ✅
 │
 ├── 04_RFC/
+│   ├── README.md                                  ✅
 │   └── RFC_TEMPLATE.md                            ✅  (main-project RFCs only)
 │
 ├── 05_OPERATIONS/
 │   ├── MEETING_PROTOCOL.md                        🔲
 │   ├── DOCUMENT_GENERATION.md                     🔲
-│   └── TOOLBOX/
-│       └── SOFTWARE_RECOMMENDATIONS.md            ✅
+│   ├── TOOLBOX/
+│   │   └── SOFTWARE_RECOMMENDATIONS.md            ✅
+│   └── EXAMPLES/
+│       ├── README.md                              ✅
+│       └── LES_ERABLES_QC/                        ✅  (demo — intergenerational housing coop, QC)
+│           ├── README.md                          ✅
+│           ├── STATUTS.md                         ✅
+│           └── REGLEMENT_REGIE_INTERNE.md         ✅
 │
 ├── 06_RELEASES/
 │   ├── RELEASE_PROCESS.md                         ✅
-│   └── v1.0-beta_CA-QC.md                         ✅
+│   ├── v1.0-beta_CA-QC.md                         ✅
+│   └── v1.1-beta_CA-QC.md                         ✅
 │
 ├── 07_AUTOMATION/                                 🤖  (maintenance scripts — not governance docs)
+│   ├── README.md                                  ✅
 │   └── BOTS/
 │       ├── bot_utils.py                           🤖
 │       ├── concordance_bot.py                     🤖
@@ -71,7 +83,8 @@ COOP-OS/
 │       ├── STATUTS.md                             ✅
 │       └── REGLEMENT_REGIE_INTERNE.md             ✅
 │
-├── 99_ARCHIVE/                                    📁
+├── 99_ARCHIVE/
+│   └── README.md                                  ✅
 │
 ├── AGENTS.md                                      ✅  (AI tool context — see this file first)
 ├── LICENSE.md                                     ✅
@@ -81,7 +94,7 @@ COOP-OS/
 
 ---
 
-**Progress:** 25/30 governance documents completed
+**Progress:** 25/30 governance documents completed (+ 6 directory READMEs added)
 
 ### Documents remaining
 
