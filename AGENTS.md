@@ -66,12 +66,18 @@ Their sole purpose is to reduce the manual effort of tracking law changes:
   langue française in Quebec). Also checks organization-size thresholds to flag newly
   applicable obligations. RFCs go to the **jurisdiction-local `RFC/` folder**.
 - **`repo_health_bot.py`** — Scans the repository for structural issues: broken internal
-  Markdown links, missing required jurisdiction files, missing RFC subdirectories, and
-  RFC template availability. When issues are found, it generates an RFC in **`04_RFC/`**
-  (main-project RFC) and opens a GitHub issue. Inspired by copyleft link-checking tools
-  (GPL v2 spirit). Runs weekly via `repo-health-bot.yml`.
+  Markdown links, missing required jurisdiction files, missing RFC subdirectories,
+  missing `REF/BLUEPRINT.json`, and RFC template availability. When issues are found,
+  it generates an RFC in **`04_RFC/`** (main-project RFC) and opens a GitHub issue.
+  Inspired by copyleft link-checking tools (GPL v2 spirit). Runs weekly via
+  `repo-health-bot.yml`.
 - **`release_bot.py`** — Monitors governance document changes per jurisdiction and
-  generates minor-version release files.
+  generates minor-version release files. On first run (no prior state), it initializes
+  the baseline hash without generating a release to prevent false positives.
+- **`meta_bot.py`** — *Watches the watchers (Quis custodiet ipsos custodes?).* Audits
+  the health of all other bots: stale states, never-run bots, missing
+  `REF/BLUEPRINT.json`, and corrupted state JSON. Generates a main-project RFC in
+  `04_RFC/` when issues are found. Runs weekly via `meta-bot.yml`.
 - **`bot_utils.py`** — Shared utilities (fetching, hashing, RFC generation, git, GitHub API).
 
 These scripts are triggered by GitHub Actions workflows in `.github/workflows/`.
@@ -117,6 +123,9 @@ New release published in 06_RELEASES/
 | **Main-project RFC** | A proposal to change the COOP-OS framework itself. Stored in `04_RFC/`. |
 | **Jurisdiction RFC** | A bot-generated RFC triggered by a local law change. Stored in `03_JURISDICTIONS/<jur>/RFC/`, not in `04_RFC/`. |
 | **Jurisdiction module** | A folder under `03_JURISDICTIONS/` adapting the universal framework to a local legal system. |
+| **REF/** | A per-jurisdiction folder of stable reference files: `BLUEPRINT.json` (machine-readable metadata) and `AI_PROMPT.md` (ready-to-use AI prompts for adopters). Not auto-updated by bots. |
+| **BLUEPRINT.json** | Machine-readable jurisdiction metadata in `REF/`. Describes laws, documents, language policy, and templates. Template at `03_JURISDICTIONS/TEMPLATE/BLUEPRINT.json.template`. |
+| **_BOT.md / governance doc pairing** | Every governance doc (e.g. `CONCORDANCE.md`) must reference its `_BOT.md` counterpart, and vice versa. `_BOT.md` files always have an **English title** for bot compatibility; values may be in the jurisdiction language. |
 | **Concordance** | The mapping between COOP-OS concepts and local legal equivalents. |
 | **72-hour cooling-off** | Mandatory reflection period before any major decision is finalized. |
 | **Maintainer** | A role, not a person per se. Authority is earned through contribution, not assigned. |
