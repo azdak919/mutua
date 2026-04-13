@@ -251,11 +251,11 @@ La coopérative adopte le Cooperative OS (COOP-OS), version 1.0-beta_CA-QC, comm
 
 | Nom | Catégorie | Date |
 |---|---|---|
-| [Fondateur 1] | Membre utilisateur — Habitation | 2026-04-13 |
-| [Fondateur 2] | Membre utilisateur — Habitation | 2026-04-13 |
-| [Fondateur 3] | Membre utilisateur — CPE | 2026-04-13 |
-| [Fondateur 4] | Membre travailleur | 2026-04-13 |
-| [Fondateur 5] | Membre de soutien | 2026-04-13 |
+| Marie Tremblay | Membre utilisateur — Habitation | 2026-04-13 |
+| Jean-Philippe Larouche | Membre utilisateur — Habitation | 2026-04-13 |
+| Sarah Bouchard | Membre utilisateur — CPE | 2026-04-13 |
+| Léa Gagnon | Membre travailleur | 2026-04-13 |
+| Yves Cormier (au nom de la Caisse Desjardins de Charlesbourg) | Membre de soutien | 2026-04-13 |
 
 ---
 
