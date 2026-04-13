@@ -51,7 +51,8 @@ COOP-OS/
 │       └── SOFTWARE_RECOMMENDATIONS.md            ✅
 │
 ├── 06_RELEASES/
-│   └── RELEASE_PROCESS.md                         🔲
+│   ├── RELEASE_PROCESS.md                         ✅
+│   └── v1.0-beta_CA-QC.md                         ✅
 │
 ├── 07_AUTOMATION/                                 🤖  (maintenance scripts — not governance docs)
 │   └── BOTS/
@@ -69,7 +70,7 @@ COOP-OS/
 
 ---
 
-**Progress:** 19/24 governance documents completed
+**Progress:** 21/26 governance documents completed
 
 ### Documents remaining
 
@@ -79,4 +80,3 @@ COOP-OS/
 | 2 | `02_LEGAL/INTERNAL_RULES_TEMPLATE.md` | Medium | Template universel de règlement interne (juridiction-agnostique). Même logique que ci-dessus. |
 | 3 | `05_OPERATIONS/MEETING_PROTOCOL.md` | High | Protocole de réunion : CA, assemblées générales, comités. Premier document qu'une coopérative adoptante cherche. |
 | 4 | `05_OPERATIONS/DOCUMENT_GENERATION.md` | High | Pipeline de compilation : quels .md alimentent quel document final (.pdf, .docx), dans quelle langue, avec quelles substitutions de champs. |
-| 5 | `06_RELEASES/RELEASE_PROCESS.md` | Medium | Processus de versionnage, validation et publication de snapshots stables dans `06_RELEASES/`. |
