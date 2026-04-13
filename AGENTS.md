@@ -30,6 +30,9 @@ adopts COOP-OS by reading, adapting, and implementing those documents — not by
 
 ## Repository structure summary
 
+Each numbered directory contains a `README.md` with a short description.
+The full annotated map with completion status is in `TREE.md`.
+
 ```text
 COOP-OS/
 ├── 00_CORE/              Foundational principles: mission, charter, core values
@@ -40,6 +43,8 @@ COOP-OS/
 │                         language compliance, lexicon, bot-parseable state files
 ├── 04_RFC/               Request for Comments — proposals for framework evolution
 ├── 05_OPERATIONS/        Operational document templates and toolbox
+│   ├── TOOLBOX/          Software and tool recommendations
+│   └── EXAMPLES/         Example adopter documents for reference
 ├── 06_RELEASES/          Versioned stable snapshots of the framework
 ├── 07_AUTOMATION/        Maintenance scripts — NOT part of the governance framework
 │   └── BOTS/             Python bots that monitor law changes and trigger RFCs

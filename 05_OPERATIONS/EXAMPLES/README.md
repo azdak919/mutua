@@ -39,7 +39,7 @@ Dossier constitutif de la coopérative
 
 | Dossier | Juridiction | Type | Domaine | Version COOP-OS |
 |---|---|---|---|---|
-| [LES_ERABLES_QC](./LES_ERABLES_QC/) | CA/QC | Solidarité | Habitation mixte + CPE | 1.0-beta_CA-QC |
+| [LES_ERABLES_QC](./LES_ERABLES_QC/) | CA/QC | Solidarité | Habitation mixte + CPE | 1.1-beta_CA-QC |
 
 ---
 
