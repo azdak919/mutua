@@ -4,7 +4,7 @@
 **Juridiction :** Canada > Québec (CA/QC)
 **Loi applicable :** Loi sur les coopératives (RLRQ, c. C-67.2), Titre II.1
 **Type :** Coopérative de solidarité
-**Version COOP-OS :** [1.0-beta_CA-QC](../../06_RELEASES/v1.0-beta_CA-QC.md)
+**Version COOP-OS :** [1.0-beta_CA-QC](../../../06_RELEASES/v1.0-beta_CA-QC.md)
 **Attribution :** *« Basé sur le Cooperative OS — Sous licence COSL-1.0 — Charles Tison »*
 
 > **Avertissement :** Cette coopérative est hypothétique. Elle illustre l'application du cadre COOP-OS à un projet d'habitation mixte intergénérationnelle incluant un volet aîné et un service de garde. Les données chiffrées (parts sociales, montants, effectifs) sont indicatives et non issues d'une organisation existante.
@@ -91,6 +91,7 @@ La mission s'incarne dans la cohabitation choisie entre générations : les enfa
 
 | Document | Fichier | Statut |
 |---|---|---|
+| Formulaire d'adhésion COOP-OS | [FORMULAIRE_ADHESION.md](./FORMULAIRE_ADHESION.md) | Hypothétique (démo COOP-OS) |
 | Statuts constitutifs | [STATUTS.md](./STATUTS.md) | Hypothétique (démo COOP-OS) |
 | Règlement de régie interne | [REGLEMENT_REGIE_INTERNE.md](./REGLEMENT_REGIE_INTERNE.md) | Hypothétique (démo COOP-OS) |
 
@@ -98,12 +99,14 @@ La mission s'incarne dans la cohabitation choisie entre générations : les enfa
 
 ## Cadre COOP-OS appliqué
 
-Cette coopérative applique la version **1.0-beta_CA-QC** du Cooperative OS :
+Cette coopérative applique la version **1.0-beta_CA-QC** du Cooperative OS, en utilisant comme unique point d'entrée le fichier de publication [`06_RELEASES/v1.0-beta_CA-QC.md`](../../../06_RELEASES/v1.0-beta_CA-QC.md), lequel consolide :
 
 - **Noyau** : `00_CORE/MISSION_AND_PRINCIPLES.md`, `00_CORE/CONSTITUTIONAL_CHARTER.md`
 - **Gouvernance** : `01_GOVERNANCE/` (rôles, décisions, contribution)
 - **Module juridique QC** : `03_JURISDICTIONS/CA/QC/` (concordance, lexique, conformité linguistique)
 - **Modèles de base** : `03_JURISDICTIONS/CA/QC/STATUTS_TYPE.md`, `REGLEMENT_REGIE_INTERNE.md`
+
+> **Note :** Le fichier de publication est maintenu à jour automatiquement par les bots de `07_AUTOMATION/BOTS/` lorsque la loi change. Les documents constitutifs de cet exemple sont générés à partir de ce fichier, complétés à l'aide du [Formulaire d'adhésion COOP-OS](./FORMULAIRE_ADHESION.md).
 
 ---
 
