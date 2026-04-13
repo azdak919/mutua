@@ -13,7 +13,7 @@ Environment variables:
 from __future__ import annotations
 
 import sys
-from datetime import date, timezone, datetime
+from datetime import date
 from pathlib import Path
 
 # Make bot_utils importable when running from any working directory
