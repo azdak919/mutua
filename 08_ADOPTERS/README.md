@@ -71,7 +71,9 @@ Organizations may add any additional documents (policies, procedures, reports) i
 
 | Organisation | Juridiction | Type | Domaine | Version COOP-OS |
 |---|---|---|---|---|
-| [Coopérative de solidarité Habitat Intergénérationnel Les Érables](./LES_ERABLES_QC/) | CA/QC | Solidarité | Habitation mixte + CPE | 1.0-beta_CA-QC |
+| *(aucune organisation réelle enregistrée pour l'instant)* | — | — | — | — |
+
+> **Note :** L'exemple hypothétique « Coopérative de solidarité Habitat Intergénérationnel Les Érables » a été déplacé vers [`05_OPERATIONS/EXAMPLES/LES_ERABLES_QC/`](../05_OPERATIONS/EXAMPLES/LES_ERABLES_QC/) — il illustre le processus d'adoption sans représenter une organisation réelle.
 
 ---
 
