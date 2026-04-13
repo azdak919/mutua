@@ -60,6 +60,13 @@ COOP-OS/
 │       ├── concordance_bot.py                     🤖
 │       └── language_compliance_bot.py             🤖
 │
+├── 08_ADOPTERS/                                   ✅  (registry of COOP-OS adopting organizations)
+│   ├── README.md                                  ✅  (adopter registry index and how-to-register)
+│   └── LES_ERABLES_QC/                            ✅  (hypothetical demo — intergenerational housing coop, QC)
+│       ├── README.md                              ✅
+│       ├── STATUTS.md                             ✅
+│       └── REGLEMENT_REGIE_INTERNE.md             ✅
+│
 ├── 99_ARCHIVE/                                    📁
 │
 ├── AGENTS.md                                      ✅  (AI tool context — see this file first)
@@ -70,7 +77,7 @@ COOP-OS/
 
 ---
 
-**Progress:** 21/26 governance documents completed
+**Progress:** 25/30 governance documents completed
 
 ### Documents remaining
 
