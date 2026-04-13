@@ -61,9 +61,17 @@ Their sole purpose is to reduce the manual effort of tracking law changes:
 
 - **`concordance_bot.py`** — Monitors cooperative law source pages for each jurisdiction.
   When content changes, it auto-generates an RFC draft and a GitHub issue for human review.
+  RFCs go to the **jurisdiction-local `RFC/` folder** (e.g. `03_JURISDICTIONS/CA/QC/RFC/`).
 - **`language_compliance_bot.py`** — Monitors language law source pages (e.g. Charte de la
   langue française in Quebec). Also checks organization-size thresholds to flag newly
-  applicable obligations.
+  applicable obligations. RFCs go to the **jurisdiction-local `RFC/` folder**.
+- **`repo_health_bot.py`** — Scans the repository for structural issues: broken internal
+  Markdown links, missing required jurisdiction files, missing RFC subdirectories, and
+  RFC template availability. When issues are found, it generates an RFC in **`04_RFC/`**
+  (main-project RFC) and opens a GitHub issue. Inspired by copyleft link-checking tools
+  (GPL v2 spirit). Runs weekly via `repo-health-bot.yml`.
+- **`release_bot.py`** — Monitors governance document changes per jurisdiction and
+  generates minor-version release files.
 - **`bot_utils.py`** — Shared utilities (fetching, hashing, RFC generation, git, GitHub API).
 
 These scripts are triggered by GitHub Actions workflows in `.github/workflows/`.
@@ -106,6 +114,8 @@ New release published in 06_RELEASES/
 |---|---|
 | **Core** | The non-negotiable foundational layer (`00_CORE/`). Do not propose changes that weaken it. |
 | **RFC** | The only legitimate way to propose changes to the framework. Use the template in `04_RFC/`. |
+| **Main-project RFC** | A proposal to change the COOP-OS framework itself. Stored in `04_RFC/`. |
+| **Jurisdiction RFC** | A bot-generated RFC triggered by a local law change. Stored in `03_JURISDICTIONS/<jur>/RFC/`, not in `04_RFC/`. |
 | **Jurisdiction module** | A folder under `03_JURISDICTIONS/` adapting the universal framework to a local legal system. |
 | **Concordance** | The mapping between COOP-OS concepts and local legal equivalents. |
 | **72-hour cooling-off** | Mandatory reflection period before any major decision is finalized. |
