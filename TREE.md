@@ -1,6 +1,6 @@
 # COOP-OS — Repository Structure
 
-**Last updated:** 2026-04-13 (rev 2)
+**Last updated:** 2026-04-13 (rev 3)
 
 | Status | Meaning |
 |---|---|
@@ -64,8 +64,7 @@ COOP-OS/
 │
 ├── 06_RELEASES/
 │   ├── RELEASE_PROCESS.md                         ✅
-│   ├── v1.0-beta_CA-QC.md                         ✅
-│   └── v1.1-beta_CA-QC.md                         ✅
+│   └── v1.0-beta_CA-QC.md                         ✅  (publication initiale beta — manuelle)
 │
 ├── 07_AUTOMATION/                                 🤖  (maintenance scripts — not governance docs)
 │   ├── README.md                                  ✅
@@ -84,7 +83,8 @@ COOP-OS/
 │       └── REGLEMENT_REGIE_INTERNE.md             ✅
 │
 ├── 99_ARCHIVE/
-│   └── README.md                                  ✅
+│   ├── README.md                                  ✅
+│   └── v1.1-beta_CA-QC.md                         ✅  (faux positif bot — archivé)
 │
 ├── AGENTS.md                                      ✅  (AI tool context — see this file first)
 ├── LICENSE.md                                     ✅

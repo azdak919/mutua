@@ -509,7 +509,7 @@ Le présent règlement entre en vigueur à la date de son adoption par l'Assembl
 
 ---
 
-**Adopté en assemblée générale le [DATE HYPOTHÉTIQUE : 2026-04-13].**
+**Adopté en assemblée générale le 13 avril 2026 (date hypothétique).**
 
 ---
 
