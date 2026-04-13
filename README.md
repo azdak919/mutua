@@ -112,6 +112,8 @@ All contributions must comply with the [COSL-1.0](./LICENSE.md) license.
 - [x] Create Quebec jurisdiction module (`03_JURISDICTIONS/CA/QC/`)
 - [x] Publish RFC template in `04_RFC/`
 - [x] Release version 1.0-beta (CA/QC module)
+- [x] Release version 1.1-beta (CA/QC module — minor auto-release)
+- [x] Add example adopter in `05_OPERATIONS/EXAMPLES/` (Les Érables QC)
 - [ ] Complete `02_LEGAL/` universal templates
 - [ ] Complete `05_OPERATIONS/` operational templates
 - [ ] Grow `08_ADOPTERS/` registry with real-world cooperative implementations
