@@ -33,7 +33,31 @@ COOP-OS/
 │
 ├── 03_JURISDICTIONS/
 │   └── CA/
-│       └── QC/
+│       ├── QC/
+│       │   ├── .bot_state/                        🤖  (bot runtime state, JSON hashes)
+│       │   ├── RFC/                               🤖  (jurisdiction-local RFCs — bot-generated)
+│       │   │   └── README.md                      ✅
+│       │   ├── REFERENCE_LEGALE.md                ✅
+│       │   ├── CONCORDANCE.md                     ✅
+│       │   ├── CONCORDANCE_BOT.md                 🤖  (bot config — parseable by automation)
+│       │   ├── CONFORMITE_LINGUISTIQUE.md         ✅
+│       │   ├── LANGUAGE_COMPLIANCE_BOT.md         🤖  (bot config — parseable by automation)
+│       │   ├── LEXIQUE.md                         ✅
+│       │   ├── STATUTS_TYPE.md                    ✅
+│       │   └── REGLEMENT_REGIE_INTERNE.md         ✅
+│       ├── ON/
+│       │   ├── .bot_state/                        🤖  (bot runtime state, JSON hashes)
+│       │   ├── RFC/                               🤖  (jurisdiction-local RFCs — bot-generated)
+│       │   │   └── README.md                      ✅
+│       │   ├── REFERENCE_LEGALE.md                ✅
+│       │   ├── CONCORDANCE.md                     ✅
+│       │   ├── CONCORDANCE_BOT.md                 🤖  (bot config — parseable by automation)
+│       │   ├── CONFORMITE_LINGUISTIQUE.md         ✅
+│       │   ├── LANGUAGE_COMPLIANCE_BOT.md         🤖  (bot config — parseable by automation)
+│       │   ├── LEXIQUE.md                         ✅
+│       │   ├── STATUTS_TYPE.md                    ✅
+│       │   └── REGLEMENT_REGIE_INTERNE.md         ✅
+│       └── MB/
 │           ├── .bot_state/                        🤖  (bot runtime state, JSON hashes)
 │           ├── RFC/                               🤖  (jurisdiction-local RFCs — bot-generated)
 │           │   └── README.md                      ✅
