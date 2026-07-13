@@ -1,25 +1,25 @@
-# COOP-OS — co-operative governance under local law
+# COOP-OS — gouvernance coopérative sous la loi du lieu
 
 **Version:** 1.1-field  
 **Maintainer:** Charles Tison  
 **License:** [COSL-1.0](./LICENSE.md)
 
-> Open governance framework for co-operatives. Same Core principles worldwide;  
-> **local statute always wins**. The web tool compiles a **member handbook** (ODT).
+> Un même Core de principes partout.  
+> **La loi locale prime toujours.**  
+> L’outil web compile un **manuel des membres** (ODT) pour la juridiction choisie.
 
 ---
 
 ## 1. What is COOP-OS?
 
 COOP-OS is a modular **governance compiler** for co-operatives (the “OS” is a metaphor).  
-It produces field manuals from a universal Core + jurisdiction packs.
+One Core, many jurisdictions: each pack points at the statute that actually governs co-ops there.
 
 - **Replicable** — any co-op, any mapped jurisdiction  
-- **Multi-level** — national, state/provincial, sectoral, optional EU SCE  
-- **G20-ready** — packs auto-generated from [`03_JURISDICTIONS/G20_REGISTRY.json`](./03_JURISDICTIONS/G20_REGISTRY.json)  
-- **Unattended** — CI regenerates packs/hub weekly if the registry changes  
+- **Local law first** — national, state/provincial, or sectoral as required  
+- **Field handbook** — mission, membership, board, reserves, safeguards  
 
-### Field use (handbook)
+### Use the handbook compiler
 
 ```bash
 # from repo root
@@ -27,22 +27,21 @@ python3 -m http.server
 ```
 
 1. Open `index.html`  
-2. Pick a jurisdiction (Canada ready packs, or any G20 pack)  
+2. Choose a jurisdiction (same list for every territory)  
 3. Four steps → download ODT  
 
-Universal entry: `web/generate.html?jur=fr` (or `de`, `us-ny`, `au-nsw`, …).
+Entry point: `web/generate.html?jur=qc` (or `on`, `fr`, `de`, `us-ny`, `au-nsw`, …).
 
-### Unattended maintenance (no maintainer required)
+### Maintainers / bots (not shown on the public hub)
 
 ```bash
-python3 scripts/generate_g20_runtime.py          # packs + hub from registry
-python3 scripts/scaffold_g20_jurisdictions.py    # module folders for bots
+python3 scripts/generate_g20_runtime.py
+python3 scripts/scaffold_g20_jurisdictions.py
 python3 07_AUTOMATION/BOTS/intent_propagation_bot.py
 python3 07_AUTOMATION/BOTS/repo_health_bot.py
 ```
 
-CI: `.github/workflows/g20-runtime.yml` (weekly + manual).  
-Manifest: `03_JURISDICTIONS/RUNTIME_MANIFEST.json`.
+Registry: `03_JURISDICTIONS/G20_REGISTRY.json` · CI: `.github/workflows/g20-runtime.yml`.
 
 ---
 
