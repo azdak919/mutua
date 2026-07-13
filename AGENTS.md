@@ -17,6 +17,11 @@ The web handbook path is a **governance compiler** (IR → jurisdiction → edit
 See `web/assets/compiler/README.md`. User-facing manuals must not expose internal
 architecture (Core paths, bots, pipeline names).
 
+**G20 scale-out:** `03_JURISDICTIONS/G20_REGISTRY.json` maps every G20 member’s co-op law
+**level** (national vs subnational vs sectoral). Canada-style provincial leaves are
+first-class. Scaffold with `scripts/scaffold_g20_jurisdictions.py`. Do not invent
+statute text; `status: scaffold` modules wait for real concordance before `live`.
+
 Think of it as the equivalent of an OS for organizations:
 - `00_CORE/` is the kernel — the non-negotiable foundational principles.
 - `01_GOVERNANCE/` is the process scheduler — authority, roles, and decision-making.
