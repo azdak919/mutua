@@ -1,21 +1,34 @@
-# COOP-OS: Cooperative Operating System
+# COOP-OS — règles claires pour les coops
 
-**Version:** 1.0-draft
-**Maintainer:** Charles Tison
-**License:** [COSL-1.0](./LICENSE.md) (Cooperative Operating System License)
+**Version:** 1.0-draft  
+**Maintainer:** Charles Tison  
+**License:** [COSL-1.0](./LICENSE.md)
+
+> En bref : un cadre ouvert pour que votre coop ait des **règles lisibles**, ancrées dans **la loi de votre province**, qui protègent la **mission** et les **réserves** dans le temps.  
+> Le générateur web produit un **manuel pour les membres** (texte simple, style manuel classique) — pas un avis juridique.
 
 ---
 
 ## 1. What is COOP-OS?
 
-COOP-OS is a modular, open organizational framework for cooperative enterprises. It provides a complete governance architecture — from foundational charter to daily operations — that any cooperative can adopt, adapt, and build upon.
+COOP-OS is a modular, open **governance** framework for co-operatives (the “operating system” is a metaphor, not software you install). It covers charter → day-to-day rules, adapted to local law.
 
-The framework is designed to be:
+Designed to be:
 
-- **Replicable** — Any cooperative, anywhere, can implement it.
-- **Modular** — Local laws and cultural context plug into a universal core.
-- **Transparent** — Every rule, process, and decision structure is documented and auditable.
-- **Resilient** — Governance integrity is protected against drift, capture, or erosion over time.
+- **Replicable** — usable by any co-op that adapts it  
+- **Modular** — core principles + local legal “drivers” (e.g. Québec)  
+- **Transparent** — documented, auditable rules  
+- **Resilient** — harder to capture or demutualize over time  
+
+### Try the handbook generator
+
+From the repo root:
+
+```bash
+python -m http.server
+```
+
+Open `index.html` → pick a province → four short steps → download the handbook.
 
 ---
 
