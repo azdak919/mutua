@@ -1,4 +1,6 @@
-# COOP-OS — gouvernance coopérative sous la loi du lieu
+# Socle — créez votre coopérative
+
+> Anciennement le compilateur **COOP-OS** (cadre technique inchangé dans le dépôt).
 
 **Version:** 1.1-field  
 **Maintainer:** Charles Tison  
