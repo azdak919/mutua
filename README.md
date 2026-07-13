@@ -1,34 +1,54 @@
-# COOP-OS — règles claires pour les coops
+# COOP-OS — co-operative governance under local law
 
-**Version:** 1.0-draft  
+**Version:** 1.1-field  
 **Maintainer:** Charles Tison  
 **License:** [COSL-1.0](./LICENSE.md)
 
-> En bref : un cadre ouvert pour que votre coop ait des **règles lisibles**, ancrées dans **la loi de votre province**, qui protègent la **mission** et les **réserves** dans le temps.  
-> Le générateur web produit un **manuel pour les membres** (texte simple, style manuel classique) — pas un avis juridique.
+> Open governance framework for co-operatives. Same Core principles worldwide;  
+> **local statute always wins**. The web tool compiles a **member handbook** (ODT).  
+> Not legal advice — have counsel review before filing.
 
 ---
 
 ## 1. What is COOP-OS?
 
-COOP-OS is a modular, open **governance** framework for co-operatives (the “operating system” is a metaphor, not software you install). It covers charter → day-to-day rules, adapted to local law.
+COOP-OS is a modular **governance compiler** for co-operatives (the “OS” is a metaphor).  
+It produces field manuals from a universal Core + jurisdiction packs.
 
-Designed to be:
+- **Replicable** — any co-op, any mapped jurisdiction  
+- **Multi-level** — national, state/provincial, sectoral, optional EU SCE  
+- **G20-ready** — packs auto-generated from [`03_JURISDICTIONS/G20_REGISTRY.json`](./03_JURISDICTIONS/G20_REGISTRY.json)  
+- **Unattended** — CI regenerates packs/hub weekly if the registry changes  
 
-- **Replicable** — usable by any co-op that adapts it  
-- **Modular** — core principles + local legal “drivers” (e.g. Québec)  
-- **Transparent** — documented, auditable rules  
-- **Resilient** — harder to capture or demutualize over time  
-
-### Try the handbook generator
-
-From the repo root:
+### Field use (handbook)
 
 ```bash
-python -m http.server
+# from repo root
+python3 -m http.server
 ```
 
-Open `index.html` → pick a province → four short steps → download the handbook.
+1. Open `index.html`  
+2. Pick a jurisdiction (4 **live** Canada packs, or any **G20 draft** pack)  
+3. Four steps → download ODT  
+
+Universal entry: `web/generate.html?jur=fr` (or `de`, `us-ny`, `au-nsw`, …).
+
+| Status | Meaning |
+|---|---|
+| **live** | Deeper local rules (e.g. QC reserve floors) |
+| **field draft** | Full structure + Core safeguards + local law pointer — review before filing |
+
+### Unattended maintenance (no maintainer required)
+
+```bash
+python3 scripts/generate_g20_runtime.py          # packs + hub from registry
+python3 scripts/scaffold_g20_jurisdictions.py    # module folders for bots
+python3 07_AUTOMATION/BOTS/intent_propagation_bot.py
+python3 07_AUTOMATION/BOTS/repo_health_bot.py
+```
+
+CI: `.github/workflows/g20-runtime.yml` (weekly + manual).  
+Manifest: `03_JURISDICTIONS/RUNTIME_MANIFEST.json`.
 
 ---
 
