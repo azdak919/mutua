@@ -1,6 +1,6 @@
-# Socle — créez votre coopérative
+# Mutua — créez votre coopérative
 
-> Anciennement le compilateur **COOP-OS** (cadre technique inchangé dans le dépôt).
+> Produit public **Mutua**. Moteur technique historique : COOP-OS (chemins dépôt inchangés).
 
 **Version:** 1.1-field  
 **Maintainer:** Charles Tison  
