@@ -7,11 +7,15 @@ working in or contributing to this repository.
 
 ## What COOP-OS is — and is not
 
-**COOP-OS is not a software project.**
+**COOP-OS is not a software product for end users, and not a Word-style document generator.**
 
 The name "Operating System" is an organizational metaphor, not a technical claim.
 COOP-OS is a **modular governance framework** — a structured set of documents,
 templates, and legal adapters that any cooperative enterprise can adopt to govern itself.
+
+The web handbook path is a **governance compiler** (IR → jurisdiction → editorial → render).
+See `web/assets/compiler/README.md`. User-facing manuals must not expose internal
+architecture (Core paths, bots, pipeline names).
 
 Think of it as the equivalent of an OS for organizations:
 - `00_CORE/` is the kernel — the non-negotiable foundational principles.
