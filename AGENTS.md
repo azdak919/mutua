@@ -81,41 +81,60 @@ Their sole purpose is to reduce the manual effort of tracking law changes:
   the baseline hash without generating a release to prevent false positives.
 - **`meta_bot.py`** — *Watches the watchers (Quis custodiet ipsos custodes?).* Audits
   the health of all other bots: stale states, never-run bots, missing
-  `REF/BLUEPRINT.json`, and corrupted state JSON. Generates a main-project RFC in
+  `REF/BLUEPRINT.json`, and corrupted state JSON. Also checks intent-propagation
+  baseline and `INTENT_MAP.md` presence. Generates a main-project RFC in
   `04_RFC/` when issues are found. Runs weekly via `meta-bot.yml`.
+- **`intent_propagation_bot.py`** — Bidirectional **intent** flow (top-down /
+  bottom-up / lateral) using `00_CORE/core_intents.json` and each jurisdiction’s
+  `INTENT_MAP.md`. Opens RFCs so improvements in one place can be understood
+  elsewhere **without** pasting foreign statute text. **Local concordance and
+  language bots remain authoritative** for each jurisdiction’s particularities.
+  Workflow: `intent-propagation-bot.yml`.
 - **`bot_utils.py`** — Shared utilities (fetching, hashing, RFC generation, git, GitHub API).
 
 These scripts are triggered by GitHub Actions workflows in `.github/workflows/`.
-They write state to `03_JURISDICTIONS/**/.bot_state/` (JSON hash files, committed to repo).
+They write state to `03_JURISDICTIONS/**/.bot_state/` (and
+`07_AUTOMATION/.bot_state/` for intent propagation), committed to the repo.
 
 **Do not treat these scripts as the primary output of the project.**
 The primary output is the governance framework documents.
 
 ---
 
-## How law changes flow through the system
+## How intent and law changes flow through the system
+
+### External law (jurisdiction-primed)
 
 ```
 External law source (e.g. LégisQuébec)
         │
         ▼
-Automation bot detects hash change
+concordance_bot / language_compliance_bot (THIS jurisdiction only)
         │
         ▼
-Bot generates RFC draft in 04_RFC/ + GitHub issue
+RFC in 03_JURISDICTIONS/<jur>/RFC/ + GitHub issue
         │
         ▼
-Domain Maintainer (Legal) reviews the change
-        │
-        ▼
-RFC deliberation (72-hour cooling-off protocol)
-        │
-        ▼
-Governance documents updated (03_JURISDICTIONS/, 02_LEGAL/, etc.)
-        │
-        ▼
-New release published in 06_RELEASES/
+Maintainer reviews — local law always wins
 ```
+
+### Intent propagation (project alpha ↔ all jurisdictions)
+
+```
+Human edits Core  ──top-down──►  RFCs in every jurisdiction INTENT_MAP / templates
+                              (adapt expression; local bots still gate law)
+
+Human edits one jurisdiction INTENT_MAP / statutes
+        │
+        ├─ local_expression ──lateral──► sibling RFCs (same intent_id, their law)
+        │
+        └─ core_candidate ──bottom-up──► 04_RFC/ main proposal → Core after review
+                                              │
+                                              └── then top-down again
+```
+
+Stable intent IDs live in `00_CORE/core_intents.json`.  
+See `07_AUTOMATION/TOP_DOWN_ADAPTATION.md`.
 
 ---
 
