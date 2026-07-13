@@ -5,8 +5,7 @@
 **License:** [COSL-1.0](./LICENSE.md)
 
 > Open governance framework for co-operatives. Same Core principles worldwide;  
-> **local statute always wins**. The web tool compiles a **member handbook** (ODT).  
-> Not legal advice — have counsel review before filing.
+> **local statute always wins**. The web tool compiles a **member handbook** (ODT).
 
 ---
 
@@ -28,15 +27,10 @@ python3 -m http.server
 ```
 
 1. Open `index.html`  
-2. Pick a jurisdiction (4 **live** Canada packs, or any **G20 draft** pack)  
+2. Pick a jurisdiction (Canada ready packs, or any G20 pack)  
 3. Four steps → download ODT  
 
 Universal entry: `web/generate.html?jur=fr` (or `de`, `us-ny`, `au-nsw`, …).
-
-| Status | Meaning |
-|---|---|
-| **live** | Deeper local rules (e.g. QC reserve floors) |
-| **field draft** | Full structure + Core safeguards + local law pointer — review before filing |
 
 ### Unattended maintenance (no maintainer required)
 
