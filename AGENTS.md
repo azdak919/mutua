@@ -22,6 +22,25 @@ architecture (Core paths, bots, pipeline names).
 first-class. Scaffold with `scripts/scaffold_g20_jurisdictions.py`. Do not invent
 statute text; `status: scaffold` modules wait for real concordance before `live`.
 
+### Unattended Mutua packs (save maintainer / LLM tokens)
+
+Do **not** hand-edit per-jurisdiction placeholders or type lists in the web UI.
+
+| What | Who fills it | Command / bot |
+|---|---|---|
+| Co-op **types** (local law catalogue) | `resolve_coop_types()` in runtime generator | `python3 scripts/generate_g20_runtime.py` |
+| Place **examples** (cities, regions, sample name) | `build_place_examples()` + `PLACE_CATALOG` | same |
+| Hub cards + flags | `hub-index.json` + `MutuaJurUI` | same + CI `g20-runtime.yml` |
+| Isolation (no Ontario on AU, no QC triad leak) | `check_pack_isolation.py` | run after generate |
+
+Optional leaf override in the registry only when needed:
+
+```json
+"examples": { "cities": "…", "regions": ["…"], "name": "…", "activity": "…" }
+```
+
+Weekly CI: `.github/workflows/g20-runtime.yml` regenerates packs unattended.
+
 Think of it as the equivalent of an OS for organizations:
 - `00_CORE/` is the kernel — the non-negotiable foundational principles.
 - `01_GOVERNANCE/` is the process scheduler — authority, roles, and decision-making.
