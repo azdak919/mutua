@@ -1,16 +1,16 @@
-# 05_OPERATIONS/EXAMPLES — Exemples hypothétiques d'adoption COOP-OS
+# 05_OPERATIONS/EXAMPLES — Exemples hypothétiques d'adoption Mutua
 
-**Rôle :** Illustrations concrètes du processus d'adoption COOP-OS, produites à titre de démonstration.  
+**Rôle :** Illustrations concrètes du processus d'adoption Mutua, produites à titre de démonstration.  
 **Langue de référence :** Langue de la juridiction concernée (français pour les exemples QC).  
 **Gouverné par :** [COSL-1.0](../../LICENSE.md)
 
-> **Important :** Les dossiers de ce répertoire sont des **exemples hypothétiques**. Ils ne représentent pas des organisations existantes. Ils ont pour seul objet d'illustrer comment une coopérative utilise le cadre COOP-OS pour produire ses documents constitutifs à partir du fichier de publication (`06_RELEASES/`) correspondant à sa juridiction.
+> **Important :** Les dossiers de ce répertoire sont des **exemples hypothétiques**. Ils ne représentent pas des organisations existantes. Ils ont pour seul objet d'illustrer comment une coopérative utilise le cadre Mutua pour produire ses documents constitutifs à partir du fichier de publication (`06_RELEASES/`) correspondant à sa juridiction.
 
 ---
 
 ## Processus illustré
 
-Le flux de génération d'un dossier d'adhésion COOP-OS suit la chaîne suivante :
+Le flux de génération d'un dossier d'adhésion Mutua suit la chaîne suivante :
 
 ```
 00_CORE  +  01_GOVERNANCE
@@ -22,7 +22,7 @@ Le flux de génération d'un dossier d'adhésion COOP-OS suit la chaîne suivant
 06_RELEASES/v<X.Y>_<code>.md   ← point d'entrée officiel pour l'adoptant
         │
         ▼
-Formulaire d'adhésion COOP-OS   ← informations spécifiques de la coopérative
+Formulaire d'adhésion Mutua   ← informations spécifiques de la coopérative
         │
         ▼
 Dossier constitutif de la coopérative
@@ -37,7 +37,7 @@ Dossier constitutif de la coopérative
 
 ## Exemples disponibles
 
-| Dossier | Juridiction | Type | Domaine | Version COOP-OS |
+| Dossier | Juridiction | Type | Domaine | Version Mutua |
 |---|---|---|---|---|
 | [LES_ERABLES_QC](./LES_ERABLES_QC/) | CA/QC | Solidarité | Habitation mixte + CPE | 1.1-beta_CA-QC |
 
@@ -53,4 +53,4 @@ Dossier constitutif de la coopérative
 
 ---
 
-*Ce dossier fait partie du Cooperative OS. Gouverné par le [COSL-1.0](../../LICENSE.md).*
+*Ce dossier fait partie de Mutua. Gouverné par le [COSL-1.0](../../LICENSE.md).*

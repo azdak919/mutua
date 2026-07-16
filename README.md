@@ -1,7 +1,5 @@
 # Mutua — créez votre coopérative
 
-> Produit public **Mutua**. Moteur technique historique : COOP-OS (chemins dépôt inchangés).
-
 **Version:** 1.1-field  
 **Maintainer:** Charles Tison  
 **License:** [COSL-1.0](./LICENSE.md)
@@ -12,9 +10,9 @@
 
 ---
 
-## 1. What is COOP-OS?
+## 1. What is Mutua?
 
-COOP-OS is a modular **governance compiler** for co-operatives (the “OS” is a metaphor).  
+Mutua is a modular **governance compiler** for co-operatives.  
 One Core, many jurisdictions: each pack points at the statute that actually governs co-ops there.
 
 - **Replicable** — any co-op, any mapped jurisdiction  
@@ -49,7 +47,7 @@ Registry: `03_JURISDICTIONS/G20_REGISTRY.json` · CI: `.github/workflows/g20-run
 
 ## 2. Design Principles
 
-COOP-OS is grounded in three operational principles:
+Mutua is grounded in three operational principles:
 
 - **Evidence-based decision-making** — Decisions are grounded in verifiable facts and structured reasoning, not assumptions or precedent alone. Every governance choice should be traceable to a clear rationale.
 - **Institutional neutrality** — The framework serves the organization's stated mission and the collective interest of its members. Governance structures are designed to resist capture by any individual, faction, or external influence.
@@ -68,7 +66,7 @@ For a detailed explanation of the project's purpose and structure — especially
 AI tools and automated agents — see [`AGENTS.md`](./AGENTS.md).
 
 ```text
-COOP-OS/
+mutua/
 ├── 00_CORE/           # Foundational elements (Mission, Charter, Core Principles)
 ├── 01_GOVERNANCE/     # Governance mechanics (Roles, Decision-making, Accountability)
 ├── 02_LEGAL/          # Legal framework templates (Bylaws, Internal regulations)
@@ -77,7 +75,7 @@ COOP-OS/
 ├── 05_OPERATIONS/     # Operational templates (Meetings, Reporting, Processes)
 ├── 06_RELEASES/       # Versioned stable snapshots of the System
 ├── 07_AUTOMATION/     # Maintenance scripts — monitors law changes, auto-generates RFCs
-├── 08_ADOPTERS/       # Registry of organizations that have adopted COOP-OS
+├── 08_ADOPTERS/       # Registry of organizations that have adopted Mutua
 └── 99_ARCHIVE/        # Deprecated documents and historical records
 ```
 
@@ -122,7 +120,7 @@ The versioning follows a simple scheme:
 
 ## 7. Contributing
 
-COOP-OS evolves through a structured proposal process:
+Mutua evolves through a structured proposal process:
 
 1. **Submit an RFC** — Create a proposal in `04_RFC/` following the provided template.
 2. **State the change clearly** — What is being modified and why.
@@ -151,8 +149,8 @@ All contributions must comply with the [COSL-1.0](./LICENSE.md) license.
 ## 9. Contact
 
 **Maintainer:** Charles Tison
-**Project:** COOP-OS — Cooperative Operating System
+**Project:** Mutua
 
 ---
 
-> *"Based on the Cooperative OS — Licensed under COSL-1.0 — Charles Tison"*
+> *"Based on Mutua — Licensed under COSL-1.0 — Charles Tison"*

@@ -1,6 +1,6 @@
 # 04_RFC
 
-The patch system of COOP-OS — a structured process for proposing and
+The patch system of Mutua — a structured process for proposing and
 ratifying changes to the governance framework.
 
 ## Contents
@@ -9,6 +9,6 @@ ratifying changes to the governance framework.
 
 ## Notes
 
-RFCs stored here concern the COOP-OS framework itself.
+RFCs stored here concern the Mutua framework itself.
 Jurisdiction-specific RFCs (triggered by law changes) live in
 `03_JURISDICTIONS/<jur>/RFC/`.

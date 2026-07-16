@@ -1,6 +1,6 @@
 # 00_CORE
 
-The kernel of COOP-OS — non-negotiable foundational principles that all
+The kernel of Mutua — non-negotiable foundational principles that all
 governance layers build upon.
 
 ## Contents

@@ -1,4 +1,4 @@
-# Cooperative Operating System License (COSL-1.0)
+# Mutua License (COSL-1.0)
 
 **Version:** 1.0 — Draft
 **Maintainer:** Charles Tison
@@ -23,7 +23,7 @@ This license prioritizes clarity, enforceability, and real-world applicability.
 
 ## 1. Definitions
 
-**"The System"** refers to the complete set of documents, templates, and frameworks constituting the Cooperative OS, including but not limited to: charter, foundational principles, governance structures, and operational guidelines.
+**"The System"** refers to the complete set of documents, templates, and frameworks constituting Mutua, including but not limited to: charter, foundational principles, governance structures, and operational guidelines.
 
 **"Modified Version"** means any adaptation, translation, localization, or modification of the System, whether in whole or in part.
 
@@ -48,7 +48,7 @@ Subject to compliance with the conditions set forth in this license, any person 
 
 Any use or distribution of the System, whether original or modified, must include the following notice in a reasonably prominent location:
 
-> "Based on the Cooperative OS — Licensed under COSL-1.0 — Charles Tison"
+> "Based on Mutua — Licensed under COSL-1.0 — Charles Tison"
 
 ### 3.2 Share-Alike (Copyleft)
 
@@ -86,7 +86,7 @@ Forks and derivative works are permitted, subject to the following conditions:
 
 1. **Traceability** — The lineage from the original System must remain identifiable.
 2. **No misrepresentation** — A fork must not mislead others regarding its origin or relationship to the original System.
-3. **No false endorsement** — A fork may not present itself as the official version of the Cooperative OS without explicit authorization from the Maintainer.
+3. **No false endorsement** — A fork may not present itself as the official version of Mutua without explicit authorization from the Maintainer.
 
 ---
 

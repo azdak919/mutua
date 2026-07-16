@@ -69,4 +69,4 @@ Long-term structural integrity is maintained through meaningful economic ties be
 
 ---
 
-*This document defines the foundational principles of the Cooperative OS. These elements are protected under Section 4 of the [COSL-1.0](../LICENSE.md) and may be adapted to local context, provided their intent is preserved.*
+*This document defines the foundational principles of Mutua. These elements are protected under Section 4 of the [COSL-1.0](../LICENSE.md) and may be adapted to local context, provided their intent is preserved.*

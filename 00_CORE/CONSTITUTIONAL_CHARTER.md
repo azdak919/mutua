@@ -8,7 +8,7 @@
 
 ## 1. Nature of the Agreement
 
-This Charter constitutes a binding agreement between the organization and its members. By joining, every member accepts the Cooperative OS as the governing framework of the entity and commits to operating within its principles and processes.
+This Charter constitutes a binding agreement between the organization and its members. By joining, every member accepts Mutua as the governing framework of the entity and commits to operating within its principles and processes.
 
 ---
 

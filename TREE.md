@@ -1,4 +1,4 @@
-# COOP-OS — Repository Structure
+# Mutua — Repository Structure
 
 **Last updated:** 2026-04-13 (rev 3)
 
@@ -12,7 +12,7 @@
 ---
 
 ```text
-COOP-OS/
+mutua/
 │
 ├── 00_CORE/
 │   ├── README.md                                  ✅
@@ -99,7 +99,7 @@ COOP-OS/
 │       ├── release_bot.py                         🤖
 │       └── repo_health_bot.py                     🤖  (structural health checks + RFC generation)
 │
-├── 08_ADOPTERS/                                   ✅  (registry of COOP-OS adopting organizations)
+├── 08_ADOPTERS/                                   ✅  (registry of Mutua adopting organizations)
 │   ├── README.md                                  ✅  (adopter registry index and how-to-register)
 │   └── LES_ERABLES_QC/                            ✅  (hypothetical demo — intergenerational housing coop, QC)
 │       ├── README.md                              ✅

@@ -2,13 +2,13 @@
 
 **Juridiction :** Canada > Québec (CA/QC)
 **Loi applicable :** Loi sur les coopératives (RLRQ, c. C-67.2), Titre II.1 (art. 226.1+)
-**Version COOP-OS :** 1.0-beta_CA-QC
+**Version Mutua :** 1.0-beta_CA-QC
 **Basé sur :** [`06_RELEASES/v1.0-beta_CA-QC.md`](../../../06_RELEASES/v1.0-beta_CA-QC.md)
-**Statut du document :** Hypothétique — Démonstration COOP-OS
+**Statut du document :** Hypothétique — Démonstration Mutua
 
-> **Avertissement :** Ce document est hypothétique et produit à titre d'illustration du cadre COOP-OS. Il ne constitue pas un avis juridique et n'a pas été déposé auprès du Registraire des entreprises du Québec. Tout document équivalent destiné à un dépôt officiel doit être validé par un conseiller juridique qualifié.
+> **Avertissement :** Ce document est hypothétique et produit à titre d'illustration du cadre Mutua. Il ne constitue pas un avis juridique et n'a pas été déposé auprès du Registraire des entreprises du Québec. Tout document équivalent destiné à un dépôt officiel doit être validé par un conseiller juridique qualifié.
 
-> **Attribution :** *« Basé sur le Cooperative OS — Sous licence COSL-1.0 — Charles Tison »*
+> **Attribution :** *« Basé sur Mutua — Sous licence COSL-1.0 — Charles Tison »*
 
 ---
 
@@ -42,7 +42,7 @@ La coopérative a pour objet :
 
 *(Réf. : art. 3, 222, 226.1)*
 
-**Correspondance COOP-OS :** L'objet constitue la mission au sens du Core (Section 1). Toute modification à cet article est assujettie au processus de sauvegarde de la mission (Constitutional Charter, §4) en plus des exigences légales.
+**Correspondance Mutua :** L'objet constitue la mission au sens du Core (Section 1). Toute modification à cet article est assujettie au processus de sauvegarde de la mission (Constitutional Charter, §4) en plus des exigences légales.
 
 ---
 
@@ -86,7 +86,7 @@ Toute personne ou société — notamment les organisations communautaires, les 
 
 **Note légale :** La coopérative comporte plus de deux catégories de membres, satisfaisant à l'exigence minimale de l'article 226.1. Les membres de soutien n'ont pas droit à la ristourne. Ils peuvent être fondateurs, à condition de constituer une minorité des signataires fondateurs.
 
-**Correspondance COOP-OS :** Voir [`CONCORDANCE.md`](../../../03_JURISDICTIONS/CA/QC/CONCORDANCE.md), Section 3, pour la correspondance entre les catégories de membres et les rôles COOP-OS (Contributor, Domain Maintainer, Lead Maintainer).
+**Correspondance Mutua :** Voir [`CONCORDANCE.md`](../../../03_JURISDICTIONS/CA/QC/CONCORDANCE.md), Section 3, pour la correspondance entre les catégories de membres et les rôles Mutua (Contributor, Domain Maintainer, Lead Maintainer).
 
 ---
 
@@ -99,7 +99,7 @@ Pour être admis·e comme membre, toute personne ou société doit :
 1. satisfaire aux conditions d'admissibilité de sa catégorie (art. 5);
 2. présenter une demande d'adhésion écrite au conseil d'administration;
 3. souscrire et payer le nombre de parts sociales de qualification déterminé à l'article 7;
-4. prendre connaissance et accepter les termes de la Constitutional Charter du Cooperative OS.
+4. prendre connaissance et accepter les termes de la Constitutional Charter de Mutua.
 
 *(Réf. : art. 51, 38.3)*
 
@@ -149,7 +149,7 @@ La coopérative peut émettre des parts privilégiées dont les caractéristique
 
 *(Réf. : art. 46)*
 
-**Correspondance COOP-OS :** La souscription de parts constitue le niveau de base de la responsabilité économique (Core, §6). Le règlement de régie interne prévoit des engagements financiers additionnels pour les rôles de Domain Maintainer et Lead Maintainer.
+**Correspondance Mutua :** La souscription de parts constitue le niveau de base de la responsabilité économique (Core, §6). Le règlement de régie interne prévoit des engagements financiers additionnels pour les rôles de Domain Maintainer et Lead Maintainer.
 
 ---
 
@@ -181,7 +181,7 @@ Le mandat des administrateurs est de **deux (2) ans**, renouvelable. Un système
 
 *(Réf. : art. 78)*
 
-**Correspondance COOP-OS :** Les administrateurs du CA correspondent aux rôles de Domain Maintainer et Lead Maintainer. Le président·e du CA correspond au Lead Maintainer. La progression COOP-OS (GOVERNANCE_FRAMEWORK, §4) opère comme processus de recommandation; l'assemblée générale conserve le pouvoir d'élection.
+**Correspondance Mutua :** Les administrateurs du CA correspondent aux rôles de Domain Maintainer et Lead Maintainer. Le président·e du CA correspond au Lead Maintainer. La progression Mutua (GOVERNANCE_FRAMEWORK, §4) opère comme processus de recommandation; l'assemblée générale conserve le pouvoir d'élection.
 
 ---
 
@@ -196,7 +196,7 @@ La coopérative constitue et maintient une réserve générale conformément à 
 
 *(Réf. : art. 146, 149)*
 
-**Correspondance COOP-OS :** Cet article donne force légale au principe de réserves indivisibles du Core (§6) et à la clause de nullité de la démutualization (Constitutional Charter, §5).
+**Correspondance Mutua :** Cet article donne force légale au principe de réserves indivisibles du Core (§6) et à la clause de nullité de la démutualization (Constitutional Charter, §5).
 
 ---
 
@@ -229,13 +229,13 @@ En cas de liquidation, après le paiement des dettes et le remboursement des par
 
 *(Réf. : art. 185, 188, 257+)*
 
-**Correspondance COOP-OS :** Alignement direct avec la clause de nullité de la démutualization (Constitutional Charter, §5).
+**Correspondance Mutua :** Alignement direct avec la clause de nullité de la démutualization (Constitutional Charter, §5).
 
 ---
 
 ## Article 13 — Règlement de régie interne
 
-Les modalités de fonctionnement de la coopérative, incluant les processus de gouvernance du Cooperative OS (délibération, période de refroidissement, progression, contribution), sont définies dans le [règlement de régie interne](./REGLEMENT_REGIE_INTERNE.md) adopté par l'assemblée générale.
+Les modalités de fonctionnement de la coopérative, incluant les processus de gouvernance de Mutua (délibération, période de refroidissement, progression, contribution), sont définies dans le [règlement de régie interne](./REGLEMENT_REGIE_INTERNE.md) adopté par l'assemblée générale.
 
 *(Réf. : art. 45)*
 
@@ -243,7 +243,7 @@ Les modalités de fonctionnement de la coopérative, incluant les processus de g
 
 ## Article 14 — Cadre opérationnel
 
-La coopérative adopte le Cooperative OS (COOP-OS), version 1.0-beta_CA-QC, comme cadre opérationnel de gouvernance, dans le respect de la loi applicable et des présents statuts. En cas de conflit, la hiérarchie des normes définie dans [`CONCORDANCE.md`](../../../03_JURISDICTIONS/CA/QC/CONCORDANCE.md), Section 5, s'applique.
+La coopérative adopte Mutua (Mutua), version 1.0-beta_CA-QC, comme cadre opérationnel de gouvernance, dans le respect de la loi applicable et des présents statuts. En cas de conflit, la hiérarchie des normes définie dans [`CONCORDANCE.md`](../../../03_JURISDICTIONS/CA/QC/CONCORDANCE.md), Section 5, s'applique.
 
 ---
 
@@ -259,4 +259,4 @@ La coopérative adopte le Cooperative OS (COOP-OS), version 1.0-beta_CA-QC, comm
 
 ---
 
-*Ce document est hypothétique et produit à titre de démonstration du Cooperative OS. Basé sur le Cooperative OS — Sous licence COSL-1.0 — Charles Tison. Document source : [`06_RELEASES/v1.0-beta_CA-QC.md`](../../../06_RELEASES/v1.0-beta_CA-QC.md).*
+*Ce document est hypothétique et produit à titre de démonstration de Mutua. Basé sur Mutua — Sous licence COSL-1.0 — Charles Tison. Document source : [`06_RELEASES/v1.0-beta_CA-QC.md`](../../../06_RELEASES/v1.0-beta_CA-QC.md).*

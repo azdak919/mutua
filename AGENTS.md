@@ -5,12 +5,12 @@ working in or contributing to this repository.
 
 ---
 
-## What COOP-OS is — and is not
+## What Mutua is — and is not
 
-**COOP-OS is not a software product for end users, and not a Word-style document generator.**
+**Mutua is not a software product for end users, and not a Word-style document generator.**
 
 The name "Operating System" is an organizational metaphor, not a technical claim.
-COOP-OS is a **modular governance framework** — a structured set of documents,
+Mutua is a **modular governance framework** — a structured set of documents,
 templates, and legal adapters that any cooperative enterprise can adopt to govern itself.
 
 The web handbook path is a **governance compiler** (IR → jurisdiction → editorial → render).
@@ -49,10 +49,10 @@ Think of it as the equivalent of an OS for organizations:
 - `05_OPERATIONS/` is the user space — operational templates for day-to-day management.
 - `06_RELEASES/` is the release track — versioned stable snapshots.
 - `07_AUTOMATION/` is the maintenance tooling — scripts that help keep legal references current.
-- `08_ADOPTERS/` is the community registry — organizations that have adopted COOP-OS and published their adapted statutes.
+- `08_ADOPTERS/` is the community registry — organizations that have adopted Mutua and published their adapted statutes.
 
 The **core product** is the governance documents (Markdown files). A new cooperative
-adopts COOP-OS by reading, adapting, and implementing those documents — not by running code.
+adopts Mutua by reading, adapting, and implementing those documents — not by running code.
 
 ---
 
@@ -62,7 +62,7 @@ Each numbered directory contains a `README.md` with a short description.
 The full annotated map with completion status is in `TREE.md`.
 
 ```text
-COOP-OS/
+mutua/
 ├── 00_CORE/              Foundational principles: mission, charter, core values
 ├── 01_GOVERNANCE/        Governance mechanics: roles, decision process, contribution
 ├── 02_LEGAL/             Jurisdiction-agnostic legal templates (bylaws, internal rules)
@@ -76,11 +76,11 @@ COOP-OS/
 ├── 06_RELEASES/          Versioned stable snapshots of the framework
 ├── 07_AUTOMATION/        Maintenance scripts — NOT part of the governance framework
 │   └── BOTS/             Python bots that monitor law changes and trigger RFCs
-├── 08_ADOPTERS/          Registry of organizations that have adopted COOP-OS
+├── 08_ADOPTERS/          Registry of organizations that have adopted Mutua
 │   └── <SLUG_JUR>/       Each adopter has its own subfolder with completed statutes
 ├── 99_ARCHIVE/           Deprecated documents and historical records
 ├── AGENTS.md             This file
-├── LICENSE.md            COSL-1.0 — Cooperative Operating System License
+├── LICENSE.md            COSL-1.0 — Mutua License
 ├── README.md             Project overview and adoption guide
 └── TREE.md               Annotated repository map with completion status
 ```
@@ -172,17 +172,17 @@ See `07_AUTOMATION/TOP_DOWN_ADAPTATION.md`.
 |---|---|
 | **Core** | The non-negotiable foundational layer (`00_CORE/`). Do not propose changes that weaken it. |
 | **RFC** | The only legitimate way to propose changes to the framework. Use the template in `04_RFC/`. |
-| **Main-project RFC** | A proposal to change the COOP-OS framework itself. Stored in `04_RFC/`. |
+| **Main-project RFC** | A proposal to change the Mutua framework itself. Stored in `04_RFC/`. |
 | **Jurisdiction RFC** | A bot-generated RFC triggered by a local law change. Stored in `03_JURISDICTIONS/<jur>/RFC/`, not in `04_RFC/`. |
 | **Jurisdiction module** | A folder under `03_JURISDICTIONS/` adapting the universal framework to a local legal system. |
 | **REF/** | A per-jurisdiction folder of stable reference files: `BLUEPRINT.json` (machine-readable metadata) and `AI_PROMPT.md` (ready-to-use AI prompts for adopters). Not auto-updated by bots. |
 | **BLUEPRINT.json** | Machine-readable jurisdiction metadata in `REF/`. Describes laws, documents, language policy, and templates. Template at `03_JURISDICTIONS/TEMPLATE/BLUEPRINT.json.template`. |
 | **_BOT.md / governance doc pairing** | Every governance doc (e.g. `CONCORDANCE.md`) must reference its `_BOT.md` counterpart, and vice versa. `_BOT.md` files always have an **English title** for bot compatibility; values may be in the jurisdiction language. |
-| **Concordance** | The mapping between COOP-OS concepts and local legal equivalents. |
+| **Concordance** | The mapping between Mutua concepts and local legal equivalents. |
 | **72-hour cooling-off** | Mandatory reflection period before any major decision is finalized. |
 | **Maintainer** | A role, not a person per se. Authority is earned through contribution, not assigned. |
 | **COSL-1.0** | The project's own license — cooperative-aligned, share-alike, with core protections. |
-| **Adopter** | An organization that has implemented COOP-OS and published its adapted documents in `08_ADOPTERS/`. |
+| **Adopter** | An organization that has implemented Mutua and published its adapted documents in `08_ADOPTERS/`. |
 
 ---
 
@@ -203,4 +203,4 @@ See `07_AUTOMATION/TOP_DOWN_ADAPTATION.md`.
 
 ---
 
-*This file is maintained as part of COOP-OS and governed by the [COSL-1.0](./LICENSE.md).*
+*This file is maintained as part of Mutua and governed by the [COSL-1.0](./LICENSE.md).*

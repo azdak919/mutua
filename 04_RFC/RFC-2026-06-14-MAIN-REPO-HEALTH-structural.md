@@ -34,7 +34,7 @@ Review each issue listed in Section 1 and apply the appropriate correction:
 
 ## 3. Supporting Evidence
 
-Automated structural scan of the repository on 2026-06-14. The repo-health bot checks: (1) internal Markdown link targets, (2) required files in each jurisdiction folder, (3) RFC template availability. These checks are inspired by copyleft link-checking tools (GPL v2 spirit) and adapted for the COOP-OS governance framework.
+Automated structural scan of the repository on 2026-06-14. The repo-health bot checks: (1) internal Markdown link targets, (2) required files in each jurisdiction folder, (3) RFC template availability. These checks are inspired by copyleft link-checking tools (GPL v2 spirit) and adapted for the Mutua governance framework.
 
 ---
 
