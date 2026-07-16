@@ -3,7 +3,7 @@
 **Des coopératives claires, sous la loi de leur lieu.**  
 *Clarté collective.*
 
-Mutua is the open protocol and studio that help people found and run co‑operatives under local law — with coherent rules, honest maturity grades, and resistance to capture.
+Mutua est l’infrastructure ouverte qui aide à concevoir une coopérative sous la loi de son lieu, avec des règles cohérentes, une maturité honnête et une résistance à la capture.
 
 ## Start here
 
@@ -14,6 +14,8 @@ Mutua is the open protocol and studio that help people found and run co‑operat
 | Stewardship | [`MUTUA-STEWARDSHIP-COVENANT.md`](./MUTUA-STEWARDSHIP-COVENANT.md) |
 | Atlas | [`atlas.html`](./atlas.html) |
 | Studio | https://azdak919.github.io/mutua-studio/ |
+| Statut public | [`status.html`](./status.html) |
+| Dashboard technique | [`forge.html`](./forge.html) |
 
 ## Ecosystem
 
@@ -26,6 +28,18 @@ Mutua is the open protocol and studio that help people found and run co‑operat
 | **Mutua Forge** | [mutua-ops](https://github.com/azdak919/mutua-ops) |
 
 See [ECOSYSTEM.md](./ECOSYSTEM.md).
+
+## Local et tests
+
+```bash
+python3 -m http.server 8080 --directory ..
+# ouvrir http://localhost:8080/work/
+npm install
+npm test
+npm run test:visual
+```
+
+Ce dépôt possède le Hub, Atlas et le design system canonique. Les projections sûres sont générées par `mutua-ops`; les règles juridiques restent dans `mutua-jurisdictions`. Responsabilité et contact : owner `azdak919`, processus dans [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 ## License and reuse
 
