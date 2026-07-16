@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mutua Atlas — Juridictions</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root { --ink:#0c1222; --muted:#5b6575; --paper:#f3f5f7; --accent:#0f766e; --border:#d8dee6; }
+    body { margin:0; font-family:"Instrument Sans",system-ui,sans-serif; background:var(--paper); color:var(--ink); }
+    header { max-width:1100px; margin:0 auto; padding:1.25rem; display:flex; gap:1rem; align-items:center; }
+    header a { color:var(--accent); text-decoration:none; font-weight:600; }
+    h1 { font-family:Fraunces,Georgia,serif; font-size:1.9rem; margin:0; letter-spacing:-0.02em; }
+    main { max-width:1100px; margin:0 auto; padding:0 1.25rem 3rem; }
+    .lead { color:var(--muted); max-width:40rem; }
+    .filters { display:flex; flex-wrap:wrap; gap:0.6rem; margin:1.25rem 0; }
+    input, select { padding:0.55rem 0.75rem; border:1px solid var(--border); border-radius:10px; font:inherit; background:#fff; }
+    table { width:100%; border-collapse:collapse; background:#fff; border-radius:12px; overflow:hidden; border:1px solid var(--border); }
+    th, td { text-align:left; padding:0.65rem 0.75rem; border-bottom:1px solid var(--border); font-size:0.92rem; }
+    th { background:#eef2f5; font-weight:600; }
+    .grade { font-weight:700; font-size:0.8rem; padding:0.15rem 0.45rem; border-radius:999px; }
+    .S0 { background:#fef3c7; } .S1 { background:#ffedd5; } .S2 { background:#ccfbf1; } .S3 { background:#a7f3d0; }
+    .warn { margin:1rem 0; padding:0.85rem 1rem; background:#fff7ed; border:1px solid #fed7aa; border-radius:12px; font-size:0.9rem; }
+    footer { max-width:1100px; margin:0 auto; padding:1.5rem 1.25rem; color:var(--muted); font-size:0.85rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="./">← Mutua</a>
+    <h1>Mutua Atlas</h1>
+  </header>
+  <main>
+    <p class="lead">Catalogue des juridictions Mutua : grade, fraîcheur et accès à Studio. L’Atlas n’est <strong>pas</strong> une source de droit — les règles restent dans chaque module de <code>mutua-jurisdictions</code>.</p>
+    <div class="warn">Ne copiez jamais le droit d’un lieu vers un autre. Le comparateur conceptuel, s’il existe plus tard, restera accompagné d’avertissements permanents.</div>
+    <div class="filters">
+      <input id="q" type="search" placeholder="Rechercher…" style="min-width:14rem" />
+      <select id="grade"><option value="">Tous grades</option><option>S0</option><option>S1</option><option>S2</option><option>S3</option></select>
+      <select id="country"><option value="">Tous pays</option></select>
+    </div>
+    <p id="count" class="lead"></p>
+    <table>
+      <thead><tr><th>Lieu</th><th>Pays</th><th>Grade</th><th>Loi (pointeur)</th><th>Vérifié</th><th></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </main>
+  <footer>Registry dérivé · packs générés par Mutua Forge · COSL-1.0 Draft · <a href="./cosl.html">À propos de COSL</a></footer>
+  <script>
+  (function () {
+    var ALL = [];
+    function esc(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
+    function render() {
+      var q = document.getElementById('q').value.toLowerCase();
+      var g = document.getElementById('grade').value;
+      var c = document.getElementById('country').value;
+      var list = ALL.filter(function (j) {
+        if (g && j.grade !== g) return false;
+        if (c && j.country !== c) return false;
+        if (!q) return true;
+        var hay = [j.id, j.leaf_path, j.law_name, j.names && j.names.en, j.names && j.names.fr].join(' ').toLowerCase();
+        return hay.indexOf(q) !== -1;
+      });
+      document.getElementById('count').textContent = list.length + ' juridiction(s)';
+      var tb = document.getElementById('rows');
+      tb.innerHTML = '';
+      list.forEach(function (j) {
+        var name = (j.names && (j.names.fr || j.names.en)) || j.id;
+        var tr = document.createElement('tr');
+        tr.innerHTML = '<td><strong>' + esc(name) + '</strong><br><code>' + esc(j.id) + '</code></td>' +
+          '<td>' + esc(j.country) + '</td>' +
+          '<td><span class="grade ' + esc(j.grade) + '">' + esc(j.grade) + '</span></td>' +
+          '<td>' + esc(j.law_name || '—') + (j.source_url ? ' <a href="' + esc(j.source_url) + '" rel="noopener" target="_blank">source</a>' : '') + '</td>' +
+          '<td>' + esc(j.last_verified || '—') + '</td>' +
+          '<td><a href="https://azdak919.github.io/mutua-studio/web/generate.html?jur=' + encodeURIComponent(j.id) + '">Studio</a></td>';
+        tb.appendChild(tr);
+      });
+    }
+    // Registry may live on studio pages; try multiple URLs
+    var urls = [
+      'https://azdak919.github.io/mutua-studio/web/assets/jurisdictions/registry.json',
+      'https://azdak919.github.io/mutua-studio/public/registry/index.json',
+      'https://raw.githubusercontent.com/azdak919/mutua-jurisdictions/main/registry/registry.json'
+    ];
+    function tryLoad(i) {
+      if (i >= urls.length) { document.getElementById('count').textContent = 'Registry indisponible hors ligne.'; return; }
+      fetch(urls[i], { cache: 'no-store' }).then(function (r) {
+        if (!r.ok) throw new Error('fail');
+        return r.json();
+      }).then(function (reg) {
+        ALL = reg.jurisdictions || [];
+        var countries = {};
+        ALL.forEach(function (j) { countries[j.country] = true; });
+        var sel = document.getElementById('country');
+        Object.keys(countries).sort().forEach(function (c) {
+          var o = document.createElement('option'); o.value = c; o.textContent = c; sel.appendChild(o);
+        });
+        render();
+      }).catch(function () { tryLoad(i + 1); });
+    }
+    ['q','grade','country'].forEach(function (id) {
+      document.getElementById(id).addEventListener('input', render);
+      document.getElementById(id).addEventListener('change', render);
+    });
+    tryLoad(0);
+  })();
+  </script>
+</body>
+</html>
