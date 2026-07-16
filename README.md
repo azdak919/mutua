@@ -4,68 +4,61 @@
 
 > Mutua helps people found and run a co‑operative under local law, with internal rules that are coherent, predictable, and hard to capture.
 
-This repository is the **public hub** of the Mutua ecosystem — vision, onboarding, and the front door.  
-It is **not** the place for jurisdiction law modules, the product compiler, or bots.
+## This repository’s identity
+
+`azdak919/mutua` is the **original historical repository** of the project.
+
+1. Created as **`coop-os-draft`**
+2. Renamed to **`mutua`**
+3. Later **split** into an ecosystem (`mutua-spec`, `mutua-jurisdictions`, `mutua-studio`, `mutua-ops`)
+
+It is **not** a greenfield “empty hub”. It keeps the **full Git history** of the unified project.  
+Active product/law/bot development now happens in the sibling repositories; this repo is the **public front door**.
+
+| Marker | Meaning |
+|--------|---------|
+| Tag [`legacy-monorepo-final`](https://github.com/azdak919/mutua/releases/tag/legacy-monorepo-final) | Last unified monorepo tree (pre-hub split) |
+| [`mutua-legacy`](https://github.com/azdak919/mutua-legacy) | Optional archival mirror of that monorepo tip |
+
+**GitHub owner:** `azdak919` only (no `mutua-org` organization).
 
 ## Start here (≈ 15 minutes)
 
 | Time | Do this |
 |------|---------|
-| 3 min | Skim this README + [ECOSYSTEM.md](./ECOSYSTEM.md) |
-| 5 min | Open the [landing page](./index.html) (`python3 -m http.server`) |
-| 7 min | Read the Constitution: [`SOUL.md`](./SOUL.md) (canonical also in [mutua-spec](https://github.com/azdak919/mutua-spec)) |
+| 3 min | This README + [ECOSYSTEM.md](./ECOSYSTEM.md) |
+| 5 min | [Landing](./index.html) or https://azdak919.github.io/mutua/ |
+| 7 min | Constitution: [`SOUL.md`](./SOUL.md) **(canonical)** |
 
-## Why Mutua?
-
-Founders hit structural fog: expensive counsel too early, Word templates that lie, rules that contradict each other, organizations that get captured. Mutua attacks the fog — **not** by inventing parallel law, but by making local law **intelligible and actionable** around a stable Core of intents.
-
-## What Mutua is / is not
-
-| Is | Is not |
-|----|--------|
-| Open protocol + studio for co‑ops | Political movement |
-| Local-law first | Official source of law |
-| Coherent document packs | Automatic compliance guarantee |
-| Bots for maintenance | AI that replaces lawyers |
-
-## Ecosystem repositories
+## Ecosystem
 
 | Repository | Responsibility |
 |------------|----------------|
-| **[mutua](https://github.com/azdak919/mutua)** *(this repo)* | Hub, vision, site, contributor map |
-| **[mutua-spec](https://github.com/azdak919/mutua-spec)** | Constitution (`SOUL.md`) + Standard (Core, governance, RFCs, license) |
-| **[mutua-jurisdictions](https://github.com/azdak919/mutua-jurisdictions)** | Local law modules, G20 registry, releases |
-| **[mutua-studio](https://github.com/azdak919/mutua-studio)** | Founder product: hub UI, wizard, compiler |
-| **[mutua-ops](https://github.com/azdak919/mutua-ops)** | Bots, scripts, GitHub Actions, LLM work packages |
+| **[mutua](https://github.com/azdak919/mutua)** *(this repo)* | Hub, landing, **canonical SOUL**, governance entry |
+| **[mutua-spec](https://github.com/azdak919/mutua-spec)** | Mutua Standard (Core, RFCs, license); distributed SOUL copy + CI sync |
+| **[mutua-jurisdictions](https://github.com/azdak919/mutua-jurisdictions)** | All jurisdiction modules (single repo) |
+| **[mutua-studio](https://github.com/azdak919/mutua-studio)** | Founder product (wizard & compiler) |
+| **[mutua-ops](https://github.com/azdak919/mutua-ops)** | Bots, CI, work packages |
+| **[mutua-legacy](https://github.com/azdak919/mutua-legacy)** | Archive of monorepo tip |
 
-```text
-Local statute  →  Mutua Standard intents  →  Jurisdiction pack  →  Studio documents
-                      ↑ SOUL.md (constitution)
-                      ↑ bots maintain; humans arbitrate law
-```
+Config: [`ecosystem.yaml`](./ecosystem.yaml) (`github_owner: azdak919`).
+
+## What this hub must / must not contain
+
+**Must:** landing, README, ecosystem map, canonical `SOUL.md`, governance orientation, links.
+
+**Must not:** full jurisdiction corpus, Studio compiler as product home, active bot code, duplicated packs as SSOT.
 
 ## For founders
 
-1. Open **[mutua-studio](https://github.com/azdak919/mutua-studio)**  
-2. Choose your jurisdiction (check maturity grade)  
-3. Complete the guided path  
-4. Export documents + validation dossier  
-5. Review with a qualified professional before filing  
-
-## For contributors
-
-See [CONTRIBUTING.md](./CONTRIBUTING.md).  
-Pick a surface: Standard, a jurisdiction leaf, Studio UX, or Ops bots — **never edit three worlds in one PR**.
+1. https://azdak919.github.io/mutua-studio/  
+2. Choose jurisdiction · check grade · guided path · export · professional validation  
 
 ## Constitution
 
-**[`SOUL.md`](./SOUL.md)** is the Constitution of the project.  
-Before any material change, apply the **coherence test** (§11).
+**[`SOUL.md`](./SOUL.md) is the only editable Constitution.**  
+`mutua-spec` carries a distributed copy checked by CI.
 
 ## License
 
-See [LICENSE.md](./LICENSE.md) (COSL‑1.0). Normative copy also ships with [mutua-spec](https://github.com/azdak919/mutua-spec).
-
-## Status
-
-Ecosystem split executed from the former monorepo. Full pre-split history remains in this repository’s git history. Active development of law modules, product, and bots happens in the dedicated repos above.
+[LICENSE.md](./LICENSE.md) (COSL‑1.0).

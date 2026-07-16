@@ -1,0 +1,12 @@
+# Single source for GitHub owner — future org transfer without deep rewrites
+github_owner: azdak919
+repos:
+  hub: mutua
+  spec: mutua-spec
+  jurisdictions: mutua-jurisdictions
+  studio: mutua-studio
+  ops: mutua-ops
+  legacy: mutua-legacy
+pages_base: "https://azdak919.github.io"
+canonical_soul: "https://github.com/azdak919/mutua/blob/main/SOUL.md"
+legacy_tag: legacy-monorepo-final

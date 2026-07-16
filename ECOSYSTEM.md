@@ -1,77 +1,56 @@
 # Mutua ecosystem map
 
-Read this after the hub README. Goal: understand responsibilities in **under ten minutes**.
+**Owner:** `azdak919` (see `ecosystem.yaml`). No GitHub organization is required today.
 
 ## Repositories
 
-### `mutua` — Hub (this repo)
+### `mutua` — Hub (this repo, historical root)
 
-- Landing (`index.html`)
-- Vision & onboarding docs
-- Pointer to Constitution
-- **Does not** ship jurisdiction sources, compiler runtime, or bot code as product
+- Original repo (`coop-os-draft` → `mutua`)
+- Landing + canonical `SOUL.md`
+- Full Git history of the monorepo era
+- Tag `legacy-monorepo-final` = last unified tree
 
-### `mutua-spec` — Constitution & Standard
+### `mutua-spec` — Standard
 
-- `SOUL.md` — constitutional intent
-- `00_CORE/` — principles + `core_intents.json`
-- `01_GOVERNANCE/` — roles & process
-- `02_LEGAL/` — universal templates (planned)
-- `04_RFC/` — changes to the *standard*
-- `LICENSE.md` — COSL‑1.0
+- Core intents, governance process, Standard RFCs, license
+- Distributed `SOUL.md` copy (CI must match hub)
+- History: `git filter-repo` from `mutua`
 
-**Versioning:** semantic versions of the Standard (`SPEC-x.y.z`).  
-**Breaking intent changes** require RFC + human quorum — never bots alone.
+### `mutua-jurisdictions` — Law modules
 
-### `mutua-jurisdictions` — Local law knowledge
-
-- One folder tree per place (`CA/QC`, `FR`, `AU/NSW`, …)
-- Concordance, templates, bot configs, blueprints
-- `G20_REGISTRY.json`, runtime manifests, releases
-
-**Versioning:** per-leaf semver when packs publish.  
-**Grades:** S0 scaffold → S1 mapped → S2 reviewed → S3 certified → SX deprecated.
+- All leaves in one repo; each leaf is an LLM-local unit
+- History: `git filter-repo` from `mutua` (`03_JURISDICTIONS` → root)
 
 ### `mutua-studio` — Product
 
-- Public hub UI + multi-step wizard
-- Governance compiler (IR → jurisdiction → render)
-- Consumes **packs**; does not own statute text
+- UI + compiler; consumes packs
+- History: `git filter-repo` from `mutua` (`web/`, `index.html`)
 
-**Versioning:** app releases independent of law packs (pin pack versions).
+### `mutua-ops` — Forge
 
-### `mutua-ops` — Maintenance factory
+- Bots + workflows + scripts
+- Requires `MUTUA_*_ROOT` or sibling clones
+- History: `git filter-repo` from `mutua`
 
-- Python bots + GitHub Actions + generator scripts
-- LLM **work package** contract (local context only)
-- Policies for auto-merge vs human gates
+### `mutua-legacy` — Archive
+
+- Mirror of monorepo tip for archival browsing
+
+## Pages
+
+| Site | URL |
+|------|-----|
+| Hub | https://azdak919.github.io/mutua/ |
+| Studio | https://azdak919.github.io/mutua-studio/ |
+
+Future custom domains (`mutua.pro`, etc.) are undecided — do not hardcode them as live.
 
 ## Dependencies
 
 ```text
-mutua-studio  --reads-->  packs derived from mutua-jurisdictions
-mutua-ops     --PRs---->  mutua-jurisdictions, mutua-spec (rare)
-mutua-spec    --constrains--> all leaves (intent IDs)
-mutua         --links-->  all (no runtime dependency)
+mutua-studio  --reads-->  packs (from jurisdictions via ops generation)
+mutua-ops     --PRs---->  mutua-jurisdictions (+ rarely mutua-spec)
+mutua-spec    --constrains--> jurisdictions (intent IDs)
+mutua         --links-->  all (canonical SOUL)
 ```
-
-## Releases
-
-| Artifact | Produced by | Consumed by |
-|----------|-------------|-------------|
-| Standard tag | humans on mutua-spec | leaf `spec_compat`, docs |
-| Jurisdiction release notes | release bot + humans | Atlas / Studio badges |
-| Runtime packs | ops scripts / CI | Studio |
-| Studio app | studio CI | founders |
-
-## Single source of truth rules
-
-1. **SOUL / intents** → mutua-spec only  
-2. **Statute mapping for a place** → that leaf only  
-3. **UI strings & compiler** → mutua-studio only  
-4. **Bot code** → mutua-ops only  
-5. Everything else is a **derived view** or a **link**
-
-## For LLMs
-
-Never load the whole ecosystem. Use a [work package](https://github.com/azdak919/mutua-ops/blob/main/docs/WORK_PACKAGES.md) scoped to one leaf or one intent.
