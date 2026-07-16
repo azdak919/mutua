@@ -1,0 +1,13 @@
+{
+  "schema_version": "1",
+  "generated_at": "2026-07-16T05:07:15+00:00",
+  "source_commit": "37418cfb059dacd9a0445a96dcdbb03ad9204fae",
+  "version": "1.x",
+  "spec_compat": ">=1.0 <2.0",
+  "schemas": 3,
+  "intents": "present",
+  "open_rfcs": "unknown",
+  "breaking_changes": "unknown",
+  "validation": "source-present",
+  "repository": "mutua-spec"
+}
