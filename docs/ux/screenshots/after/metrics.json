@@ -1,0 +1,522 @@
+[
+  {
+    "name": "home",
+    "viewport": "1920x1080",
+    "scrollWidth": 1920,
+    "clientWidth": 1920,
+    "height": 1728,
+    "title": "Mutua — Concevoir une coopérative claire"
+  },
+  {
+    "name": "atlas",
+    "viewport": "1920x1080",
+    "scrollWidth": 1920,
+    "clientWidth": 1920,
+    "height": 3138,
+    "title": "Mutua Atlas — Explorer les juridictions"
+  },
+  {
+    "name": "jurisdiction",
+    "viewport": "1920x1080",
+    "scrollWidth": 1920,
+    "clientWidth": 1920,
+    "height": 1202,
+    "title": "Québec — Mutua Atlas"
+  },
+  {
+    "name": "studio",
+    "viewport": "1920x1080",
+    "scrollWidth": 1920,
+    "clientWidth": 1920,
+    "height": 1080,
+    "title": "Créer une coopérative · Québec | Mutua"
+  },
+  {
+    "name": "review",
+    "viewport": "1920x1080",
+    "scrollWidth": 1920,
+    "clientWidth": 1920,
+    "height": 1080,
+    "title": "Créer une coopérative · Québec | Mutua"
+  },
+  {
+    "name": "final",
+    "viewport": "1920x1080",
+    "scrollWidth": 1920,
+    "clientWidth": 1920,
+    "height": 1080,
+    "title": "Créer une coopérative · Québec | Mutua"
+  },
+  {
+    "name": "dashboard-overview",
+    "viewport": "1920x1080",
+    "scrollWidth": 1920,
+    "clientWidth": 1920,
+    "height": 7458,
+    "title": "Mutua Forge — Tableau de bord"
+  },
+  {
+    "name": "dashboard-standard",
+    "viewport": "1920x1080",
+    "scrollWidth": 1920,
+    "clientWidth": 1920,
+    "height": 7458,
+    "title": "Mutua Forge — Tableau de bord"
+  },
+  {
+    "name": "dashboard-jurisdictions",
+    "viewport": "1920x1080",
+    "scrollWidth": 1920,
+    "clientWidth": 1920,
+    "height": 7458,
+    "title": "Mutua Forge — Tableau de bord"
+  },
+  {
+    "name": "forge",
+    "viewport": "1920x1080",
+    "scrollWidth": 1920,
+    "clientWidth": 1920,
+    "height": 7458,
+    "title": "Mutua Forge — Tableau de bord"
+  },
+  {
+    "name": "error",
+    "viewport": "1920x1080",
+    "scrollWidth": 1920,
+    "clientWidth": 1920,
+    "height": 1080,
+    "title": "Construire sa coopérative | Mutua"
+  },
+  {
+    "name": "empty",
+    "viewport": "1920x1080",
+    "scrollWidth": 1920,
+    "clientWidth": 1920,
+    "height": 1241,
+    "title": "Mutua Atlas — Explorer les juridictions"
+  },
+  {
+    "name": "loading",
+    "viewport": "1920x1080",
+    "scrollWidth": 1920,
+    "clientWidth": 1920,
+    "height": 1171,
+    "title": "Mutua Atlas — Explorer les juridictions"
+  },
+  {
+    "name": "home",
+    "viewport": "1440x900",
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "height": 1725,
+    "title": "Mutua — Concevoir une coopérative claire"
+  },
+  {
+    "name": "atlas",
+    "viewport": "1440x900",
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "height": 3138,
+    "title": "Mutua Atlas — Explorer les juridictions"
+  },
+  {
+    "name": "jurisdiction",
+    "viewport": "1440x900",
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "height": 1202,
+    "title": "Québec — Mutua Atlas"
+  },
+  {
+    "name": "studio",
+    "viewport": "1440x900",
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "height": 1011,
+    "title": "Créer une coopérative · Québec | Mutua"
+  },
+  {
+    "name": "review",
+    "viewport": "1440x900",
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "height": 1011,
+    "title": "Créer une coopérative · Québec | Mutua"
+  },
+  {
+    "name": "final",
+    "viewport": "1440x900",
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "height": 1048,
+    "title": "Créer une coopérative · Québec | Mutua"
+  },
+  {
+    "name": "dashboard-overview",
+    "viewport": "1440x900",
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "height": 7458,
+    "title": "Mutua Forge — Tableau de bord"
+  },
+  {
+    "name": "dashboard-standard",
+    "viewport": "1440x900",
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "height": 7458,
+    "title": "Mutua Forge — Tableau de bord"
+  },
+  {
+    "name": "dashboard-jurisdictions",
+    "viewport": "1440x900",
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "height": 7458,
+    "title": "Mutua Forge — Tableau de bord"
+  },
+  {
+    "name": "forge",
+    "viewport": "1440x900",
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "height": 7458,
+    "title": "Mutua Forge — Tableau de bord"
+  },
+  {
+    "name": "error",
+    "viewport": "1440x900",
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "height": 900,
+    "title": "Construire sa coopérative | Mutua"
+  },
+  {
+    "name": "empty",
+    "viewport": "1440x900",
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "height": 1241,
+    "title": "Mutua Atlas — Explorer les juridictions"
+  },
+  {
+    "name": "loading",
+    "viewport": "1440x900",
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "height": 1171,
+    "title": "Mutua Atlas — Explorer les juridictions"
+  },
+  {
+    "name": "home",
+    "viewport": "1024x768",
+    "scrollWidth": 1024,
+    "clientWidth": 1024,
+    "height": 1821,
+    "title": "Mutua — Concevoir une coopérative claire"
+  },
+  {
+    "name": "atlas",
+    "viewport": "1024x768",
+    "scrollWidth": 1024,
+    "clientWidth": 1024,
+    "height": 3219,
+    "title": "Mutua Atlas — Explorer les juridictions"
+  },
+  {
+    "name": "jurisdiction",
+    "viewport": "1024x768",
+    "scrollWidth": 1024,
+    "clientWidth": 1024,
+    "height": 1181,
+    "title": "Québec — Mutua Atlas"
+  },
+  {
+    "name": "studio",
+    "viewport": "1024x768",
+    "scrollWidth": 1024,
+    "clientWidth": 1024,
+    "height": 1103,
+    "title": "Créer une coopérative · Québec | Mutua"
+  },
+  {
+    "name": "review",
+    "viewport": "1024x768",
+    "scrollWidth": 1024,
+    "clientWidth": 1024,
+    "height": 1090,
+    "title": "Créer une coopérative · Québec | Mutua"
+  },
+  {
+    "name": "final",
+    "viewport": "1024x768",
+    "scrollWidth": 1024,
+    "clientWidth": 1024,
+    "height": 1277,
+    "title": "Créer une coopérative · Québec | Mutua"
+  },
+  {
+    "name": "dashboard-overview",
+    "viewport": "1024x768",
+    "scrollWidth": 1024,
+    "clientWidth": 1024,
+    "height": 7308,
+    "title": "Mutua Forge — Tableau de bord"
+  },
+  {
+    "name": "dashboard-standard",
+    "viewport": "1024x768",
+    "scrollWidth": 1024,
+    "clientWidth": 1024,
+    "height": 7308,
+    "title": "Mutua Forge — Tableau de bord"
+  },
+  {
+    "name": "dashboard-jurisdictions",
+    "viewport": "1024x768",
+    "scrollWidth": 1024,
+    "clientWidth": 1024,
+    "height": 7308,
+    "title": "Mutua Forge — Tableau de bord"
+  },
+  {
+    "name": "forge",
+    "viewport": "1024x768",
+    "scrollWidth": 1024,
+    "clientWidth": 1024,
+    "height": 7308,
+    "title": "Mutua Forge — Tableau de bord"
+  },
+  {
+    "name": "error",
+    "viewport": "1024x768",
+    "scrollWidth": 1024,
+    "clientWidth": 1024,
+    "height": 768,
+    "title": "Construire sa coopérative | Mutua"
+  },
+  {
+    "name": "empty",
+    "viewport": "1024x768",
+    "scrollWidth": 1024,
+    "clientWidth": 1024,
+    "height": 1321,
+    "title": "Mutua Atlas — Explorer les juridictions"
+  },
+  {
+    "name": "loading",
+    "viewport": "1024x768",
+    "scrollWidth": 1024,
+    "clientWidth": 1024,
+    "height": 1252,
+    "title": "Mutua Atlas — Explorer les juridictions"
+  },
+  {
+    "name": "home",
+    "viewport": "768x1024",
+    "scrollWidth": 768,
+    "clientWidth": 768,
+    "height": 2594,
+    "title": "Mutua — Concevoir une coopérative claire"
+  },
+  {
+    "name": "atlas",
+    "viewport": "768x1024",
+    "scrollWidth": 768,
+    "clientWidth": 768,
+    "height": 3365,
+    "title": "Mutua Atlas — Explorer les juridictions"
+  },
+  {
+    "name": "jurisdiction",
+    "viewport": "768x1024",
+    "scrollWidth": 768,
+    "clientWidth": 768,
+    "height": 1591,
+    "title": "Québec — Mutua Atlas"
+  },
+  {
+    "name": "studio",
+    "viewport": "768x1024",
+    "scrollWidth": 768,
+    "clientWidth": 768,
+    "height": 1096,
+    "title": "Créer une coopérative · Québec | Mutua"
+  },
+  {
+    "name": "review",
+    "viewport": "768x1024",
+    "scrollWidth": 768,
+    "clientWidth": 768,
+    "height": 1084,
+    "title": "Créer une coopérative · Québec | Mutua"
+  },
+  {
+    "name": "final",
+    "viewport": "768x1024",
+    "scrollWidth": 768,
+    "clientWidth": 768,
+    "height": 1270,
+    "title": "Créer une coopérative · Québec | Mutua"
+  },
+  {
+    "name": "dashboard-overview",
+    "viewport": "768x1024",
+    "scrollWidth": 768,
+    "clientWidth": 768,
+    "height": 7734,
+    "title": "Mutua Forge — Tableau de bord"
+  },
+  {
+    "name": "dashboard-standard",
+    "viewport": "768x1024",
+    "scrollWidth": 768,
+    "clientWidth": 768,
+    "height": 7734,
+    "title": "Mutua Forge — Tableau de bord"
+  },
+  {
+    "name": "dashboard-jurisdictions",
+    "viewport": "768x1024",
+    "scrollWidth": 768,
+    "clientWidth": 768,
+    "height": 7734,
+    "title": "Mutua Forge — Tableau de bord"
+  },
+  {
+    "name": "forge",
+    "viewport": "768x1024",
+    "scrollWidth": 768,
+    "clientWidth": 768,
+    "height": 7734,
+    "title": "Mutua Forge — Tableau de bord"
+  },
+  {
+    "name": "error",
+    "viewport": "768x1024",
+    "scrollWidth": 768,
+    "clientWidth": 768,
+    "height": 1024,
+    "title": "Construire sa coopérative | Mutua"
+  },
+  {
+    "name": "empty",
+    "viewport": "768x1024",
+    "scrollWidth": 768,
+    "clientWidth": 768,
+    "height": 1468,
+    "title": "Mutua Atlas — Explorer les juridictions"
+  },
+  {
+    "name": "loading",
+    "viewport": "768x1024",
+    "scrollWidth": 768,
+    "clientWidth": 768,
+    "height": 1398,
+    "title": "Mutua Atlas — Explorer les juridictions"
+  },
+  {
+    "name": "home",
+    "viewport": "390x844",
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "height": 3042,
+    "title": "Mutua — Concevoir une coopérative claire"
+  },
+  {
+    "name": "atlas",
+    "viewport": "390x844",
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "height": 3510,
+    "title": "Mutua Atlas — Explorer les juridictions"
+  },
+  {
+    "name": "jurisdiction",
+    "viewport": "390x844",
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "height": 1692,
+    "title": "Québec — Mutua Atlas"
+  },
+  {
+    "name": "studio",
+    "viewport": "390x844",
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "height": 1191,
+    "title": "Créer une coopérative · Québec | Mutua"
+  },
+  {
+    "name": "review",
+    "viewport": "390x844",
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "height": 1119,
+    "title": "Créer une coopérative · Québec | Mutua"
+  },
+  {
+    "name": "final",
+    "viewport": "390x844",
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "height": 1410,
+    "title": "Créer une coopérative · Québec | Mutua"
+  },
+  {
+    "name": "dashboard-overview",
+    "viewport": "390x844",
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "height": 9170,
+    "title": "Mutua Forge — Tableau de bord"
+  },
+  {
+    "name": "dashboard-standard",
+    "viewport": "390x844",
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "height": 9170,
+    "title": "Mutua Forge — Tableau de bord"
+  },
+  {
+    "name": "dashboard-jurisdictions",
+    "viewport": "390x844",
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "height": 9170,
+    "title": "Mutua Forge — Tableau de bord"
+  },
+  {
+    "name": "forge",
+    "viewport": "390x844",
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "height": 9170,
+    "title": "Mutua Forge — Tableau de bord"
+  },
+  {
+    "name": "error",
+    "viewport": "390x844",
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "height": 844,
+    "title": "Construire sa coopérative | Mutua"
+  },
+  {
+    "name": "empty",
+    "viewport": "390x844",
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "height": 1637,
+    "title": "Mutua Atlas — Explorer les juridictions"
+  },
+  {
+    "name": "loading",
+    "viewport": "390x844",
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "height": 1543,
+    "title": "Mutua Atlas — Explorer les juridictions"
+  }
+]

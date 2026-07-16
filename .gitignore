@@ -10,4 +10,5 @@ Thumbs.db
 *.swo
 .drive.metadata/
 .env
-
+node_modules/
+test-results/
