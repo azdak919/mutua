@@ -1,376 +1,367 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mutua — créez votre coopérative. Manuel des membres sous la loi de votre territoire.">
-  <title>Mutua · Créez votre coopérative</title>
-  <link rel="stylesheet" href="web/assets/mutua-ui.css">
-  <script src="web/assets/mutua-ui.js" defer></script>
-  <script src="web/assets/translate.js" defer></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mutua — Clear co‑operatives under local law</title>
+  <meta name="description" content="Mutua is the open protocol and studio that help people found and run co‑operatives under the law of their place — coherent, predictable, hard to capture." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
   <style>
-    .hub {
-      max-width: 54rem;
-      margin: 0 auto;
-      padding: var(--s-8) var(--s-4) var(--s-12);
+    :root {
+      --ink: #0c1222;
+      --ink-2: #2a3344;
+      --muted: #5b6575;
+      --paper: #f3f5f7;
+      --surface: #ffffff;
+      --border: #d8dee6;
+      --accent: #0f766e;
+      --accent-hover: #0d9488;
+      --accent-soft: rgba(15, 118, 110, 0.1);
+      --shadow: 0 18px 50px rgba(12, 18, 34, 0.08);
+      --radius: 16px;
+      --font: "Instrument Sans", system-ui, sans-serif;
+      --display: "Fraunces", Georgia, serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: var(--accent-hover); }
+
+    .nav {
+      position: sticky; top: 0; z-index: 40;
+      backdrop-filter: blur(12px);
+      background: rgba(243, 245, 247, 0.85);
+      border-bottom: 1px solid transparent;
+      transition: border-color .2s;
+    }
+    .nav.is-scrolled { border-bottom-color: var(--border); }
+    .nav-inner {
+      max-width: 1120px; margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex; align-items: center; gap: 1.25rem;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 0.65rem;
+      color: var(--ink); font-weight: 600; letter-spacing: -0.02em;
+    }
+    .brand-mark {
+      width: 2rem; height: 2rem; border-radius: 8px;
+      background: var(--ink); color: #5eead4;
+      display: grid; place-items: center;
+      font-family: var(--display); font-weight: 700; font-size: 1.1rem;
+    }
+    .nav-links {
+      margin-left: auto; display: flex; gap: 1.1rem; align-items: center;
+      font-size: 0.92rem; color: var(--ink-2);
+    }
+    .nav-links a { color: inherit; }
+    .nav-links a:hover { color: var(--accent); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      gap: 0.4rem; border-radius: 999px; padding: 0.7rem 1.15rem;
+      font-weight: 600; font-size: 0.95rem; border: 1px solid transparent;
+      transition: transform .15s, background .15s, border-color .15s;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); color: #fff; }
+    .btn-ghost {
+      background: transparent; color: var(--ink);
+      border-color: var(--border);
+    }
+    .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+    .hero {
+      max-width: 1120px; margin: 0 auto;
+      padding: 4.5rem 1.25rem 3.5rem;
+      display: grid; gap: 2.5rem;
     }
     @media (min-width: 900px) {
-      .hub { padding: var(--s-12) var(--s-8) var(--s-16); }
+      .hero { grid-template-columns: 1.15fr 0.85fr; align-items: center; padding-top: 5.5rem; }
+    }
+    .kicker {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      font-size: 0.8rem; font-weight: 600; letter-spacing: 0.04em;
+      text-transform: uppercase; color: var(--accent);
+      background: var(--accent-soft); padding: 0.35rem 0.7rem; border-radius: 999px;
+    }
+    h1 {
+      font-family: var(--display);
+      font-size: clamp(2.4rem, 5vw, 3.6rem);
+      line-height: 1.08; letter-spacing: -0.03em;
+      margin: 1rem 0 1.1rem; font-weight: 600;
+    }
+    .lead { font-size: 1.15rem; color: var(--ink-2); max-width: 36rem; margin: 0 0 1.75rem; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .hero-note { margin-top: 1.25rem; font-size: 0.88rem; color: var(--muted); max-width: 32rem; }
+
+    .hero-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: calc(var(--radius) + 4px); box-shadow: var(--shadow);
+      padding: 1.35rem; overflow: hidden;
+    }
+    .stack-layer {
+      border: 1px solid var(--border); border-radius: 12px;
+      padding: 0.85rem 1rem; margin-bottom: 0.65rem;
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.92rem; background: var(--paper);
+      animation: rise .7s ease both;
+    }
+    .stack-layer:nth-child(1) { animation-delay: .05s; background: #e7f5f3; border-color: #b7e0db; }
+    .stack-layer:nth-child(2) { animation-delay: .12s; }
+    .stack-layer:nth-child(3) { animation-delay: .19s; }
+    .stack-layer:nth-child(4) { animation-delay: .26s; }
+    .stack-layer strong { font-weight: 600; }
+    .stack-layer span { color: var(--muted); font-size: 0.8rem; }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: none; }
     }
 
-    .hub-hero {
-      position: relative;
-      margin-bottom: var(--s-8);
-      padding: var(--s-8) var(--s-6);
-      border-radius: calc(var(--r-xl) + 4px);
-      background:
-        radial-gradient(1200px 400px at 10% -20%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 55%),
-        radial-gradient(800px 320px at 90% 0%, color-mix(in srgb, var(--info) 12%, transparent), transparent 50%),
-        var(--surface);
-      border: 1px solid var(--border);
-      box-shadow: var(--shadow-sm);
-      overflow: hidden;
+    section { max-width: 1120px; margin: 0 auto; padding: 2.5rem 1.25rem; }
+    .section-title {
+      font-family: var(--display); font-size: 1.85rem; letter-spacing: -0.02em;
+      margin: 0 0 0.5rem;
     }
-    .hub-hero::after {
-      content: "";
-      position: absolute;
-      inset: auto -20% -40% 40%;
-      height: 180px;
-      background: radial-gradient(circle, color-mix(in srgb, var(--accent) 14%, transparent), transparent 70%);
-      pointer-events: none;
+    .section-sub { color: var(--muted); margin: 0 0 1.75rem; max-width: 40rem; }
+
+    .grid-3 {
+      display: grid; gap: 1rem;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
     }
-    .hub-kicker {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      margin: 0 0 var(--s-4);
-      padding: 0.28rem 0.7rem;
-      border-radius: var(--r-full);
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 1.25rem 1.3rem;
+      transition: border-color .15s, transform .15s;
     }
-    .hub h1 {
-      position: relative;
-      z-index: 1;
-      font-family: var(--font-serif);
-      font-size: clamp(2rem, 5vw, 2.75rem);
-      font-weight: 600;
-      letter-spacing: var(--tracking-display);
-      line-height: 1.08;
-      margin: 0 0 var(--s-4);
-      color: var(--ink);
-    }
-    .hub-lead {
-      position: relative;
-      z-index: 1;
-      margin: 0;
-      max-width: 34rem;
-      font-size: var(--text-md);
-      line-height: var(--leading-relaxed);
-      color: var(--ink-2);
+    .card:hover { border-color: #9fd0cb; transform: translateY(-2px); }
+    .card h3 { margin: 0 0 0.45rem; font-size: 1.05rem; }
+    .card p { margin: 0; color: var(--ink-2); font-size: 0.95rem; }
+    .card .tag {
+      display: inline-block; font-size: 0.72rem; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.04em;
+      color: var(--accent); margin-bottom: 0.55rem;
     }
 
-    .hub-toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: var(--s-3);
-      margin-bottom: var(--s-5);
+    .split {
+      display: grid; gap: 1.5rem;
     }
-    .hub-search {
-      flex: 1 1 16rem;
-      min-width: 0;
-      font: inherit;
-      font-size: var(--text-sm);
-      padding: 0.7rem 1rem;
-      border: 1px solid var(--border);
-      border-radius: var(--r-full);
-      background: var(--surface);
-      color: var(--ink);
-      box-shadow: var(--shadow-xs);
+    @media (min-width: 860px) {
+      .split { grid-template-columns: 1fr 1fr; align-items: start; }
     }
-    .hub-search:focus {
-      outline: none;
-      border-color: color-mix(in srgb, var(--accent) 50%, var(--border));
-      box-shadow: var(--shadow-focus);
+    .list-check { list-style: none; padding: 0; margin: 0; }
+    .list-check li {
+      padding: 0.55rem 0 0.55rem 1.6rem; position: relative;
+      border-bottom: 1px solid var(--border); color: var(--ink-2);
     }
-    .hub-count {
-      font-size: var(--text-sm);
-      color: var(--muted);
-      white-space: nowrap;
+    .list-check li::before {
+      content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 700;
     }
-    .hub-count strong { color: var(--ink); font-weight: 600; }
+    .list-x li::before { content: "×"; color: #b91c1c; }
 
-    .jur-grid {
-      display: grid;
-      gap: var(--s-3);
+    .repos {
+      display: grid; gap: 0.75rem;
     }
-    @media (min-width: 640px) { .jur-grid { grid-template-columns: 1fr 1fr; } }
-    @media (min-width: 960px) { .jur-grid { grid-template-columns: 1fr 1fr 1fr; } }
+    .repo {
+      display: grid; gap: 0.25rem;
+      grid-template-columns: 1fr; padding: 1rem 1.15rem;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    @media (min-width: 700px) {
+      .repo { grid-template-columns: 200px 1fr auto; align-items: center; }
+    }
+    .repo code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.88rem; font-weight: 600; color: var(--ink);
+    }
+    .repo p { margin: 0; color: var(--muted); font-size: 0.92rem; }
 
-    .jur-card {
-      display: flex;
-      flex-direction: column;
-      gap: 0.3rem;
-      min-height: 7.5rem;
-      padding: 1.1rem 1.15rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--r-lg);
-      color: inherit;
-      text-decoration: none;
-      box-shadow: var(--shadow-xs);
-      transition:
-        border-color var(--dur) var(--ease),
-        box-shadow var(--dur) var(--ease),
-        transform var(--dur) var(--ease),
-        background var(--dur) var(--ease);
+    .cta-band {
+      margin: 2rem auto 0; max-width: 1120px;
+      padding: 2.5rem 1.5rem; border-radius: calc(var(--radius) + 6px);
+      background: linear-gradient(135deg, #0c1222 0%, #134e4a 100%);
+      color: #e8eef4; text-align: center;
     }
-    a.jur-card:hover {
-      border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
-      box-shadow: var(--shadow-md);
-      text-decoration: none;
-      color: inherit;
-      transform: translateY(-2px);
-      background: linear-gradient(180deg, var(--surface) 0%, var(--accent-softer) 100%);
+    .cta-band h2 {
+      font-family: var(--display); font-size: 1.9rem; margin: 0 0 0.6rem;
+      letter-spacing: -0.02em;
     }
-    a.jur-card:focus-visible {
-      outline: none;
-      box-shadow: var(--shadow-focus);
-    }
-    .jur-card__name {
-      font-weight: 650;
-      font-size: var(--text-base);
-      color: var(--ink);
-      line-height: 1.3;
-      letter-spacing: -0.01em;
-    }
-    .jur-card__place {
-      font-size: var(--text-sm);
-      color: var(--ink-2);
-    }
-    .jur-card__law {
-      margin-top: 0.25rem;
-      font-size: 12px;
-      color: var(--muted);
-      line-height: 1.45;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-    .jur-card__code {
-      font-family: var(--font-mono);
-      font-size: 10px;
-      font-weight: 600;
-      letter-spacing: 0.04em;
-      color: var(--accent);
-      margin-top: auto;
-      padding-top: 0.55rem;
-    }
+    .cta-band p { margin: 0 auto 1.4rem; max-width: 32rem; color: #b8c4d4; }
+    .cta-band .btn-primary { background: #2dd4bf; color: #0c1222; }
+    .cta-band .btn-primary:hover { background: #5eead4; color: #0c1222; }
+    .cta-band .btn-ghost { border-color: #334155; color: #e2e8f0; }
+    .cta-band .btn-ghost:hover { border-color: #2dd4bf; color: #2dd4bf; }
 
-    .hub-foot {
-      margin-top: var(--s-10);
-      padding-top: var(--s-6);
-      border-top: 1px solid var(--border);
-      display: flex;
-      flex-wrap: wrap;
-      gap: var(--s-3) var(--s-5);
-      font-size: var(--text-sm);
+    footer {
+      max-width: 1120px; margin: 0 auto;
+      padding: 3rem 1.25rem 3.5rem;
+      display: flex; flex-wrap: wrap; gap: 1rem;
+      justify-content: space-between; color: var(--muted); font-size: 0.88rem;
     }
-    .hub-foot a {
-      color: var(--muted);
-      text-decoration: none;
-      font-weight: 500;
-    }
-    .hub-foot a:hover { color: var(--accent); }
-
-    .hub-loading,
-    .hub-empty {
-      color: var(--muted);
-      font-size: var(--text-sm);
-      grid-column: 1 / -1;
-      margin: var(--s-4) 0;
-    }
-
-    .brand-text strong { letter-spacing: -0.03em; }
+    footer nav { display: flex; flex-wrap: wrap; gap: 1rem; }
   </style>
 </head>
-<body class="mutua-app">
-<div class="app-shell">
-  <header class="topnav" role="banner">
-    <a class="topnav__brand notranslate" href="index.html" aria-current="page" translate="no">
-      <div class="brand-mark" aria-hidden="true">M</div>
-      <div class="brand-text">
-        <strong translate="no">Mutua</strong>
-        <span translate="no">Coopératives</span>
-      </div>
-    </a>
-    <div class="topnav__actions">
-      <div class="translate-control notranslate" id="translate-control" translate="no">
-        <button type="button" id="translate-toggle" class="translate-toggle"
-          aria-haspopup="listbox" aria-expanded="false" aria-controls="translate-menu"
-          data-mode="original" title="Langue d’affichage">
-          <span class="translate-toggle__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12.87 15.07l-2.54-2.51.03-.03A17.52 17.52 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7 1.62-4.33L19.12 17h-3.24z"/></svg>
-          </span>
-          <span id="translate-label" class="translate-toggle__label">Original</span>
-          <svg class="translate-toggle__chev" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
-        </button>
-        <div id="translate-menu" class="translate-menu" role="listbox" aria-label="Langue" hidden></div>
-      </div>
-      <button type="button" class="btn btn--ghost btn--icon" data-theme-toggle aria-label="Thème">
-        <span data-theme-icon>☾</span>
-      </button>
+<body>
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="brand" href="./">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        Mutua
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#why">Why</a>
+        <a href="#product">Product</a>
+        <a href="#ecosystem">Ecosystem</a>
+        <a href="https://github.com/azdak919/mutua-spec/blob/main/SOUL.md">SOUL</a>
+        <a class="btn btn-primary" href="https://github.com/azdak919/mutua-studio">Open Studio →</a>
+      </nav>
     </div>
   </header>
 
-  <main class="hub">
-    <header class="hub-hero">
-      <p class="hub-kicker">Mutuelle · locale · prête à démarrer</p>
-      <h1>Créez votre coopérative</h1>
-      <p class="hub-lead">
-        Mutua vous amène de l’idée au manuel des membres.
-        Choisissez votre territoire&nbsp;: types de coop, vocabulaire et garde-fous
-        suivent d’abord le droit du lieu — le cadre commun s’adapte ensuite.
+  <main>
+    <section class="hero">
+      <div>
+        <div class="kicker">Open co‑operative infrastructure</div>
+        <h1>Build a co‑op that stays clear under the law of its place.</h1>
+        <p class="lead">
+          Mutua is the open protocol and studio that help people found and run co‑operatives
+          with coherent rules, honest limits, and resistance to capture — never a substitute for local law.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="https://github.com/azdak919/mutua-studio">Start in Studio</a>
+          <a class="btn btn-ghost" href="#ecosystem">Explore the ecosystem</a>
+        </div>
+        <p class="hero-note">
+          Not legal advice. Not a political movement. Not an AI that replaces lawyers.
+          A structured starting point you can validate with professionals.
+        </p>
+      </div>
+      <div class="hero-card" aria-hidden="true">
+        <div class="stack-layer"><strong>Local statute</strong><span>always wins</span></div>
+        <div class="stack-layer"><strong>Mutua Standard</strong><span>stable intents</span></div>
+        <div class="stack-layer"><strong>Jurisdiction pack</strong><span>local expression</span></div>
+        <div class="stack-layer"><strong>Your documents</strong><span>ready to validate</span></div>
+      </div>
+    </section>
+
+    <section id="why">
+      <h2 class="section-title">Why Mutua exists</h2>
+      <p class="section-sub">
+        Collective ventures fail from structural fog as often as from market risk.
+        Mutua reduces that fog without inventing a parallel legal system.
       </p>
-    </header>
+      <div class="grid-3">
+        <article class="card">
+          <div class="tag">Clarity</div>
+          <h3>See what your place requires</h3>
+          <p>Jurisdiction packs map local law to stable intents — vocabulary, constraints, and honest maturity grades.</p>
+        </article>
+        <article class="card">
+          <div class="tag">Coherence</div>
+          <h3>Documents that agree with each other</h3>
+          <p>Studio guides founders through decisions and compiles aligned handbooks — not a pile of copy‑pasted Word files.</p>
+        </article>
+        <article class="card">
+          <div class="tag">Durability</div>
+          <h3>Harder to capture, easier to maintain</h3>
+          <p>Constitutional intents, open bots for hygiene, humans for legal judgment. Built to outlive any single founder.</p>
+        </article>
+      </div>
+    </section>
 
-    <div class="hub-toolbar">
-      <label class="sr-only" for="hub-filter">Filtrer les juridictions</label>
-      <input type="search" id="hub-filter" class="hub-search"
-        placeholder="Rechercher un lieu, un pays, une loi…"
-        autocomplete="off" enterkeyhint="search">
-      <p class="hub-count" id="hub-count" aria-live="polite"></p>
+    <section id="product">
+      <h2 class="section-title">What you can do</h2>
+      <p class="section-sub">From first idea to a validation‑ready pack — under your local law.</p>
+      <div class="split">
+        <div>
+          <ul class="list-check">
+            <li>Choose your jurisdiction and see its maturity grade</li>
+            <li>Answer a guided path: purpose, members, power, reserves</li>
+            <li>Generate coherent governance documents</li>
+            <li>Export a validation dossier for your professional</li>
+            <li>Evolve later without starting from zero</li>
+          </ul>
+        </div>
+        <div>
+          <ul class="list-check list-x">
+            <li>Automatic compliance guarantees</li>
+            <li>A replacement for counsel or courts</li>
+            <li>A political platform or campaign tool</li>
+            <li>Copying one country’s law into another</li>
+            <li>An AI that silently rewrites your Core</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="ecosystem">
+      <h2 class="section-title">Ecosystem</h2>
+      <p class="section-sub">One responsibility per repository. Thirty minutes to understand the map.</p>
+      <div class="repos">
+        <div class="repo">
+          <code>mutua</code>
+          <p>Hub, vision, this site — where you are now</p>
+          <a href="https://github.com/azdak919/mutua">GitHub →</a>
+        </div>
+        <div class="repo">
+          <code>mutua-spec</code>
+          <p>Constitution (<strong>SOUL.md</strong>) &amp; Mutua Standard</p>
+          <a href="https://github.com/azdak919/mutua-spec">GitHub →</a>
+        </div>
+        <div class="repo">
+          <code>mutua-jurisdictions</code>
+          <p>Local law modules, registry, grades</p>
+          <a href="https://github.com/azdak919/mutua-jurisdictions">GitHub →</a>
+        </div>
+        <div class="repo">
+          <code>mutua-studio</code>
+          <p>Founder product — wizard &amp; compiler</p>
+          <a href="https://github.com/azdak919/mutua-studio">GitHub →</a>
+        </div>
+        <div class="repo">
+          <code>mutua-ops</code>
+          <p>Bots, CI, LLM work packages</p>
+          <a href="https://github.com/azdak919/mutua-ops">GitHub →</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta-band">
+      <h2>Start with clarity. Validate with professionals.</h2>
+      <p>Read the Constitution in thirty minutes — or open Studio and build under your place’s law.</p>
+      <div class="hero-cta" style="justify-content:center">
+        <a class="btn btn-primary" href="https://github.com/azdak919/mutua-studio">Open Studio</a>
+        <a class="btn btn-ghost" href="https://github.com/azdak919/mutua-spec/blob/main/SOUL.md">Read SOUL.md</a>
+      </div>
     </div>
-
-    <div class="jur-grid" id="hub-all" role="list">
-      <p class="hub-loading">Chargement…</p>
-    </div>
-
-    <nav class="hub-foot" aria-label="Liens">
-      <a href="web/mutua-viewer.html">Documents du cadre</a>
-      <a href="README.md">À propos</a>
-    </nav>
   </main>
-</div>
-<script>
-(function () {
-  var ALL = [];
 
-  function escapeHtml(s) {
-    return String(s || '')
-      .replace(/&/g, '&amp;').replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-  }
+  <footer>
+    <div>© Mutua · COSL‑1.0 · Local law always wins</div>
+    <nav>
+      <a href="https://github.com/azdak919/mutua-spec/blob/main/SOUL.md">SOUL</a>
+      <a href="./ECOSYSTEM.md">Ecosystem</a>
+      <a href="./CONTRIBUTING.md">Contributing</a>
+      <a href="https://github.com/azdak919/mutua-spec/blob/main/LICENSE.md">License</a>
+    </nav>
+  </footer>
 
-  /** Prefer local/endonym name (Original mode). */
-  function displayName(entry) {
-    var n = String(entry.name || entry.name_local || entry.key || '').trim();
-    n = n.replace(/\s*\((national|coordination only|example state|federal multi-provincial|federal limited)\)\s*/gi, '').trim();
-    return n || entry.key;
-  }
-
-  function displayCountry(entry) {
-    return String(entry.country || entry.country_local || entry.country_en || '').trim();
-  }
-
-  function card(entry) {
-    var a = document.createElement(entry.generatorUrl ? 'a' : 'div');
-    a.className = 'jur-card';
-    a.setAttribute('role', 'listitem');
-    if (entry.generatorUrl) a.href = entry.generatorUrl;
-
-    var name = displayName(entry);
-    var place = displayCountry(entry);
-    if (place && place.toLowerCase() === name.toLowerCase()) place = '';
-    var law = entry.law || '';
-    var code = entry.id || entry.key || '';
-
-    a.innerHTML =
-      '<span class="jur-card__name notranslate" translate="no">' + escapeHtml(name) + '</span>' +
-      (place
-        ? '<span class="jur-card__place notranslate" translate="no">' + escapeHtml(place) + '</span>'
-        : '') +
-      (law
-        ? '<span class="jur-card__law notranslate" translate="no">' + escapeHtml(law) + '</span>'
-        : '') +
-      (code
-        ? '<span class="jur-card__code notranslate" translate="no">' + escapeHtml(code) + '</span>'
-        : '');
-    return a;
-  }
-
-  function sortEntries(list) {
-    return (list || []).slice().sort(function (a, b) {
-      var ca = displayCountry(a);
-      var cb = displayCountry(b);
-      var c = ca.localeCompare(cb, 'fr', { sensitivity: 'base' });
-      if (c !== 0) return c;
-      return displayName(a).localeCompare(displayName(b), 'fr', { sensitivity: 'base' });
-    });
-  }
-
-  function matches(entry, q) {
-    if (!q) return true;
-    var hay = [
-      entry.name, entry.name_en, entry.name_local,
-      entry.country, entry.country_en, entry.law, entry.id, entry.key, entry.path,
-    ].join(' ').toLowerCase();
-    return hay.indexOf(q) !== -1;
-  }
-
-  function render(filter) {
-    var el = document.getElementById('hub-all');
-    var countEl = document.getElementById('hub-count');
-    if (!el) return;
-
-    var q = String(filter || '').trim().toLowerCase();
-    var list = ALL.filter(function (e) { return matches(e, q); });
-
-    el.replaceChildren();
-    if (!list.length) {
-      el.innerHTML = '<p class="hub-empty">Aucun résultat.</p>';
-    } else {
-      list.forEach(function (e) { el.appendChild(card(e)); });
-    }
-    if (countEl) {
-      countEl.innerHTML = list.length === ALL.length
-        ? '<strong>' + ALL.length + '</strong> territoires'
-        : '<strong>' + list.length + '</strong> sur ' + ALL.length;
-    }
-  }
-
-  function load() {
-    return fetch('web/assets/jurisdictions/hub-index.json', { cache: 'no-store' })
-      .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
-      .then(function (hub) {
-        return [].concat(hub.live || [], hub.draft || [])
-          .filter(function (d) { return d.generatorUrl; });
-      })
-      .catch(function () {
-        return [
-          { id: 'CA-QC', key: 'qc', name: 'Québec', country: 'Canada', law: 'Loi sur les coopératives (RLRQ, c. C-67.2)', generatorUrl: 'web/generate.html?jur=qc' },
-          { id: 'CA-ON', key: 'on', name: 'Ontario', country: 'Canada', law: 'Co-operative Corporations Act (RSO 1990, c. C.35)', generatorUrl: 'web/generate.html?jur=on' },
-          { id: 'AR', key: 'ar', name: 'Argentina', country: 'Argentina', law: 'Ley de Cooperativas (Ley 20.337 y modificatorias)', generatorUrl: 'web/generate.html?jur=ar' },
-          { id: 'DE', key: 'de', name: 'Deutschland', country: 'Deutschland', law: 'Genossenschaftsgesetz (GenG)', generatorUrl: 'web/generate.html?jur=de' },
-        ];
-      });
-  }
-
-  load().then(function (list) {
-    ALL = sortEntries(list);
-    render('');
-    var input = document.getElementById('hub-filter');
-    if (input) {
-      input.addEventListener('input', function () { render(input.value); });
-    }
-  });
-})();
-</script>
+  <script>
+    const nav = document.getElementById('nav');
+    const onScroll = () => nav.classList.toggle('is-scrolled', window.scrollY > 8);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+  </script>
 </body>
 </html>
