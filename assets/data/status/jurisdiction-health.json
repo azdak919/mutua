@@ -1,0 +1,468 @@
+{
+  "schema_version": "1",
+  "generated_at": "2026-07-16T05:07:15+00:00",
+  "source": "mutua-jurisdictions/registry/registry.json",
+  "source_commit": "8c44e5bded4a7624ecf8d8fea473edc162693eb4",
+  "items": [
+    {
+      "id": "ab",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-15",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.alberta.ca/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "ar",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-15",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.argentina.gob.ar/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "au",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-15",
+      "maintainer_status": "unknown",
+      "source_url": "https://au.int/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "au-act",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-15",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.legislation.act.gov.au/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "au-nsw",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-13",
+      "maintainer_status": "unknown",
+      "source_url": "https://legislation.nsw.gov.au/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "au-nt",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-15",
+      "maintainer_status": "unknown",
+      "source_url": "https://legislation.nt.gov.au/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "au-qld",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-15",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.legislation.qld.gov.au/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "au-sa",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-15",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.legislation.sa.gov.au/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "au-tas",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-15",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.legislation.tas.gov.au/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "au-vic",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-15",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.legislation.vic.gov.au/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "au-wa",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-15",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.legislation.wa.gov.au/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "bc",
+      "grade": "S2",
+      "status": "active",
+      "last_verified": "2026-07-15",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/99028_01",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "br",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-15",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l5764.htm",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "ch",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": null,
+      "maintainer_status": "unknown",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/fr#art_828",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "cn",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-13",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.npc.gov.cn/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "de",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-15",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.gesetze-im-internet.de/geng/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "es",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": null,
+      "maintainer_status": "unknown",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-15681",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "eu-sce",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-15",
+      "maintainer_status": "unknown",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003R1435",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "fed",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-15",
+      "maintainer_status": "unknown",
+      "source_url": "https://laws-lois.justice.gc.ca/eng/acts/C-1.7/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "fi",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": null,
+      "maintainer_status": "unknown",
+      "source_url": "https://finlex.fi/fi/lainsaadanto/2013/421",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "fr",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-13",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000684004",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "gb-ews",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-15",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2014/14",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "gb-sct",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-15",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.legislation.gov.uk/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "id",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-13",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.peraturan.go.id/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "in-mh",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": null,
+      "maintainer_status": "unknown",
+      "source_url": "https://www.maharashtra.gov.in/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "in-multi",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-13",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.india.gov.in/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "it",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": null,
+      "maintainer_status": "unknown",
+      "source_url": "https://www.normattiva.it/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "jp",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-13",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.japaneselawtranslation.go.jp/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "ke",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": null,
+      "maintainer_status": "unknown",
+      "source_url": "https://new.kenyalaw.org/akn/ke/act/1997/12/eng@2023-12-11",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "kr",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-13",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.law.go.kr/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "mb",
+      "grade": "S2",
+      "status": "active",
+      "last_verified": "2026-07-15",
+      "maintainer_status": "maintained",
+      "source_url": "https://web2.gov.mb.ca/laws/statutes/ccsm/c223.php",
+      "readiness": "ready",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "mx",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-13",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.diputados.gob.mx/LeyesBiblio/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "nz",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": null,
+      "maintainer_status": "unknown",
+      "source_url": "https://www.legislation.govt.nz/act/public/1996/0024/latest/whole.html",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "on",
+      "grade": "S2",
+      "status": "active",
+      "last_verified": "2026-07-15",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ontario.ca/laws/statute/90c35",
+      "readiness": "ready",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "ph",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": null,
+      "maintainer_status": "unknown",
+      "source_url": "https://lawphil.net/statutes/repacts/ra2009/ra_9520_2009.html",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "pt",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": null,
+      "maintainer_status": "unknown",
+      "source_url": "https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "qc",
+      "grade": "S2",
+      "status": "active",
+      "last_verified": "2026-07-15",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-67.2",
+      "readiness": "ready",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "ru",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": null,
+      "maintainer_status": "unknown",
+      "source_url": "http://pravo.gov.ru/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "sa",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-13",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.my.gov.sa/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "sg",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": null,
+      "maintainer_status": "unknown",
+      "source_url": "https://sso.agc.gov.sg/Act/CSA1979",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "sk",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-15",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.saskatchewan.ca/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "tr",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-13",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.mevzuat.gov.tr/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-ca",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": null,
+      "maintainer_status": "unknown",
+      "source_url": "https://leginfo.legislature.ca.gov/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-fed",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-13",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.congress.gov/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-ny",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-13",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.nysenate.gov/legislation/laws/CCO",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "za",
+      "grade": "S0",
+      "status": "scaffold",
+      "last_verified": "2026-07-13",
+      "maintainer_status": "unknown",
+      "source_url": "https://www.gov.za/",
+      "readiness": "incomplete",
+      "repository": "mutua-jurisdictions"
+    }
+  ]
+}

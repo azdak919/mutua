@@ -1,0 +1,22 @@
+{
+  "schema_version": "1",
+  "generated_at": "2026-07-16T05:07:15+00:00",
+  "source_commit": "c4cfc89c04b32c536f96932d366bfc464031d652",
+  "release": "static-main",
+  "build": "static-files-present",
+  "e2e": "not-run-in-projection",
+  "ui_languages": [
+    "fr",
+    "en",
+    "pack locale"
+  ],
+  "exports": [
+    "ODT",
+    "HTML",
+    "structured JSON"
+  ],
+  "packs_total": 46,
+  "packs_ready": 3,
+  "accessibility": "automated-and-manual-tests-required",
+  "repository": "mutua-studio"
+}
