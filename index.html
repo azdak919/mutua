@@ -1,389 +1,77 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Mutua — Clear co‑operatives under local law</title>
-  <meta name="description" content="Mutua is the open protocol and studio that help people found and run co‑operatives under the law of their place — coherent, predictable, hard to capture." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --ink: #0c1222;
-      --ink-2: #2a3344;
-      --muted: #5b6575;
-      --paper: #f3f5f7;
-      --surface: #ffffff;
-      --border: #d8dee6;
-      --accent: #0f766e;
-      --accent-hover: #0d9488;
-      --accent-soft: rgba(15, 118, 110, 0.1);
-      --shadow: 0 18px 50px rgba(12, 18, 34, 0.08);
-      --radius: 16px;
-      --font: "Instrument Sans", system-ui, sans-serif;
-      --display: "Fraunces", Georgia, serif;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: var(--font);
-      color: var(--ink);
-      background: var(--paper);
-      line-height: 1.55;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { color: var(--accent-hover); }
-
-    .nav {
-      position: sticky; top: 0; z-index: 40;
-      backdrop-filter: blur(12px);
-      background: rgba(243, 245, 247, 0.85);
-      border-bottom: 1px solid transparent;
-      transition: border-color .2s;
-    }
-    .nav.is-scrolled { border-bottom-color: var(--border); }
-    .nav-inner {
-      max-width: 1120px; margin: 0 auto;
-      padding: 0.9rem 1.25rem;
-      display: flex; align-items: center; gap: 1.25rem;
-    }
-    .brand {
-      display: flex; align-items: center; gap: 0.65rem;
-      color: var(--ink); font-weight: 600; letter-spacing: -0.02em;
-    }
-    .brand-mark {
-      width: 2rem; height: 2rem; border-radius: 8px;
-      background: var(--ink); color: #5eead4;
-      display: grid; place-items: center;
-      font-family: var(--display); font-weight: 700; font-size: 1.1rem;
-    }
-    .nav-links {
-      margin-left: auto; display: flex; gap: 1.1rem; align-items: center;
-      font-size: 0.92rem; color: var(--ink-2);
-    }
-    .nav-links a { color: inherit; }
-    .nav-links a:hover { color: var(--accent); }
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center;
-      gap: 0.4rem; border-radius: 999px; padding: 0.7rem 1.15rem;
-      font-weight: 600; font-size: 0.95rem; border: 1px solid transparent;
-      transition: transform .15s, background .15s, border-color .15s;
-    }
-    .btn:active { transform: translateY(1px); }
-    .btn-primary { background: var(--accent); color: #fff; }
-    .btn-primary:hover { background: var(--accent-hover); color: #fff; }
-    .btn-ghost {
-      background: transparent; color: var(--ink);
-      border-color: var(--border);
-    }
-    .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
-
-    .hero {
-      max-width: 1120px; margin: 0 auto;
-      padding: 4.5rem 1.25rem 3.5rem;
-      display: grid; gap: 2.5rem;
-    }
-    @media (min-width: 900px) {
-      .hero { grid-template-columns: 1.15fr 0.85fr; align-items: center; padding-top: 5.5rem; }
-    }
-    .kicker {
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      font-size: 0.8rem; font-weight: 600; letter-spacing: 0.04em;
-      text-transform: uppercase; color: var(--accent);
-      background: var(--accent-soft); padding: 0.35rem 0.7rem; border-radius: 999px;
-    }
-    h1 {
-      font-family: var(--display);
-      font-size: clamp(2.4rem, 5vw, 3.6rem);
-      line-height: 1.08; letter-spacing: -0.03em;
-      margin: 1rem 0 1.1rem; font-weight: 600;
-    }
-    .lead { font-size: 1.15rem; color: var(--ink-2); max-width: 36rem; margin: 0 0 1.75rem; }
-    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.75rem; }
-    .hero-note { margin-top: 1.25rem; font-size: 0.88rem; color: var(--muted); max-width: 32rem; }
-
-    .hero-card {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: calc(var(--radius) + 4px); box-shadow: var(--shadow);
-      padding: 1.35rem; overflow: hidden;
-    }
-    .stack-layer {
-      border: 1px solid var(--border); border-radius: 12px;
-      padding: 0.85rem 1rem; margin-bottom: 0.65rem;
-      display: flex; justify-content: space-between; align-items: center;
-      font-size: 0.92rem; background: var(--paper);
-      animation: rise .7s ease both;
-    }
-    .stack-layer:nth-child(1) { animation-delay: .05s; background: #e7f5f3; border-color: #b7e0db; }
-    .stack-layer:nth-child(2) { animation-delay: .12s; }
-    .stack-layer:nth-child(3) { animation-delay: .19s; }
-    .stack-layer:nth-child(4) { animation-delay: .26s; }
-    .stack-layer strong { font-weight: 600; }
-    .stack-layer span { color: var(--muted); font-size: 0.8rem; }
-    @keyframes rise {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: none; }
-    }
-
-    section { max-width: 1120px; margin: 0 auto; padding: 2.5rem 1.25rem; }
-    .section-title {
-      font-family: var(--display); font-size: 1.85rem; letter-spacing: -0.02em;
-      margin: 0 0 0.5rem;
-    }
-    .section-sub { color: var(--muted); margin: 0 0 1.75rem; max-width: 40rem; }
-
-    .grid-3 {
-      display: grid; gap: 1rem;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    }
-    .card {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: var(--radius); padding: 1.25rem 1.3rem;
-      transition: border-color .15s, transform .15s;
-    }
-    .card:hover { border-color: #9fd0cb; transform: translateY(-2px); }
-    .card h3 { margin: 0 0 0.45rem; font-size: 1.05rem; }
-    .card p { margin: 0; color: var(--ink-2); font-size: 0.95rem; }
-    .card .tag {
-      display: inline-block; font-size: 0.72rem; font-weight: 600;
-      text-transform: uppercase; letter-spacing: 0.04em;
-      color: var(--accent); margin-bottom: 0.55rem;
-    }
-
-    .split {
-      display: grid; gap: 1.5rem;
-    }
-    @media (min-width: 860px) {
-      .split { grid-template-columns: 1fr 1fr; align-items: start; }
-    }
-    .list-check { list-style: none; padding: 0; margin: 0; }
-    .list-check li {
-      padding: 0.55rem 0 0.55rem 1.6rem; position: relative;
-      border-bottom: 1px solid var(--border); color: var(--ink-2);
-    }
-    .list-check li::before {
-      content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 700;
-    }
-    .list-x li::before { content: "×"; color: #b91c1c; }
-
-    .repos {
-      display: grid; gap: 0.75rem;
-    }
-    .repo {
-      display: grid; gap: 0.25rem;
-      grid-template-columns: 1fr; padding: 1rem 1.15rem;
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: 12px;
-    }
-    @media (min-width: 700px) {
-      .repo { grid-template-columns: 200px 1fr auto; align-items: center; }
-    }
-    .repo code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 0.88rem; font-weight: 600; color: var(--ink);
-    }
-    .repo p { margin: 0; color: var(--muted); font-size: 0.92rem; }
-
-    .cta-band {
-      margin: 2rem auto 0; max-width: 1120px;
-      padding: 2.5rem 1.5rem; border-radius: calc(var(--radius) + 6px);
-      background: linear-gradient(135deg, #0c1222 0%, #134e4a 100%);
-      color: #e8eef4; text-align: center;
-    }
-    .cta-band h2 {
-      font-family: var(--display); font-size: 1.9rem; margin: 0 0 0.6rem;
-      letter-spacing: -0.02em;
-    }
-    .cta-band p { margin: 0 auto 1.4rem; max-width: 32rem; color: #b8c4d4; }
-    .cta-band .btn-primary { background: #2dd4bf; color: #0c1222; }
-    .cta-band .btn-primary:hover { background: #5eead4; color: #0c1222; }
-    .cta-band .btn-ghost { border-color: #334155; color: #e2e8f0; }
-    .cta-band .btn-ghost:hover { border-color: #2dd4bf; color: #2dd4bf; }
-
-    footer {
-      max-width: 1120px; margin: 0 auto;
-      padding: 3rem 1.25rem 3.5rem;
-      display: flex; flex-wrap: wrap; gap: 1rem;
-      justify-content: space-between; color: var(--muted); font-size: 0.88rem;
-    }
-    footer nav { display: flex; flex-wrap: wrap; gap: 1rem; }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Mutua aide à concevoir une coopérative claire sous la loi de son territoire.">
+  <title>Mutua — Concevoir une coopérative claire</title>
+  <link rel="stylesheet" href="assets/design-system/mutua.css">
+  <script src="assets/design-system/mutua.js" defer></script>
 </head>
 <body>
-  <header class="nav" id="nav">
-    <div class="nav-inner">
-      <a class="brand" href="./">
-        <span class="brand-mark" aria-hidden="true">M</span>
-        Mutua
-      </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#why">Why</a>
-        <a href="#product">Product</a>
-        <a href="#ecosystem">Ecosystem</a>
-        <a href="https://github.com/azdak919/mutua-spec/blob/main/SOUL.md">SOUL</a>
-        <a class="btn btn-primary" href="https://github.com/azdak919/mutua-studio">Open Studio →</a>
+<a class="m-skip-link" href="#main" data-fr="Aller au contenu" data-en="Skip to content">Aller au contenu</a>
+<div class="m-shell">
+  <header class="m-topnav">
+    <div class="m-topnav__inner">
+      <a class="m-brand" href="./" aria-current="page"><span class="m-brand__mark" aria-hidden="true">M</span><span>Mutua</span></a>
+      <button class="m-button m-button--secondary m-icon-button m-nav-toggle" type="button" data-nav-toggle aria-controls="main-nav" aria-expanded="false" aria-label="Menu">☰</button>
+      <nav class="m-nav" id="main-nav" aria-label="Navigation principale">
+        <a href="create.html" data-fr="Créer" data-en="Create">Créer</a>
+        <a href="atlas.html">Atlas</a>
+        <a href="standard.html">Standard</a>
+        <a href="docs.html" data-fr="Documentation" data-en="Documentation">Documentation</a>
+        <a href="status.html" data-fr="Statut" data-en="Status">Statut</a>
+        <a href="contribute.html" data-fr="Contribuer" data-en="Contribute">Contribuer</a>
+        <a href="forge.html">Forge</a>
       </nav>
+      <div class="m-topnav__actions">
+        <button class="m-button m-button--quiet" type="button" data-locale-toggle>English</button>
+        <button class="m-button m-button--quiet m-icon-button" type="button" data-theme-toggle aria-label="Thème">☾</button>
+      </div>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
+  <main class="m-main" id="main">
+    <section class="m-hero">
       <div>
-        <div class="kicker">Open co‑operative infrastructure</div>
-        <h1>Build a co‑op that stays clear under the law of its place.</h1>
-        <p class="lead">
-          Mutua is the open protocol and studio that help people found and run co‑operatives
-          with coherent rules, honest limits, and resistance to capture — never a substitute for local law.
-        </p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="https://github.com/azdak919/mutua-studio">Start in Studio</a>
-          <a class="btn btn-ghost" href="#ecosystem">Explore the ecosystem</a>
+        <span class="m-eyebrow" data-fr="Infrastructure coopérative ouverte" data-en="Open cooperative infrastructure">Infrastructure coopérative ouverte</span>
+        <h1 data-fr="Votre coopérative, conçue pour durer." data-en="Design your cooperative to last.">Votre coopérative, conçue pour durer.</h1>
+        <p class="m-hero__lead" data-fr="Mutua vous aide à transformer un projet collectif en règles claires, documents cohérents et décisions prévisibles — toujours sous la loi de votre territoire." data-en="Mutua helps turn a collective project into clear rules, coherent documents and predictable decisions — always under the law of your place.">Mutua vous aide à transformer un projet collectif en règles claires, documents cohérents et décisions prévisibles — toujours sous la loi de votre territoire.</p>
+        <div class="m-actions">
+          <a class="m-button" href="create.html" data-fr="Commencer mon projet" data-en="Start my project">Commencer mon projet</a>
+          <a class="m-button m-button--secondary" href="atlas.html" data-fr="Vérifier mon territoire" data-en="Check my territory">Vérifier mon territoire</a>
         </div>
-        <p class="hero-note">
-          Not legal advice. Not a political movement. Not an AI that replaces lawyers.
-          A structured starting point you can validate with professionals.
-        </p>
+        <p class="m-hint" style="margin-top:1rem" data-fr="Mutua prépare un point de départ structuré. Ce n’est ni une source officielle du droit ni un avis juridique." data-en="Mutua prepares a structured starting point. It is neither an official source of law nor legal advice.">Mutua prépare un point de départ structuré. Ce n’est ni une source officielle du droit ni un avis juridique.</p>
       </div>
-      <div class="hero-card" aria-hidden="true">
-        <div class="stack-layer"><strong>Local statute</strong><span>always wins</span></div>
-        <div class="stack-layer"><strong>Mutua Standard</strong><span>stable intents</span></div>
-        <div class="stack-layer"><strong>Jurisdiction pack</strong><span>local expression</span></div>
-        <div class="stack-layer"><strong>Your documents</strong><span>ready to validate</span></div>
+      <aside class="m-card" aria-labelledby="trust-title">
+        <h2 id="trust-title" style="font-size:1.5rem" data-fr="Pourquoi lui faire confiance" data-en="Why trust it">Pourquoi lui faire confiance</h2>
+        <dl class="m-summary-list">
+          <div><dt data-fr="Loi locale" data-en="Local law">Loi locale</dt><dd data-fr="Elle prime toujours." data-en="It always takes priority.">Elle prime toujours.</dd></div>
+          <div><dt data-fr="Maturité visible" data-en="Visible maturity">Maturité visible</dt><dd data-fr="Grade, fraîcheur et limites sont affichés." data-en="Grade, freshness and limits are shown.">Grade, fraîcheur et limites sont affichés.</dd></div>
+          <div><dt data-fr="Provenance" data-en="Provenance">Provenance</dt><dd data-fr="Sources, version et empreinte accompagnent le dossier." data-en="Sources, version and fingerprint travel with the file.">Sources, version et empreinte accompagnent le dossier.</dd></div>
+          <div><dt data-fr="Contrôle humain" data-en="Human control">Contrôle humain</dt><dd data-fr="Les machines assistent; elles ne tranchent pas le droit." data-en="Machines assist; they do not decide the law.">Les machines assistent; elles ne tranchent pas le droit.</dd></div>
+        </dl>
+      </aside>
+    </section>
+
+    <section class="m-section" aria-labelledby="choose-title">
+      <h2 id="choose-title" data-fr="Que voulez-vous faire?" data-en="What do you want to do?">Que voulez-vous faire?</h2>
+      <p class="m-section__intro" data-fr="Choisissez une tâche. Vous pourrez changer de chemin sans perdre le contexte." data-en="Choose a task. You can switch paths without losing context.">Choisissez une tâche. Vous pourrez changer de chemin sans perdre le contexte.</p>
+      <div class="m-grid m-grid--4" style="margin-top:1.5rem">
+        <a class="m-card m-card--action" href="create.html"><span class="m-eyebrow" data-fr="Fondateurs" data-en="Founders">Fondateurs</span><h3 data-fr="Créer une coopérative" data-en="Create a cooperative">Créer une coopérative</h3><p class="m-card__meta" data-fr="Choisir le territoire, répondre à douze étapes et produire un dossier à faire réviser." data-en="Choose the place, complete twelve steps and produce a review-ready file.">Choisir le territoire, répondre à douze étapes et produire un dossier à faire réviser.</p><span class="m-card__arrow">Studio →</span></a>
+        <a class="m-card m-card--action" href="atlas.html"><span class="m-eyebrow" data-fr="Couverture" data-en="Coverage">Couverture</span><h3 data-fr="Explorer les juridictions" data-en="Explore jurisdictions">Explorer les juridictions</h3><p class="m-card__meta" data-fr="Voir ce qui est couvert, à quel niveau et avec quelle fraîcheur." data-en="See what is covered, at what depth and with what freshness.">Voir ce qui est couvert, à quel niveau et avec quelle fraîcheur.</p><span class="m-card__arrow">Atlas →</span></a>
+        <a class="m-card m-card--action" href="standard.html"><span class="m-eyebrow" data-fr="Comprendre" data-en="Understand">Comprendre</span><h3 data-fr="Comprendre Mutua" data-en="Understand Mutua">Comprendre Mutua</h3><p class="m-card__meta" data-fr="Découvrir le Standard, SOUL.md, les grades et les limites du système." data-en="Learn about the Standard, SOUL.md, grades and system limits.">Découvrir le Standard, SOUL.md, les grades et les limites du système.</p><span class="m-card__arrow" data-fr="Lire →" data-en="Read →">Lire →</span></a>
+        <a class="m-card m-card--action" href="contribute.html"><span class="m-eyebrow" data-fr="Communauté" data-en="Community">Communauté</span><h3 data-fr="Contribuer" data-en="Contribute">Contribuer</h3><p class="m-card__meta" data-fr="Trouver le bon dépôt, les tests et le niveau de revue requis." data-en="Find the right repository, tests and required review level.">Trouver le bon dépôt, les tests et le niveau de revue requis.</p><span class="m-card__arrow">GitHub →</span></a>
       </div>
     </section>
 
-    <section id="why">
-      <h2 class="section-title">Why Mutua exists</h2>
-      <p class="section-sub">
-        Collective ventures fail from structural fog as often as from market risk.
-        Mutua reduces that fog without inventing a parallel legal system.
-      </p>
-      <div class="grid-3">
-        <article class="card">
-          <div class="tag">Clarity</div>
-          <h3>See what your place requires</h3>
-          <p>Jurisdiction packs map local law to stable intents — vocabulary, constraints, and honest maturity grades.</p>
-        </article>
-        <article class="card">
-          <div class="tag">Coherence</div>
-          <h3>Documents that agree with each other</h3>
-          <p>Studio guides founders through decisions and compiles aligned handbooks — not a pile of copy‑pasted Word files.</p>
-        </article>
-        <article class="card">
-          <div class="tag">Durability</div>
-          <h3>Harder to capture, easier to maintain</h3>
-          <p>Constitutional intents, open bots for hygiene, humans for legal judgment. Built to outlive any single founder.</p>
-        </article>
-      </div>
+    <section class="m-section m-grid m-grid--2" aria-label="Principes">
+      <div class="m-card"><h2 style="font-size:1.5rem" data-fr="Ce que vous obtenez" data-en="What you get">Ce que vous obtenez</h2><ul><li data-fr="Un modèle de gouvernance structuré" data-en="A structured governance model">Un modèle de gouvernance structuré</li><li data-fr="Vingt scénarios de résilience" data-en="Twenty resilience scenarios">Vingt scénarios de résilience</li><li data-fr="Un document maître cohérent" data-en="One coherent master document">Un document maître cohérent</li><li data-fr="Des exports ODT et HTML avec provenance" data-en="ODT and HTML exports with provenance">Des exports ODT et HTML avec provenance</li></ul></div>
+      <div class="m-alert m-alert--warning"><h2 style="font-size:1.5rem" data-fr="Ce que Mutua ne promet pas" data-en="What Mutua does not promise">Ce que Mutua ne promet pas</h2><p data-fr="Pas de conformité magique, pas de droit mondial uniforme, pas de remplacement d’un juriste. Les territoires incomplets restent visibles, mais Studio ne les présente pas comme prêts." data-en="No magic compliance, no uniform world law, no replacement for a lawyer. Incomplete places remain visible, but Studio does not present them as ready.">Pas de conformité magique, pas de droit mondial uniforme, pas de remplacement d’un juriste. Les territoires incomplets restent visibles, mais Studio ne les présente pas comme prêts.</p></div>
     </section>
-
-    <section id="product">
-      <h2 class="section-title">What you can do</h2>
-      <p class="section-sub">From first idea to a validation‑ready pack — under your local law.</p>
-      <div class="split">
-        <div>
-          <ul class="list-check">
-            <li>Choose your jurisdiction and see its maturity grade</li>
-            <li>Answer a guided path: purpose, members, power, reserves</li>
-            <li>Generate coherent governance documents</li>
-            <li>Export a validation dossier for your professional</li>
-            <li>Evolve later without starting from zero</li>
-          </ul>
-        </div>
-        <div>
-          <ul class="list-check list-x">
-            <li>Automatic compliance guarantees</li>
-            <li>A replacement for counsel or courts</li>
-            <li>A political platform or campaign tool</li>
-            <li>Copying one country’s law into another</li>
-            <li>An AI that silently rewrites your Core</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section id="ecosystem">
-      <h2 class="section-title">Ecosystem</h2>
-      <p class="section-sub">One responsibility per repository. Thirty minutes to understand the map.</p>
-      <div class="repos">
-        <div class="repo">
-          <code>mutua</code>
-          <p>Hub, vision, this site — where you are now</p>
-          <a href="https://github.com/azdak919/mutua">GitHub →</a>
-        </div>
-        <div class="repo">
-          <code>mutua-spec</code>
-          <p>Constitution (<strong>SOUL.md</strong>) &amp; Mutua Standard</p>
-          <a href="https://github.com/azdak919/mutua-spec">GitHub →</a>
-        </div>
-        <div class="repo">
-          <code>mutua-jurisdictions</code>
-          <p>Local law modules, registry, grades</p>
-          <a href="https://github.com/azdak919/mutua-jurisdictions">GitHub →</a>
-        </div>
-        <div class="repo">
-          <code>mutua-studio</code>
-          <p>Founder product — wizard &amp; compiler</p>
-          <a href="https://github.com/azdak919/mutua-studio">GitHub →</a>
-        </div>
-        <div class="repo">
-          <code>mutua-ops</code>
-          <p>Bots, CI, LLM work packages</p>
-          <a href="https://github.com/azdak919/mutua-ops">GitHub →</a>
-        </div>
-      </div>
-    </section>
-
-    <div class="cta-band">
-      <h2>Start with clarity. Validate with professionals.</h2>
-      <p>Read the Constitution in thirty minutes — or open Studio and build under your place’s law.</p>
-      <div class="hero-cta" style="justify-content:center">
-        <a class="btn btn-primary" href="https://github.com/azdak919/mutua-studio">Open Studio</a>
-        <a class="btn btn-ghost" href="https://github.com/azdak919/mutua-spec/blob/main/SOUL.md">Read SOUL.md</a>
-      </div>
-    </div>
   </main>
 
-  
-  <section class="section" style="max-width:1120px;margin:0 auto;padding:2rem 1.25rem 3rem">
-    <div class="box" style="background:#fff;border:1px solid #d8dee6;border-radius:16px;padding:1.25rem 1.5rem">
-      <p style="margin:0;font-size:1.05rem;line-height:1.55">
-        Core code stays reciprocal. Knowledge stays shareable. Interfaces stay open.
-        Your documents stay yours. The Mutua name and badges identify the official instance and verified quality.
-      </p>
-      <p style="margin:0.75rem 0 0;font-size:0.92rem">
-        <a href="licensing.html">Licensing</a> ·
-        <a href="stewardship.html">Stewardship</a> ·
-        <a href="trademarks.html">Trademarks</a> ·
-        <a href="conformance.html">Conformance</a> ·
-        <a href="outputs.html">Outputs</a>
-      </p>
-    </div>
-  </section>
-
-  <footer>
-    <div>© Mutua · Local law always wins</div>
-    <nav>
-      <a href="./SOUL.md">SOUL</a>
-      <a href="atlas.html">Atlas</a>
-      <a href="licensing.html">Licensing</a>
-      <a href="stewardship.html">Stewardship</a>
-      <a href="trademarks.html">Trademarks</a>
-      <a href="conformance.html">Conformance</a>
-      <a href="outputs.html">Outputs</a>
-      <a href="./ECOSYSTEM.md">Ecosystem</a>
-      <a href="./CONTRIBUTING.md">Contributing</a>
-    </nav>
-  </footer>
-
-  <script>
-    const nav = document.getElementById('nav');
-    const onScroll = () => nav.classList.toggle('is-scrolled', window.scrollY > 8);
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-  </script>
+  <footer class="m-footer"><div class="m-footer__inner"><span>© Mutua · <span data-fr="Le droit local prime" data-en="Local law comes first">Le droit local prime</span></span><nav aria-label="Liens de confiance"><a href="governance.html" data-fr="Gouvernance" data-en="Governance">Gouvernance</a><a href="licensing.html" data-fr="Licences" data-en="Licensing">Licences</a><a href="outputs.html" data-fr="Vos documents" data-en="Your documents">Vos documents</a><a href="status.html" data-fr="Statut" data-en="Status">Statut</a></nav></div></footer>
+</div>
 </body>
 </html>
