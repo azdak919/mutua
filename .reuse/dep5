@@ -1,0 +1,16 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: mutua
+Upstream-Contact: Charles Tison <https://github.com/azdak919>
+Source: https://github.com/azdak919/mutua
+
+Files: *.html assets/**/*.css
+Copyright: Charles Tison
+License: MPL-2.0
+
+Files: SOUL.md *.md atlas.html licensing.html stewardship.html trademarks.html conformance.html outputs.html
+Copyright: Charles Tison
+License: CC-BY-SA-4.0
+
+Files: LICENSES/*
+Copyright: respective license authors
+License: LicenseRef-Not-Copyrightable
