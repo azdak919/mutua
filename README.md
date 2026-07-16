@@ -62,3 +62,12 @@ Config: [`ecosystem.yaml`](./ecosystem.yaml) (`github_owner: azdak919`).
 ## License
 
 [LICENSE.md](./LICENSE.md) (COSL‑1.0).
+
+## License and reuse
+
+- **License text (COSL-1.0 Draft):** [`LICENSE.md`](./LICENSE.md)
+- **Multi-repo licensing matrix:** [`LICENSING.md`](./LICENSING.md)
+- **Constitution (not a license):** [`SOUL.md`](./SOUL.md)
+- **Adopters registry (COSL transparency surface):** [`adopters/`](./adopters/)
+
+COSL-1.0 is the historical and still-published project license instrument. It is **not** described here as OSI-approved. Do not relicense without an explicit human decision. See `LICENSING.md` for per-repo scope, share-alike, and open questions.
