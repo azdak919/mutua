@@ -8,7 +8,7 @@
 
 ## 1. Overview
 
-In the Cooperative OS, authority is neither inherited nor elected by popularity. It is earned through demonstrated contribution and sustained alignment with the organization's mission.
+In Mutua, authority is neither inherited nor elected by popularity. It is earned through demonstrated contribution and sustained alignment with the organization's mission.
 
 The governance model operates on three principles:
 
@@ -100,4 +100,4 @@ When a dispute arises between Maintainers:
 
 ---
 
-*This document defines the governance mechanics of the Cooperative OS. It operates under the authority of the [Core Principles](../00_CORE/) and is protected under the [COSL-1.0](../LICENSE.md).*
+*This document defines the governance mechanics of Mutua. It operates under the authority of the [Core Principles](../00_CORE/) and is protected under the [COSL-1.0](../LICENSE.md).*

@@ -3,7 +3,7 @@
 **Status:** Canonical machine + human map  
 **Machine source:** [`core_intents.json`](./core_intents.json)
 
-This registry is the **alpha** of COOP-OS: stable intent IDs that every jurisdiction
+This registry is the **alpha** of Mutua: stable intent IDs that every jurisdiction
 must express under **local law**. Changing wording in one province must not create
 paradoxes elsewhere — bots use these IDs to propagate **intent**, not foreign statutes.
 

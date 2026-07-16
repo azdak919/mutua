@@ -8,7 +8,7 @@
 
 ## 1. Objective
 
-This document maps commonly used proprietary software to open-source alternatives that align with the Cooperative OS principles of transparency, data sovereignty, and operational independence.
+This document maps commonly used proprietary software to open-source alternatives that align with the Mutua principles of transparency, data sovereignty, and operational independence.
 
 The goal is to reduce dependency on closed, externally controlled platforms and ensure the organization retains full control over its infrastructure and data.
 
@@ -88,4 +88,4 @@ When no open-source alternative meets operational requirements, a proprietary to
 
 ---
 
-*This document is an operational guide of the Cooperative OS. It is maintained under [05_OPERATIONS](../) and governed by the [COSL-1.0](../../LICENSE.md).*
+*This document is an operational guide of Mutua. It is maintained under [05_OPERATIONS](../) and governed by the [COSL-1.0](../../LICENSE.md).*

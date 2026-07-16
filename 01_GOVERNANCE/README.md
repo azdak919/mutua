@@ -1,6 +1,6 @@
 # 01_GOVERNANCE
 
-The process scheduler of COOP-OS — authority structures, roles, and
+The process scheduler of Mutua — authority structures, roles, and
 decision-making procedures.
 
 ## Contents

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "description": "Stable IDs for COOP-OS Core intents (the alpha). Jurisdiction modules map local expression onto these IDs. Bots propagate changes up/down/sideways without ever overriding local statute.",
+  "description": "Stable IDs for Mutua Core intents (the alpha). Jurisdiction modules map local expression onto these IDs. Bots propagate changes up/down/sideways without ever overriding local statute.",
   "hierarchy": [
     "local_statute",
     "core_intent",

@@ -8,7 +8,7 @@
 
 ## 1. Overview
 
-This document provides the definitive definitions, responsibilities, authority boundaries, and accountability mechanisms for every role in the Cooperative OS governance model.
+This document provides the definitive definitions, responsibilities, authority boundaries, and accountability mechanisms for every role in Mutua governance model.
 
 Roles are **not** status symbols, elected positions, or permanent entitlements. They are functional instruments of the system, granted solely on the basis of verified contribution, sustained competence, and demonstrated alignment with the Core Principles (see [MISSION_AND_PRINCIPLES.md](../00_CORE/MISSION_AND_PRINCIPLES.md)). Authority is always paired with proportional economic responsibility (Core, Section 6).
 
@@ -92,7 +92,7 @@ Higher than Contributors. The individual must accept proportionally greater econ
 ## 5. Lead Maintainer
 
 **Purpose**  
-Safeguard the long-term structural integrity, mission fidelity, and institutional neutrality of the entire Cooperative OS implementation.
+Safeguard the long-term structural integrity, mission fidelity, and institutional neutrality of the entire Mutua implementation.
 
 **Responsibilities**  
 - Validate all changes to the core framework (`00_CORE/`).  
@@ -147,4 +147,4 @@ No role may be used to advance personal, political, religious, or external agend
 
 ---
 
-*This document defines the roles of the Cooperative OS. It operates under the authority of the [Core Principles](../00_CORE/MISSION_AND_PRINCIPLES.md) and the [Governance Framework](./GOVERNANCE_FRAMEWORK.md) and is protected under the [COSL-1.0](../LICENSE.md).*
+*This document defines the roles of Mutua. It operates under the authority of the [Core Principles](../00_CORE/MISSION_AND_PRINCIPLES.md) and the [Governance Framework](./GOVERNANCE_FRAMEWORK.md) and is protected under the [COSL-1.0](../LICENSE.md).*

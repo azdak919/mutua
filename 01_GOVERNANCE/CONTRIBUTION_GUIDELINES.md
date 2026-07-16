@@ -69,4 +69,4 @@ These indicators inform progression decisions but do not override qualitative as
 
 ---
 
-*This document defines the contribution standards of the Cooperative OS. It operates under the authority of the [Core Principles](../00_CORE/MISSION_AND_PRINCIPLES.md) and is protected under the [COSL-1.0](../LICENSE.md).*
+*This document defines the contribution standards of Mutua. It operates under the authority of the [Core Principles](../00_CORE/MISSION_AND_PRINCIPLES.md) and is protected under the [COSL-1.0](../LICENSE.md).*

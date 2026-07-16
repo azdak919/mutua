@@ -1,12 +1,12 @@
-# Formulaire d'adhésion à la norme COOP-OS — Coopérative de solidarité Habitat Intergénérationnel Les Érables
+# Formulaire d'adhésion à la norme Mutua — Coopérative de solidarité Habitat Intergénérationnel Les Érables
 
-**Version COOP-OS :** [1.0-beta_CA-QC](../../../06_RELEASES/v1.0-beta_CA-QC.md)
+**Version Mutua :** [1.0-beta_CA-QC](../../../06_RELEASES/v1.0-beta_CA-QC.md)
 **Date de soumission :** 2026-04-13 (hypothétique)
-**Statut du document :** Hypothétique — Démonstration COOP-OS
+**Statut du document :** Hypothétique — Démonstration Mutua
 
-> **Rôle de ce document :** Ce formulaire constitue le point d'entrée du processus d'adoption COOP-OS. Il contient les informations spécifiques à la coopérative qui permettent de compléter les champs `[...]` des modèles fournis dans le fichier de publication `06_RELEASES/v1.0-beta_CA-QC.md`. Les documents constitutifs (`STATUTS.md`, `REGLEMENT_REGIE_INTERNE.md`) sont générés en appliquant ces données aux modèles du release.
+> **Rôle de ce document :** Ce formulaire constitue le point d'entrée du processus d'adoption Mutua. Il contient les informations spécifiques à la coopérative qui permettent de compléter les champs `[...]` des modèles fournis dans le fichier de publication `06_RELEASES/v1.0-beta_CA-QC.md`. Les documents constitutifs (`STATUTS.md`, `REGLEMENT_REGIE_INTERNE.md`) sont générés en appliquant ces données aux modèles du release.
 
-> **Attribution :** *« Basé sur le Cooperative OS — Sous licence COSL-1.0 — Charles Tison »*
+> **Attribution :** *« Basé sur Mutua — Sous licence COSL-1.0 — Charles Tison »*
 
 ---
 
@@ -73,9 +73,9 @@
 
 ---
 
-## Section 6 — Structure opérationnelle (correspondance COOP-OS)
+## Section 6 — Structure opérationnelle (correspondance Mutua)
 
-| Comité interne | Domaine COOP-OS | Responsabilités |
+| Comité interne | Domaine Mutua | Responsabilités |
 |---|---|---|
 | Comité Habitation | Domaine Habitation | Gestion locative, entretien, règles de vie |
 | Comité Bien-être aîné·e·s | Domaine Bien-être | Services à l'autonomie, coordination médicale, activités |
@@ -120,4 +120,4 @@
 
 ---
 
-*Document hypothétique produit à titre de démonstration COOP-OS. Basé sur le Cooperative OS — Sous licence COSL-1.0 — Charles Tison.*
+*Document hypothétique produit à titre de démonstration Mutua. Basé sur Mutua — Sous licence COSL-1.0 — Charles Tison.*

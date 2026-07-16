@@ -55,7 +55,7 @@ The peer review phase subjects the proposal to structured scrutiny:
 
 ## 5. Decision Mechanism: Informed Consent
 
-The Cooperative OS uses a consent-based model rather than simple majority voting:
+The Mutua uses a consent-based model rather than simple majority voting:
 
 - **Threshold** — A decision is reached when no principled objection remains unresolved.
 - **Principled objection** — An objection is valid only if it demonstrates that the proposal would violate the mission (Core, Section 1), the foundational principles (Core, Section 2–5), or the institutional neutrality clause (Core, Section 3). Disagreement based on preference alone does not constitute a principled objection.
@@ -74,4 +74,4 @@ A decision is considered final only when all three conditions are met:
 
 ---
 
-*This document defines the decision-making process of the Cooperative OS. It operates under the authority of the [Core Principles](../00_CORE/) and is protected under the [COSL-1.0](../LICENSE.md).*
+*This document defines the decision-making process of Mutua. It operates under the authority of the [Core Principles](../00_CORE/) and is protected under the [COSL-1.0](../LICENSE.md).*
