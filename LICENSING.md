@@ -7,6 +7,7 @@ Open licenses used on **current** trees. Historical instruments may appear only 
 |------|---------|
 | Hub site code (`index.html`, `atlas.html`, …) | MPL-2.0 |
 | Hub content (SOUL, docs, stewardship, guides) | CC-BY-SA-4.0 |
+| Published SOUL (GitHub Pages) | same as hub content — [SOUL.md](https://azdak919.github.io/mutua/SOUL.md) |
 | Standard docs (`mutua-spec` prose) | CC-BY-SA-4.0 |
 | Interop schemas | Apache-2.0 |
 | Spec/ops scripts & validators | MPL-2.0 |
