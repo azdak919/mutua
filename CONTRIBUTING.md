@@ -14,4 +14,4 @@ You certify the contribution is under the license applicable to the path (see [L
    - `SOUL.md`
    - Stewardship covenant
    - Governance / trademarks / conformance
-5. Bots propose; humans decide legal substance and S2/S3 grades.
+5. Bots propose; humans decide legal substance and review attestations.
