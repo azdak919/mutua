@@ -14,7 +14,12 @@
 <header class="m-topnav"><div class="m-topnav__inner">
   <a class="m-brand" href="./"><span class="m-brand__mark" aria-hidden="true">M</span>Mutua</a>
   <button class="m-button m-button--secondary m-icon-button m-nav-toggle" type="button" data-nav-toggle aria-controls="main-nav" aria-expanded="false" aria-label="Menu">☰</button>
-  <nav class="m-nav" id="main-nav" aria-label="Navigation principale"><a href="create.html">Créer</a><a href="atlas.html" aria-current="page">Atlas</a><a href="standard.html">Standard</a><a href="docs.html">Documentation</a><a href="status.html">Statut</a><a href="contribute.html">Contribuer</a><a href="forge.html">Forge</a></nav>
+        <nav class="m-nav" id="main-nav" aria-label="Navigation principale">
+        <a href="create.html" data-fr="Créer" data-en="Create">Créer</a>
+        <a href="atlas.html" aria-current="page">Atlas</a>
+        <a href="docs.html" data-fr="Aide" data-en="Help">Aide</a>
+        <a href="standard.html" data-fr="Comprendre" data-en="About">Comprendre</a>
+      </nav>
   <div class="m-topnav__actions"><button class="m-button m-button--quiet" type="button" data-locale-toggle>English</button><button class="m-button m-button--quiet m-icon-button" type="button" data-theme-toggle aria-label="Thème">☾</button></div>
 </div></header>
 <main class="m-main" id="main">
@@ -22,7 +27,7 @@
   <section class="m-section" style="padding-top:2rem">
     <span class="m-eyebrow">Atlas</span>
     <h1 style="font-size:var(--m-text-2xl)" data-fr="Où est votre coopérative?" data-en="Where is your cooperative?">Où est votre coopérative?</h1>
-    <p class="m-section__intro" data-fr="Tous les territoires du catalogue s’ouvrent de la même façon. Choisissez le vôtre et commencez." data-en="Every place in the catalogue opens the same way. Pick yours and start.">Tous les territoires du catalogue s’ouvrent de la même façon. Choisissez le vôtre et commencez.</p>
+    <p class="m-section__intro" data-fr="Tous les territoires s’ouvrent de la même façon — sans classement « meilleur / moins bon ». Choisissez le vôtre et commencez le parcours." data-en="Every place opens the same way — no “better / worse” ranking. Pick yours and start the journey.">Tous les territoires s’ouvrent de la même façon — sans classement « meilleur / moins bon ». Choisissez le vôtre et commencez le parcours.</p>
   </section>
 
   <section aria-labelledby="filters-title">
@@ -40,6 +45,16 @@
     <div class="m-actions" style="justify-content:center;margin-top:1.5rem"><button class="m-button m-button--secondary" id="atlas-more" type="button" hidden data-fr="Afficher plus" data-en="Show more">Afficher plus</button></div>
   </section>
 </main>
-<footer class="m-footer"><div class="m-footer__inner"><span data-fr="Même parcours partout — le droit local s’adapte en coulisse." data-en="Same journey everywhere — local law adapts behind the scenes.">Même parcours partout — le droit local s’adapte en coulisse.</span><nav><a href="create.html">Créer</a><a href="contribute.html#jurisdiction">Contribuer</a><a href="forge.html">Forge</a></nav></div></footer>
+  <footer class="m-footer"><div class="m-footer__inner">
+    <span>© Mutua · <span data-fr="Le droit local prime toujours" data-en="Local law always comes first">Le droit local prime toujours</span></span>
+    <nav aria-label="Liens secondaires">
+      <a href="outputs.html" data-fr="Vos documents" data-en="Your documents">Vos documents</a>
+      <a href="governance.html" data-fr="Confiance" data-en="Trust">Confiance</a>
+      <a href="contribute.html" data-fr="Communauté" data-en="Community">Communauté</a>
+      <a href="status.html" data-fr="État du service" data-en="Service status">État du service</a>
+      <a href="forge.html" data-fr="Technique" data-en="Technical">Technique</a>
+      <a href="licensing.html" data-fr="Licences" data-en="Licensing">Licences</a>
+    </nav>
+  </div></footer>
 </body>
 </html>

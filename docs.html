@@ -1,13 +1,111 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Documentation — Mutua</title><link rel="stylesheet" href="assets/design-system/mutua.css"><script src="assets/design-system/mutua.js" defer></script></head>
-<body><a class="m-skip-link" href="#main">Aller au contenu</a><header class="m-topnav"><div class="m-topnav__inner"><a class="m-brand" href="./"><span class="m-brand__mark">M</span>Mutua</a><button class="m-button m-button--secondary m-icon-button m-nav-toggle" data-nav-toggle aria-controls="main-nav" aria-expanded="false">☰</button><nav class="m-nav" id="main-nav"><a href="create.html">Créer</a><a href="atlas.html">Atlas</a><a href="standard.html">Standard</a><a href="docs.html" aria-current="page">Documentation</a><a href="status.html">Statut</a><a href="contribute.html">Contribuer</a><a href="forge.html">Forge</a></nav></div></header>
-<main class="m-main" id="main"><span class="m-eyebrow">Documentation par besoin</span><h1>Que cherchez-vous à accomplir?</h1><p class="m-section__intro">Choisissez votre rôle. Chaque guide précise le point de départ, le résultat et les pièges à éviter.</p>
-<div class="m-grid m-grid--2" style="margin-top:2rem">
-<details class="m-card" open><summary><strong>Je crée une coopérative</strong></summary><dl class="m-summary-list"><div><dt>Objectif</dt><dd>Transformer un projet collectif en dossier cohérent.</dd></div><div><dt>Prérequis</dt><dd>Territoire de constitution et premières personnes fondatrices.</dd></div><div><dt>Étapes</dt><dd>Vérifier le territoire, compléter les 12 étapes, lancer la résilience, relire.</dd></div><div><dt>Résultat</dt><dd>Un document maître à faire valider.</dd></div><div><dt>Erreur fréquente</dt><dd>Confondre le dossier Mutua avec un dépôt officiel ou un avis juridique.</dd></div></dl><a class="m-button" href="create.html">Commencer</a></details>
-<details class="m-card"><summary><strong>J’accompagne des fondateurs</strong></summary><dl class="m-summary-list"><div><dt>Objectif</dt><dd>Évaluer la couverture et préparer un atelier.</dd></div><div><dt>Prérequis</dt><dd>Lieu envisagé et activité coopérative.</dd></div><div><dt>Étapes</dt><dd>Filtrer Atlas, lire grade/readiness, ouvrir la fiche et la source.</dd></div><div><dt>Résultat</dt><dd>Limites et prochaines actions explicites.</dd></div><div><dt>Erreur fréquente</dt><dd>Interpréter S2 comme « prêt à déposer ».</dd></div></dl><a class="m-button" href="atlas.html">Explorer Atlas</a></details>
-<details class="m-card"><summary><strong>Je révise juridiquement un dossier</strong></summary><dl class="m-summary-list"><div><dt>Objectif</dt><dd>Distinguer loi locale, garde-fous, choix et questions ouvertes.</dd></div><div><dt>Prérequis</dt><dd>Dossier exporté et compétence sur le territoire.</dd></div><div><dt>Étapes</dt><dd>Vérifier source, date, grade, empreinte puis chaque couche normative.</dd></div><div><dt>Résultat</dt><dd>Commentaires traçables avant dépôt.</dd></div><div><dt>Erreur fréquente</dt><dd>Valider une projection sans consulter la source officielle.</dd></div></dl><a class="m-button" href="outputs.html">Comprendre les sorties</a></details>
-<details class="m-card" id="jurisdiction"><summary><strong>Je maintiens une juridiction</strong></summary><dl class="m-summary-list"><div><dt>Objectif</dt><dd>Améliorer une leaf sans inventer de droit.</dd></div><div><dt>Prérequis</dt><dd>Source officielle et mainteneur humain identifié.</dd></div><div><dt>Étapes</dt><dd>Modifier la leaf, valider, générer les projections, demander revue.</dd></div><div><dt>Résultat</dt><dd>Registry et module distribuable cohérents.</dd></div><div><dt>Erreur fréquente</dt><dd>Éditer directement un fichier généré dans Studio.</dd></div></dl><a class="m-button" href="contribute.html#jurisdiction">Chemin de contribution</a></details>
-<details class="m-card"><summary><strong>Je développe Studio</strong></summary><dl class="m-summary-list"><div><dt>Objectif</dt><dd>Faire évoluer le parcours sans déplacer la vérité locale.</dd></div><div><dt>Prérequis</dt><dd>Checkout des cinq dépôts et serveur statique.</dd></div><div><dt>Étapes</dt><dd>Tester le chargeur, Québec E2E, erreurs typées et exports.</dd></div><div><dt>Résultat</dt><dd>Interface compatible avec les modules publiés.</dd></div><div><dt>Erreur fréquente</dt><dd>Ajouter un fallback Québec dans l’application.</dd></div></dl><a class="m-button" href="https://github.com/azdak919/mutua-studio">Dépôt Studio ↗</a></details>
-<details class="m-card"><summary><strong>Je maintiens Forge</strong></summary><dl class="m-summary-list"><div><dt>Objectif</dt><dd>Diagnostiquer l’écosystème sans exposer de secrets.</dd></div><div><dt>Prérequis</dt><dd>Projections locales fraîchement générées.</dd></div><div><dt>Étapes</dt><dd>Lire Overview, descendre au signal, ouvrir le dépôt et les logs.</dd></div><div><dt>Résultat</dt><dd>Dépôt responsable et besoin de revue identifiés.</dd></div><div><dt>Erreur fréquente</dt><dd>Transformer `unknown` en succès supposé.</dd></div></dl><a class="m-button" href="forge.html">Ouvrir Forge</a></details>
-<details class="m-card"><summary><strong>Je contribue au Standard</strong></summary><dl class="m-summary-list"><div><dt>Objectif</dt><dd>Faire évoluer les intentions ou schémas communs.</dd></div><div><dt>Prérequis</dt><dd>Lire SOUL et vérifier qu’aucune règle n’est locale.</dd></div><div><dt>Étapes</dt><dd>Choisir intent/schéma/RFC, documenter compatibilité, demander revue.</dd></div><div><dt>Résultat</dt><dd>Changement neutre aux juridictions et versionné.</dd></div><div><dt>Erreur fréquente</dt><dd>Placer une règle québécoise dans le noyau.</dd></div></dl><a class="m-button" href="standard.html">Voir le Standard</a></details>
-</div></main></body></html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Aide — Mutua</title>
+  <link rel="stylesheet" href="assets/design-system/mutua.css">
+  <script src="assets/design-system/mutua.js" defer></script>
+</head>
+<body>
+<a class="m-skip-link" href="#main">Aller au contenu</a>
+<header class="m-topnav"><div class="m-topnav__inner">
+  <a class="m-brand" href="./"><span class="m-brand__mark">M</span>Mutua</a>
+  <button class="m-button m-button--secondary m-icon-button m-nav-toggle" data-nav-toggle aria-controls="main-nav" aria-expanded="false">☰</button>
+  <nav class="m-nav" id="main-nav" aria-label="Navigation principale">
+    <a href="create.html">Créer</a>
+    <a href="atlas.html">Atlas</a>
+    <a href="docs.html" aria-current="page">Aide</a>
+    <a href="standard.html">Comprendre</a>
+  </nav>
+</div></header>
+<main class="m-main" id="main">
+  <span class="m-eyebrow">Aide</span>
+  <h1>Que voulez-vous accomplir?</h1>
+  <p class="m-section__intro">Choisissez votre situation. Chaque guide dit d’où partir, ce que vous obtenez, et les pièges à éviter.</p>
+
+  <div class="m-grid m-grid--2" style="margin-top:2rem">
+    <details class="m-card" open>
+      <summary><strong>Je crée une coopérative</strong></summary>
+      <dl class="m-summary-list">
+        <div><dt>Objectif</dt><dd>Transformer un projet collectif en dossier cohérent.</dd></div>
+        <div><dt>Prérequis</dt><dd>Territoire de constitution et premières personnes fondatrices.</dd></div>
+        <div><dt>Étapes</dt><dd>Choisir le lieu → répondre aux questions → lancer le contrôle de résilience → exporter → faire relire.</dd></div>
+        <div><dt>Résultat</dt><dd>Un document maître à faire valider par un pro.</dd></div>
+        <div><dt>Erreur fréquente</dt><dd>Confondre le dossier Mutua avec un dépôt officiel ou un avis juridique.</dd></div>
+      </dl>
+      <a class="m-button" href="create.html">Commencer</a>
+    </details>
+
+    <details class="m-card">
+      <summary><strong>J’accompagne des fondateurs</strong></summary>
+      <dl class="m-summary-list">
+        <div><dt>Objectif</dt><dd>Préparer un atelier et situer le territoire.</dd></div>
+        <div><dt>Prérequis</dt><dd>Lieu envisagé et activité coopérative.</dd></div>
+        <div><dt>Étapes</dt><dd>Filtrer l’Atlas, ouvrir la fiche, vérifier la source officielle, lancer le parcours.</dd></div>
+        <div><dt>Résultat</dt><dd>Limites et prochaines actions explicites pour le groupe.</dd></div>
+        <div><dt>Erreur fréquente</dt><dd>Présenter le dossier comme « déjà légal » sans relecture locale.</dd></div>
+      </dl>
+      <a class="m-button" href="atlas.html">Explorer l’Atlas</a>
+    </details>
+
+    <details class="m-card">
+      <summary><strong>Je révise un dossier (juriste / notaire / conseiller)</strong></summary>
+      <dl class="m-summary-list">
+        <div><dt>Objectif</dt><dd>Distinguer loi locale, garde-fous Mutua, choix des fondateurs et questions ouvertes.</dd></div>
+        <div><dt>Prérequis</dt><dd>Dossier exporté et compétence sur le territoire.</dd></div>
+        <div><dt>Étapes</dt><dd>Vérifier la source officielle, la date, la provenance technique en fin de dossier, puis chaque couche.</dd></div>
+        <div><dt>Résultat</dt><dd>Commentaires traçables avant dépôt.</dd></div>
+        <div><dt>Erreur fréquente</dt><dd>Valider sans consulter la source officielle du territoire.</dd></div>
+      </dl>
+      <a class="m-button" href="outputs.html">Comprendre les sorties</a>
+    </details>
+
+    <details class="m-card">
+      <summary><strong>Nous préparons une reprise ou une acquisition collective</strong></summary>
+      <dl class="m-summary-list">
+        <div><dt>Objectif</dt><dd>Structurer le pouvoir, la mission et la continuité pour une reprise durable (esprit réseaux coopératifs).</dd></div>
+        <div><dt>Prérequis</dt><dd>Groupe fondateur et territoire de constitution.</dd></div>
+        <div><dt>Étapes</dt><dd>Même parcours Studio, avec attention aux réserves, succession et compétences réservées à l’assemblée.</dd></div>
+        <div><dt>Résultat</dt><dd>Base de gouvernance solide avant négociation et dépôt.</dd></div>
+        <div><dt>Erreur fréquente</dt><dd>Négliger la protection de mission face à un financeur ou une majorité temporaire.</dd></div>
+      </dl>
+      <a class="m-button" href="create.html">Lancer le parcours</a>
+    </details>
+
+    <details class="m-card" id="jurisdiction">
+      <summary><strong>Je contribue un territoire (communauté / mainteneur)</strong></summary>
+      <dl class="m-summary-list">
+        <div><dt>Objectif</dt><dd>Enrichir le droit local sans inventer de règles.</dd></div>
+        <div><dt>Prérequis</dt><dd>Source officielle et relecture humaine.</dd></div>
+        <div><dt>Étapes</dt><dd>Voir la page Communauté — les projections générées ne se corrigent pas à la main.</dd></div>
+        <div><dt>Erreur fréquente</dt><dd>Éditer un fichier généré au lieu de la source du territoire.</dd></div>
+      </dl>
+      <a class="m-button" href="contribute.html">Aller à la communauté</a>
+    </details>
+
+    <details class="m-card">
+      <summary><strong>Je suis développeur ou mainteneur technique</strong></summary>
+      <dl class="m-summary-list">
+        <div><dt>Objectif</dt><dd>Évoluer Studio, bots ou Standard sans casser le parcours fondateur.</dd></div>
+        <div><dt>Étapes</dt><dd>Page Communauté + espace Technique (Forge) pour les signaux d’usine.</dd></div>
+        <div><dt>Erreur fréquente</dt><dd>Exposer du jargon technique dans le parcours fondateur.</dd></div>
+      </dl>
+      <a class="m-button m-button--secondary" href="contribute.html">Communauté</a>
+      <a class="m-button m-button--quiet" href="forge.html">Espace technique</a>
+    </details>
+  </div>
+</main>
+<footer class="m-footer"><div class="m-footer__inner">
+  <span>© Mutua · Le droit local prime toujours</span>
+  <nav aria-label="Liens secondaires">
+    <a href="outputs.html">Vos documents</a>
+    <a href="governance.html">Confiance</a>
+    <a href="contribute.html">Communauté</a>
+    <a href="status.html">État du service</a>
+    <a href="forge.html">Technique</a>
+    <a href="licensing.html">Licences</a>
+  </nav>
+</div></footer>
+</body>
+</html>

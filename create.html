@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Créer une coopérative — Mutua</title>
+  <meta name="description" content="Choisissez votre territoire et lancez le parcours Mutua : dossier de gouvernance prêt à faire réviser.">
   <link rel="stylesheet" href="assets/design-system/mutua.css">
   <script src="assets/design-system/mutua.js" defer></script>
   <script src="assets/js/create.js" defer></script>
@@ -13,41 +14,62 @@
 <header class="m-topnav"><div class="m-topnav__inner">
   <a class="m-brand" href="./"><span class="m-brand__mark">M</span>Mutua</a>
   <button class="m-button m-button--secondary m-icon-button m-nav-toggle" data-nav-toggle aria-controls="main-nav" aria-expanded="false">☰</button>
-  <nav class="m-nav" id="main-nav"><a href="create.html" aria-current="page">Créer</a><a href="atlas.html">Atlas</a><a href="standard.html">Standard</a><a href="docs.html">Documentation</a><a href="status.html">Statut</a><a href="contribute.html">Contribuer</a><a href="forge.html">Forge</a></nav>
+  <nav class="m-nav" id="main-nav" aria-label="Navigation principale">
+    <a href="create.html" aria-current="page" data-fr="Créer" data-en="Create">Créer</a>
+    <a href="atlas.html">Atlas</a>
+    <a href="docs.html" data-fr="Aide" data-en="Help">Aide</a>
+    <a href="standard.html" data-fr="Comprendre" data-en="About">Comprendre</a>
+  </nav>
   <div class="m-topnav__actions"><button class="m-button m-button--quiet" data-locale-toggle>English</button><button class="m-button m-button--quiet m-icon-button" data-theme-toggle>☾</button></div>
 </div></header>
 <main class="m-main" id="main">
   <div class="m-reading">
-    <span class="m-eyebrow">Studio</span>
-    <h1 style="font-size:var(--m-text-2xl)">Créer une coopérative</h1>
-    <p class="m-hero__lead">Choisissez le territoire où la coopérative sera constituée. Le parcours est le même partout.</p>
+    <span class="m-eyebrow" data-fr="Parcours fondateur" data-en="Founder path">Parcours fondateur</span>
+    <h1 style="font-size:var(--m-text-2xl)" data-fr="Créer une coopérative" data-en="Create a cooperative">Créer une coopérative</h1>
+    <p class="m-hero__lead" data-fr="Une seule question pour commencer : où la coopérative sera-t-elle constituée? Ensuite, le même parcours clair partout." data-en="One question to start: where will the cooperative be formed? Then the same clear path everywhere.">Une seule question pour commencer : où la coopérative sera-t-elle constituée? Ensuite, le même parcours clair partout.</p>
   </div>
   <section class="m-section m-grid m-grid--2">
     <div class="m-card">
-      <h2 style="font-size:1.5rem">1. Territoire</h2>
+      <h2 style="font-size:1.5rem" data-fr="1. Votre territoire" data-en="1. Your place">1. Votre territoire</h2>
       <label class="m-field" for="create-place">
-        <span class="m-label">Où?</span>
+        <span class="m-label" data-fr="Où?" data-en="Where?">Où?</span>
         <select class="m-select" id="create-place"><option value="">Chargement…</option></select>
         <span class="m-hint" id="create-help">Chargement du catalogue…</span>
       </label>
       <div class="m-actions" style="margin-top:1.25rem">
-        <a class="m-button" id="create-start" href="#" aria-disabled="true">Continuer</a>
+        <a class="m-button" id="create-start" href="#" aria-disabled="true" data-fr="Continuer vers le parcours" data-en="Continue to the journey">Continuer vers le parcours</a>
       </div>
+      <p class="m-hint" style="margin-top:1rem" data-fr="Vous pourrez tout relire avant d’exporter. Rien n’est envoyé à un registre automatiquement." data-en="You can review everything before exporting. Nothing is sent to a registry automatically.">Vous pourrez tout relire avant d’exporter. Rien n’est envoyé à un registre automatiquement.</p>
     </div>
     <aside class="m-card">
-      <h2 style="font-size:1.5rem">Vous ne voyez pas votre lieu?</h2>
-      <p>Parcourez l’Atlas ou proposez un nouveau territoire — les bots et la communauté l’ajoutent au catalogue.</p>
-      <div class="m-actions">
-        <a class="m-button m-button--secondary" href="atlas.html">Atlas</a>
-        <a class="m-button m-button--quiet" href="contribute.html#jurisdiction">Proposer</a>
+      <h2 style="font-size:1.5rem" data-fr="Vous hésitez encore?" data-en="Still unsure?">Vous hésitez encore?</h2>
+      <ul class="m-hint" style="padding-left:1.1rem;line-height:1.55">
+        <li data-fr="Pas de compte obligatoire" data-en="No account required">Pas de compte obligatoire</li>
+        <li data-fr="Langage clair — pas de jargon « grade S2 »" data-en="Plain language — no “S2 grade” jargon">Langage clair — pas de jargon « grade S2 »</li>
+        <li data-fr="Le dossier est un brouillon de conception, pas un avis juridique" data-en="The file is a design draft, not legal advice">Le dossier est un brouillon de conception, pas un avis juridique</li>
+        <li data-fr="Un professionnel du territoire valide avant dépôt" data-en="A local professional validates before filing">Un professionnel du territoire valide avant dépôt</li>
+      </ul>
+      <div class="m-actions" style="margin-top:1rem">
+        <a class="m-button m-button--secondary" href="atlas.html" data-fr="Parcourir la carte" data-en="Browse the map">Parcourir la carte</a>
+        <a class="m-button m-button--quiet" href="docs.html" data-fr="Lire l’aide" data-en="Read the help">Lire l’aide</a>
       </div>
     </aside>
   </section>
   <section class="m-card">
-    <h2 style="font-size:1.35rem">Ensuite</h2>
-    <p>Douze étapes guidées sur votre appareil : projet, membres, pouvoir, économie, continuité, puis un dossier maître à faire réviser avant tout dépôt officiel.</p>
+    <h2 style="font-size:1.35rem" data-fr="Ensuite, dans le Studio" data-en="Next, in Studio">Ensuite, dans le Studio</h2>
+    <p data-fr="Environ douze étapes guidées sur votre appareil : projet, membres, pouvoir, économie, continuité — puis un dossier maître à faire réviser avant tout dépôt officiel." data-en="About twelve guided steps on your device: project, members, power, economy, continuity — then a master file to have reviewed before any official filing.">Environ douze étapes guidées sur votre appareil : projet, membres, pouvoir, économie, continuité — puis un dossier maître à faire réviser avant tout dépôt officiel.</p>
   </section>
 </main>
-<footer class="m-footer"><div class="m-footer__inner"><span>Mutua · même parcours, droit local en coulisse</span><nav><a href="docs.html">Aide</a><a href="outputs.html">Documents</a><a href="governance.html">Gouvernance</a></nav></div></footer>
+<footer class="m-footer"><div class="m-footer__inner">
+  <span>© Mutua · <span data-fr="Le droit local prime toujours" data-en="Local law always comes first">Le droit local prime toujours</span></span>
+  <nav aria-label="Liens secondaires">
+    <a href="outputs.html">Vos documents</a>
+    <a href="governance.html">Confiance</a>
+    <a href="contribute.html">Communauté</a>
+    <a href="status.html">État du service</a>
+    <a href="forge.html">Technique</a>
+    <a href="licensing.html">Licences</a>
+  </nav>
+</div></footer>
 </body>
 </html>
