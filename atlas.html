@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Explorer les juridictions coopératives couvertes par Mutua Atlas.">
-  <title>Mutua Atlas — Explorer les juridictions</title>
+  <meta name="description" content="Choisir un territoire et commencer une coopérative avec Mutua.">
+  <title>Mutua Atlas — Territoires</title>
   <link rel="stylesheet" href="assets/design-system/mutua.css">
   <script src="assets/design-system/mutua.js" defer></script>
   <script src="assets/js/atlas.js" defer></script>
@@ -20,30 +20,26 @@
 <main class="m-main" id="main">
   <nav aria-label="Fil d’Ariane" class="m-hint"><a href="./">Mutua</a> / Atlas</nav>
   <section class="m-section" style="padding-top:2rem">
-    <span class="m-eyebrow">Mutua Atlas</span>
-    <h1 style="font-size:var(--m-text-2xl)" data-fr="Trouver la couverture de votre territoire" data-en="Find coverage for your place">Trouver la couverture de votre territoire</h1>
-    <p class="m-section__intro" data-fr="Atlas indique ce que Mutua sait, la fraîcheur de la source et si Studio peut commencer. Il ne remplace jamais la source officielle." data-en="Atlas shows what Mutua knows, source freshness and whether Studio can start. It never replaces the official source.">Atlas indique ce que Mutua sait, la fraîcheur de la source et si Studio peut commencer. Il ne remplace jamais la source officielle.</p>
-    <div class="m-alert" style="margin-top:1rem"><strong data-fr="Deux signaux différents :" data-en="Two different signals:">Deux signaux différents :</strong> <span data-fr="le grade mesure la profondeur juridique; l’état Studio mesure si le parcours possède toutes ses données." data-en="grade measures legal depth; Studio readiness measures whether the journey has all required data.">le grade mesure la profondeur juridique; l’état Studio mesure si le parcours possède toutes ses données.</span> <button class="m-button m-button--quiet" type="button" id="grade-help" aria-expanded="false" aria-controls="grade-explainer" data-fr="Comprendre les grades" data-en="Understand grades">Comprendre les grades</button></div>
-    <div id="grade-explainer" class="m-card" hidden><dl class="m-summary-list"><div><dt>S0</dt><dd data-fr="Source repérée; parcours non validé." data-en="Source identified; journey not validated.">Source repérée; parcours non validé.</dd></div><div><dt>S1</dt><dd data-fr="Structure locale amorcée." data-en="Local structure started.">Structure locale amorcée.</dd></div><div><dt>S2</dt><dd data-fr="Revue structurée par des mainteneurs." data-en="Structured maintainer review.">Revue structurée par des mainteneurs.</dd></div><div><dt>S3</dt><dd data-fr="Revue locale attestée selon le processus Mutua." data-en="Local review attested under the Mutua process.">Revue locale attestée selon le processus Mutua.</dd></div></dl></div>
+    <span class="m-eyebrow">Atlas</span>
+    <h1 style="font-size:var(--m-text-2xl)" data-fr="Où est votre coopérative?" data-en="Where is your cooperative?">Où est votre coopérative?</h1>
+    <p class="m-section__intro" data-fr="Tous les territoires du catalogue s’ouvrent de la même façon. Choisissez le vôtre et commencez." data-en="Every place in the catalogue opens the same way. Pick yours and start.">Tous les territoires du catalogue s’ouvrent de la même façon. Choisissez le vôtre et commencez.</p>
   </section>
 
   <section aria-labelledby="filters-title">
-    <h2 id="filters-title" style="font-size:1.35rem" data-fr="Rechercher et filtrer" data-en="Search and filter">Rechercher et filtrer</h2>
+    <h2 id="filters-title" style="font-size:1.35rem" data-fr="Rechercher" data-en="Search">Rechercher</h2>
     <form class="m-filter-bar" id="atlas-filters" role="search">
-      <label class="m-field"><span class="m-label" data-fr="Territoire ou loi" data-en="Place or law">Territoire ou loi</span><input class="m-input" id="atlas-query" type="search" autocomplete="off" data-fr-placeholder="Ex. Québec, Finlande, coopératives…" data-en-placeholder="E.g. Quebec, Finland, cooperatives…"></label>
-      <label class="m-field"><span class="m-label">Grade</span><select class="m-select" id="atlas-grade"><option value="" data-fr="Tous" data-en="All">Tous</option><option>S0</option><option>S1</option><option>S2</option><option>S3</option></select></label>
-      <label class="m-field"><span class="m-label" data-fr="État Studio" data-en="Studio readiness">État Studio</span><select class="m-select" id="atlas-readiness"><option value="" data-fr="Tous" data-en="All">Tous</option><option value="ready" data-fr="Prêt" data-en="Ready">Prêt</option><option value="incomplete" data-fr="Incomplet" data-en="Incomplete">Incomplet</option></select></label>
-      <label class="m-field"><span class="m-label" data-fr="Niveau" data-en="Level">Niveau</span><select class="m-select" id="atlas-level"><option value="" data-fr="Tous" data-en="All">Tous</option><option value="national" data-fr="National" data-en="National">National</option><option value="subnational" data-fr="Subdivision" data-en="Subdivision">Subdivision</option><option value="coordination" data-fr="Coordination" data-en="Coordination">Coordination</option></select></label>
+      <label class="m-field"><span class="m-label" data-fr="Territoire ou loi" data-en="Place or law">Territoire ou loi</span><input class="m-input" id="atlas-query" type="search" autocomplete="off" placeholder="Ex. Québec, Finlande…"></label>
+      <label class="m-field"><span class="m-label" data-fr="Niveau" data-en="Level">Niveau</span><select class="m-select" id="atlas-level"><option value="" data-fr="Tous" data-en="All">Tous</option><option value="national" data-fr="Pays" data-en="Country">Pays</option><option value="subnational" data-fr="Région" data-en="Region">Région</option><option value="coordination" data-fr="Coordination" data-en="Coordination">Coordination</option></select></label>
     </form>
-    <div class="m-actions" style="justify-content:space-between"><p id="atlas-count" role="status" aria-live="polite" class="m-hint">Chargement…</p><button class="m-button m-button--quiet" type="button" id="atlas-clear" data-fr="Effacer les filtres" data-en="Clear filters">Effacer les filtres</button></div>
+    <div class="m-actions" style="justify-content:space-between"><p id="atlas-count" role="status" aria-live="polite" class="m-hint">Chargement…</p><button class="m-button m-button--quiet" type="button" id="atlas-clear" data-fr="Effacer" data-en="Clear">Effacer</button></div>
   </section>
 
   <section aria-labelledby="results-title" class="m-section">
     <h2 id="results-title" style="font-size:1.35rem" data-fr="Territoires" data-en="Places">Territoires</h2>
-    <div id="atlas-results" class="m-country-list" aria-busy="true"><div class="m-loading">Chargement du catalogue local…</div></div>
+    <div id="atlas-results" class="m-country-list" aria-busy="true"><div class="m-loading">Chargement…</div></div>
     <div class="m-actions" style="justify-content:center;margin-top:1.5rem"><button class="m-button m-button--secondary" id="atlas-more" type="button" hidden data-fr="Afficher plus" data-en="Show more">Afficher plus</button></div>
   </section>
 </main>
-<footer class="m-footer"><div class="m-footer__inner"><span data-fr="Catalogue dérivé du Registry canonique" data-en="Catalogue derived from the canonical Registry">Catalogue dérivé du Registry canonique</span><nav><a href="status.html">Statut</a><a href="contribute.html#jurisdiction">Maintenir une juridiction</a><a href="governance.html">Gouvernance</a></nav></div></footer>
+<footer class="m-footer"><div class="m-footer__inner"><span data-fr="Même parcours partout — le droit local s’adapte en coulisse." data-en="Same journey everywhere — local law adapts behind the scenes.">Même parcours partout — le droit local s’adapte en coulisse.</span><nav><a href="create.html">Créer</a><a href="contribute.html#jurisdiction">Contribuer</a><a href="forge.html">Forge</a></nav></div></footer>
 </body>
 </html>

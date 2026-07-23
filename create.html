@@ -1,8 +1,53 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Créer une coopérative — Mutua</title><link rel="stylesheet" href="assets/design-system/mutua.css"><script src="assets/design-system/mutua.js" defer></script><script src="assets/js/create.js" defer></script></head><body>
-<a class="m-skip-link" href="#main">Aller au contenu</a><header class="m-topnav"><div class="m-topnav__inner"><a class="m-brand" href="./"><span class="m-brand__mark">M</span>Mutua</a><button class="m-button m-button--secondary m-icon-button m-nav-toggle" data-nav-toggle aria-controls="main-nav" aria-expanded="false">☰</button><nav class="m-nav" id="main-nav"><a href="create.html" aria-current="page">Créer</a><a href="atlas.html">Atlas</a><a href="standard.html">Standard</a><a href="docs.html">Documentation</a><a href="status.html">Statut</a><a href="contribute.html">Contribuer</a><a href="forge.html">Forge</a></nav><div class="m-topnav__actions"><button class="m-button m-button--quiet" data-locale-toggle>English</button><button class="m-button m-button--quiet m-icon-button" data-theme-toggle>☾</button></div></div></header>
-<main class="m-main" id="main"><div class="m-reading"><span class="m-eyebrow">Mutua Studio</span><h1 style="font-size:var(--m-text-2xl)">Créer une coopérative</h1><p class="m-hero__lead">Commencez par le lieu où la coopérative sera constituée. Mutua vérifie ensuite si le parcours local possède assez de données pour vous guider honnêtement.</p></div>
-<section class="m-section m-grid m-grid--2"><div class="m-card"><h2 style="font-size:1.5rem">1. Choisissez un territoire prêt</h2><label class="m-field" for="create-place"><span class="m-label">Territoire</span><select class="m-select" id="create-place"><option value="">Chargement…</option></select><span class="m-hint" id="create-help">Seuls les parcours structurellement complets sont proposés ici.</span></label><div class="m-actions" style="margin-top:1.25rem"><a class="m-button" id="create-start" href="#" aria-disabled="true">Continuer dans Studio</a></div></div>
-<aside class="m-card"><h2 style="font-size:1.5rem">Votre territoire n’est pas prêt?</h2><p>Atlas le garde visible avec sa source et son niveau réel. Vous pouvez vérifier les limites ou aider un mainteneur à compléter le module.</p><div class="m-actions"><a class="m-button m-button--secondary" href="atlas.html">Explorer Atlas</a><a class="m-button m-button--quiet" href="contribute.html#jurisdiction">Contribuer</a></div></aside></section>
-<section class="m-alert"><h2 style="font-size:1.35rem">Ce qui vous attend</h2><p>Douze étapes, une question principale à la fois : territoire, projet, forme locale, mission, membres, pouvoir, économie, continuité, politiques, résilience, cohérence et dossier final. Votre progression reste sur votre appareil.</p></section></main>
-<footer class="m-footer"><div class="m-footer__inner"><span>Point de départ structuré · pas un avis juridique</span><nav><a href="docs.html">Aide</a><a href="outputs.html">Vos documents</a><a href="governance.html">Gouvernance</a></nav></div></footer></body></html>
-
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Créer une coopérative — Mutua</title>
+  <link rel="stylesheet" href="assets/design-system/mutua.css">
+  <script src="assets/design-system/mutua.js" defer></script>
+  <script src="assets/js/create.js" defer></script>
+</head>
+<body>
+<a class="m-skip-link" href="#main">Aller au contenu</a>
+<header class="m-topnav"><div class="m-topnav__inner">
+  <a class="m-brand" href="./"><span class="m-brand__mark">M</span>Mutua</a>
+  <button class="m-button m-button--secondary m-icon-button m-nav-toggle" data-nav-toggle aria-controls="main-nav" aria-expanded="false">☰</button>
+  <nav class="m-nav" id="main-nav"><a href="create.html" aria-current="page">Créer</a><a href="atlas.html">Atlas</a><a href="standard.html">Standard</a><a href="docs.html">Documentation</a><a href="status.html">Statut</a><a href="contribute.html">Contribuer</a><a href="forge.html">Forge</a></nav>
+  <div class="m-topnav__actions"><button class="m-button m-button--quiet" data-locale-toggle>English</button><button class="m-button m-button--quiet m-icon-button" data-theme-toggle>☾</button></div>
+</div></header>
+<main class="m-main" id="main">
+  <div class="m-reading">
+    <span class="m-eyebrow">Studio</span>
+    <h1 style="font-size:var(--m-text-2xl)">Créer une coopérative</h1>
+    <p class="m-hero__lead">Choisissez le territoire où la coopérative sera constituée. Le parcours est le même partout.</p>
+  </div>
+  <section class="m-section m-grid m-grid--2">
+    <div class="m-card">
+      <h2 style="font-size:1.5rem">1. Territoire</h2>
+      <label class="m-field" for="create-place">
+        <span class="m-label">Où?</span>
+        <select class="m-select" id="create-place"><option value="">Chargement…</option></select>
+        <span class="m-hint" id="create-help">Chargement du catalogue…</span>
+      </label>
+      <div class="m-actions" style="margin-top:1.25rem">
+        <a class="m-button" id="create-start" href="#" aria-disabled="true">Continuer</a>
+      </div>
+    </div>
+    <aside class="m-card">
+      <h2 style="font-size:1.5rem">Vous ne voyez pas votre lieu?</h2>
+      <p>Parcourez l’Atlas ou proposez un nouveau territoire — les bots et la communauté l’ajoutent au catalogue.</p>
+      <div class="m-actions">
+        <a class="m-button m-button--secondary" href="atlas.html">Atlas</a>
+        <a class="m-button m-button--quiet" href="contribute.html#jurisdiction">Proposer</a>
+      </div>
+    </aside>
+  </section>
+  <section class="m-card">
+    <h2 style="font-size:1.35rem">Ensuite</h2>
+    <p>Douze étapes guidées sur votre appareil : projet, membres, pouvoir, économie, continuité, puis un dossier maître à faire réviser avant tout dépôt officiel.</p>
+  </section>
+</main>
+<footer class="m-footer"><div class="m-footer__inner"><span>Mutua · même parcours, droit local en coulisse</span><nav><a href="docs.html">Aide</a><a href="outputs.html">Documents</a><a href="governance.html">Gouvernance</a></nav></div></footer>
+</body>
+</html>
