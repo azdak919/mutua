@@ -12,6 +12,9 @@ Mutua est l’infrastructure ouverte qui aide à concevoir une coopérative sous
 | Constitution | [`SOUL.md`](./SOUL.md) |
 | Licensing | [`LICENSING.md`](./LICENSING.md) |
 | Stewardship | [`MUTUA-STEWARDSHIP-COVENANT.md`](./MUTUA-STEWARDSHIP-COVENANT.md) |
+| Stewards / succession | [`STEWARDS.md`](./STEWARDS.md) |
+| Governance | [`GOVERNANCE.md`](./GOVERNANCE.md) |
+| Focus group protocol | [`docs/FOCUS-GROUP-PROTOCOL.md`](./docs/FOCUS-GROUP-PROTOCOL.md) |
 | Atlas | [`atlas.html`](./atlas.html) |
 | Studio | https://azdak919.github.io/mutua-studio/ |
 | Statut public | [`status.html`](./status.html) |
