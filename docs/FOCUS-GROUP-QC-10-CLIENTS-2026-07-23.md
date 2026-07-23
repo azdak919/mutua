@@ -23,8 +23,10 @@
 ## Correctifs Studio
 
 1. `syncMembersToType` : worker / worker_shareholder → membres travailleurs seuls
-2. Étape continuité : 2 questions visibles + options avancées
-3. Étape politiques : 1 question volontaire
-4. Résilience : auto-lancement + libellés FR
+2. **Parcours questions** : cartes radio avec libellé + explication (plus de listes de cases)
+3. Type, membres, conseil, mandats, environnement = **une question / des choix**
+4. Continuité : défauts sains sans checklist
+5. Livrable : **Dossier pour l’assemblée de constitution**
+6. Résilience : auto-lancement + libellés FR
 
-Score moyen simulation : ~8–9/12 dimensions agrégées (voir `.tmp-qc-sim/summary.json` local).
+Score moyen simulation : ~8/12 (voir `.tmp-qc-sim/summary.json` local).
