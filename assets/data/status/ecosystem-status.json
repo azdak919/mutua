@@ -15,5 +15,12 @@
   },
   "studio": {
     "build": "peer-equity"
+  },
+  "bot_factory": {
+    "ready_pct": 100.0,
+    "source_pct": 100.0,
+    "open_bot_prs": 13,
+    "kill_switch": false,
+    "generated_at": "2026-07-23T09:59:59Z"
   }
 }
