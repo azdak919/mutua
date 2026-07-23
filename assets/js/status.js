@@ -1,11 +1,30 @@
 /** SPDX-License-Identifier: MPL-2.0 */
+/** Public status — simple counts; grades stay for Forge/bots. */
 (async function () {
   var host = document.getElementById('status-overview');
   try {
     var data = await MutuaDesign.fetchJson('assets/data/status/ecosystem-status.json');
-    document.getElementById('status-generated').textContent = 'Projection générée ' + MutuaDesign.formatDate(data.generated_at) + ' · source locale';
-    var grades = data.jurisdictions.grades || {};
-    host.className = ''; host.innerHTML = '<div class="m-metrics"><div class="m-metric"><span class="m-metric__value">' + data.jurisdictions.total + '</span><span class="m-metric__label">juridictions publiées</span></div><div class="m-metric"><span class="m-metric__value">' + data.packs.ready + '</span><span class="m-metric__label">parcours Studio prêts</span></div><div class="m-metric"><span class="m-metric__value">' + data.packs.incomplete + '</span><span class="m-metric__label">parcours incomplets</span></div><div class="m-metric"><span class="m-metric__value">' + data.forge.workflows + '</span><span class="m-metric__label">workflows déclarés</span></div></div><section class="m-section m-grid m-grid--2"><div class="m-card"><h2 style="font-size:1.4rem">Maturité Atlas</h2><dl class="m-summary-list"><div><dt>S0</dt><dd>' + (grades.S0 || 0) + '</dd></div><div><dt>S1</dt><dd>' + (grades.S1 || 0) + '</dd></div><div><dt>S2</dt><dd>' + (grades.S2 || 0) + '</dd></div><div><dt>S3</dt><dd>' + (grades.S3 || 0) + '</dd></div></dl></div><div class="m-card"><h2 style="font-size:1.4rem">Signaux disponibles</h2><dl class="m-summary-list"><div><dt>Studio</dt><dd>' + MutuaDesign.escapeHtml(data.studio.build) + '</dd></div><div><dt>Workflows distants</dt><dd><span class="m-badge m-status--unknown">Inconnus</span></dd></div><div><dt>Vulnérabilités</dt><dd><span class="m-badge m-status--unknown">Audit distant requis</span></dd></div><div><dt>Secrets</dt><dd>Jamais projetés</dd></div></dl></div></section>';
-  } catch (error) { host.className = 'm-alert m-alert--danger'; host.innerHTML = '<h2 style="font-size:1.4rem">Statut indisponible</h2><p>La projection locale ne peut pas être chargée.</p><a href="https://github.com/azdak919/mutua-ops">Consulter Mutua Forge sur GitHub</a>'; }
+    var gen = document.getElementById('status-generated');
+    if (gen) {
+      gen.textContent = 'Mise à jour ' + MutuaDesign.formatDate(data.generated_at);
+    }
+    host.className = '';
+    host.innerHTML =
+      '<div class="m-metrics">' +
+      '<div class="m-metric"><span class="m-metric__value">' + data.jurisdictions.total + '</span>' +
+      '<span class="m-metric__label">territoires au catalogue</span></div>' +
+      '<div class="m-metric"><span class="m-metric__value">' + data.forge.workflows + '</span>' +
+      '<span class="m-metric__label">workflows bots</span></div>' +
+      '<div class="m-metric"><span class="m-metric__value">' + MutuaDesign.escapeHtml(data.studio.build || '—') + '</span>' +
+      '<span class="m-metric__label">Studio</span></div>' +
+      '</div>' +
+      '<section class="m-card" style="margin-top:1.5rem">' +
+      '<h2 style="font-size:1.35rem">Comment lire ce statut</h2>' +
+      '<p>Le catalogue public liste les territoires. Les bots enrichissent le droit local en coulisse. ' +
+      'Pour le détail technique des workflows, ouvrir <a href="forge.html">Forge</a>.</p>' +
+      '</section>';
+  } catch (error) {
+    host.className = 'm-alert m-alert--danger';
+    host.innerHTML = '<h2 style="font-size:1.4rem">Statut indisponible</h2><p>Réessayez plus tard.</p>';
+  }
 })();
-
