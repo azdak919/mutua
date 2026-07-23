@@ -9,11 +9,15 @@ Check that a non-expert founder can, in **45 minutes**, produce a review-ready m
 ## Participants
 
 - **5 founders** (or would-be founders), mixed sectors  
+- **At least one client(e) type** — primary end user who will never open GitHub (Studio + hub only); product voice on anxiety, jargon, and false “legal verification” signals  
 - **Facilitator** (silent on product defense)  
 - **Observer** (notes only)  
 - Optional: one lawyer as *silent* observer (no coaching)
 
-**Exclude** Mutua core maintainers from the founder seats.
+**Exclude** Mutua core maintainers from the founder / client seats.
+
+Synthetic sessions (engineering) should seat **FG-C client(e) type** explicitly; see  
+[`FOCUS-GROUP-DECISION-2026-07-23-PRS.md`](./FOCUS-GROUP-DECISION-2026-07-23-PRS.md).
 
 ## Territories (pick 3 “less familiar” leaves)
 
