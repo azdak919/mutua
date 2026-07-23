@@ -3,21 +3,23 @@ Upstream-Name: mutua
 Upstream-Contact: Charles Tison <https://github.com/azdak919>
 Source: https://github.com/azdak919/mutua
 
-Files: *.html assets/**/*.css
+# Aligns with LICENSING.md matrix (recognized multi-license architecture).
+
+Files: *.html assets/**/*.css assets/**/*.js
 Copyright: Charles Tison
 License: MPL-2.0
-
-Files: SOUL.md *.md atlas.html licensing.html stewardship.html trademarks.html conformance.html outputs.html
-Copyright: Charles Tison
-License: CC-BY-SA-4.0
-
-Files: docs/ux/** assets/data/**
-Copyright: Charles Tison
-License: CC-BY-SA-4.0
 
 Files: tests/** package.json package-lock.json
 Copyright: Charles Tison
 License: MPL-2.0
+
+Files: SOUL.md *.md docs/**
+Copyright: Charles Tison
+License: CC-BY-SA-4.0
+
+Files: assets/data/**
+Copyright: Charles Tison
+License: CC-BY-SA-4.0
 
 Files: LICENSES/*
 Copyright: respective license authors
