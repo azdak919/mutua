@@ -1,6 +1,6 @@
 # Mutua trademarks and brand signs
 
-The name **Mutua**, logos, S0–S3 grade badges as official marks, and claims of an “official” or “certified” Mutua instance are **not** granted by open-content or open-source licenses.
+The name **Mutua**, logos, grade or certification badges as official marks (including the legacy S0–S3 badges), and claims of an “official” or “certified” Mutua instance are **not** granted by open-content or open-source licenses.
 
 ## Without special permission you may
 
@@ -13,7 +13,7 @@ The name **Mutua**, logos, S0–S3 grade badges as official marks, and claims of
 - using **Mutua** as the primary product name of a fork;
 - official logos;
 - “official”, “certified”, or equivalent;
-- S2/S3 **official badges** as conformance marks;
+- **official review badges** as conformance marks (including legacy S2/S3 badges);
 - implying endorsement or canonical continuity of a fork.
 
 See [CONFORMANCE.md](./CONFORMANCE.md).
