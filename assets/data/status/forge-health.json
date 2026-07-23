@@ -1,7 +1,7 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-07-23T10:48:42+00:00",
-  "source_commit": "593fb62920443c536ae6579a2be37a53ec38be3c",
+  "generated_at": "2026-07-23T11:13:53+00:00",
+  "source_commit": "b3519933e36e12a01123fee8425c6de1ada22837",
   "bots": [
     {
       "id": "bot-automerge-structural",
@@ -102,6 +102,16 @@
       "repository": "mutua-ops",
       "review_required": true,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/meta-bot.yml"
+    },
+    {
+      "id": "peer-adapt-bot",
+      "file": ".github/workflows/peer-adapt-bot.yml",
+      "status": "unknown",
+      "last_run": null,
+      "duration": null,
+      "repository": "mutua-ops",
+      "review_required": true,
+      "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/peer-adapt-bot.yml"
     },
     {
       "id": "release-bot",
