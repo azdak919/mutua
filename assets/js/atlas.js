@@ -71,6 +71,47 @@
   function sourceUrl(entry) {
     return entry.source_url || (entry.law && entry.law.source_url) || '';
   }
+  /**
+   * Open-source flags: lipis/flag-icons (MIT) for countries;
+   * Wikimedia Commons SVGs for major subdivisions.
+   */
+  var SUBDIVISION_FLAG = {
+    'ca-qc': 'https://upload.wikimedia.org/wikipedia/commons/5/5f/Flag_of_Quebec.svg',
+    'ca-on': 'https://upload.wikimedia.org/wikipedia/commons/8/88/Flag_of_Ontario.svg',
+    'ca-mb': 'https://upload.wikimedia.org/wikipedia/commons/c/c4/Flag_of_Manitoba.svg',
+    'ca-bc': 'https://upload.wikimedia.org/wikipedia/commons/b/b8/Flag_of_British_Columbia.svg',
+    'ca-ab': 'https://upload.wikimedia.org/wikipedia/commons/f/f5/Flag_of_Alberta.svg',
+    'ca-sk': 'https://upload.wikimedia.org/wikipedia/commons/b/bb/Flag_of_Saskatchewan.svg',
+    'au-nsw': 'https://upload.wikimedia.org/wikipedia/commons/0/00/Flag_of_New_South_Wales.svg',
+    'au-vic': 'https://upload.wikimedia.org/wikipedia/commons/0/08/Flag_of_Victoria_%28Australia%29.svg',
+    'au-qld': 'https://upload.wikimedia.org/wikipedia/commons/0/04/Flag_of_Queensland.svg',
+    'au-wa': 'https://upload.wikimedia.org/wikipedia/commons/a/a5/Flag_of_Western_Australia.svg',
+    'au-sa': 'https://upload.wikimedia.org/wikipedia/commons/f/fd/Flag_of_South_Australia.svg',
+    'au-tas': 'https://upload.wikimedia.org/wikipedia/commons/4/46/Flag_of_Tasmania.svg',
+    'au-act': 'https://upload.wikimedia.org/wikipedia/commons/8/8c/Flag_of_the_Australian_Capital_Territory.svg',
+    'au-nt': 'https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_the_Northern_Territory.svg',
+    'us-ny': 'https://upload.wikimedia.org/wikipedia/commons/1/1a/Flag_of_New_York.svg',
+    'us-ca': 'https://upload.wikimedia.org/wikipedia/commons/0/01/Flag_of_California.svg',
+    'gb-ews': 'https://upload.wikimedia.org/wikipedia/commons/b/be/Flag_of_England.svg',
+    'gb-sct': 'https://upload.wikimedia.org/wikipedia/commons/1/10/Flag_of_Scotland.svg',
+  };
+  function flagMarkup(entry) {
+    var id = String(entry.id || '').toLowerCase();
+    var sub = SUBDIVISION_FLAG[id];
+    var cc = String(entry.country || '').toLowerCase();
+    if (cc === 'uk') cc = 'gb';
+    if (sub) {
+      return '<img class="m-place__flag" src="' + MutuaDesign.escapeHtml(sub) +
+        '" width="28" height="21" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">';
+    }
+    if (/^[a-z]{2}$/.test(cc) || cc === 'eu') {
+      var src = 'https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/flags/4x3/' +
+        (cc === 'eu' ? 'eu' : cc) + '.svg';
+      return '<img class="m-place__flag" src="' + MutuaDesign.escapeHtml(src) +
+        '" width="28" height="21" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">';
+    }
+    return '';
+  }
   function readFilters() {
     return { q: normalize(ui.query.value), level: ui.level ? ui.level.value : '' };
   }
@@ -105,12 +146,14 @@
         '" rel="noopener" target="_blank">' + t('source') + ' ↗</a>';
     }
     return '<li class="m-place">' +
+      '<div class="m-place__main">' + flagMarkup(entry) +
       '<div><a class="m-place__name" href="jurisdiction.html?id=' + encodeURIComponent(entry.id) + '">' +
       MutuaDesign.escapeHtml(localizedName(entry)) + '</a>' +
-      '<div class="m-place__meta">' + MutuaDesign.escapeHtml(meta) +
+      '<div class="m-place__meta"><code class="m-place__id">' + MutuaDesign.escapeHtml(entry.id) + '</code> · ' +
+      MutuaDesign.escapeHtml(meta) +
       (entry.law_name ? ' · ' + MutuaDesign.escapeHtml(entry.law_name) : '') +
       ' · <span class="m-hint">' + MutuaDesign.escapeHtml(depth) + '</span>' +
-      '</div></div>' +
+      '</div></div></div>' +
       '<div class="m-actions">' + actions + '</div></li>';
   }
   function render() {
