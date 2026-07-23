@@ -1,7 +1,7 @@
 /** SPDX-License-Identifier: MPL-2.0 */
 /**
- * Atlas — founder view: every place is equal.
- * Grades / readiness stay in the registry for bots & Forge; not shown here.
+ * Atlas — peer equity: every place equal.
+ * Soft transparency: base | enriched. Official source always one click when known.
  */
 (function () {
   'use strict';
@@ -13,6 +13,9 @@
       coordination: 'Coordination',
       national: 'Pays',
       open: 'Commencer',
+      source: 'Source officielle',
+      base: 'Structure de base',
+      enriched: 'Données locales',
       noneTitle: 'Aucun territoire trouvé',
       noneText: 'Essayez un autre mot, ou proposez un nouveau territoire.',
       contribute: 'Proposer un territoire',
@@ -26,6 +29,9 @@
       coordination: 'Coordination',
       national: 'Country',
       open: 'Start',
+      source: 'Official source',
+      base: 'Base structure',
+      enriched: 'Local data',
       noneTitle: 'No place found',
       noneText: 'Try another word, or propose a new place.',
       contribute: 'Propose a place',
@@ -57,6 +63,14 @@
   function studioUrl(entry) {
     return 'https://azdak919.github.io/mutua-studio/web/generate.html?jur=' + encodeURIComponent(entry.id);
   }
+  function depthLabel(entry) {
+    var ds = (entry.pack && entry.pack.depth_signal) || entry.depthSignal || {};
+    var label = ds.label || 'base';
+    return label === 'enriched' ? t('enriched') : t('base');
+  }
+  function sourceUrl(entry) {
+    return entry.source_url || (entry.law && entry.law.source_url) || '';
+  }
   function readFilters() {
     return { q: normalize(ui.query.value), level: ui.level ? ui.level.value : '' };
   }
@@ -64,7 +78,6 @@
     var params = new URLSearchParams(location.search);
     if (filters.q) params.set('q', filters.q); else params.delete('q');
     if (filters.level) params.set('level', filters.level); else params.delete('level');
-    // Drop legacy grade/ready query params from old links
     params.delete('grade');
     params.delete('ready');
     history.replaceState(null, '', location.pathname + (params.toString() ? '?' + params : ''));
@@ -84,13 +97,21 @@
     var meta = level(entry) === 'subnational'
       ? t('subdivision') + (entry.subdivision ? ' · ' + entry.subdivision : '')
       : level(entry) === 'coordination' ? t('coordination') : t('national');
+    var src = sourceUrl(entry);
+    var depth = depthLabel(entry);
+    var actions = '<a class="m-button" href="' + studioUrl(entry) + '">' + t('open') + '</a>';
+    if (src) {
+      actions += ' <a class="m-button m-button--quiet" href="' + MutuaDesign.escapeHtml(src) +
+        '" rel="noopener" target="_blank">' + t('source') + ' ↗</a>';
+    }
     return '<li class="m-place">' +
       '<div><a class="m-place__name" href="jurisdiction.html?id=' + encodeURIComponent(entry.id) + '">' +
       MutuaDesign.escapeHtml(localizedName(entry)) + '</a>' +
       '<div class="m-place__meta">' + MutuaDesign.escapeHtml(meta) +
       (entry.law_name ? ' · ' + MutuaDesign.escapeHtml(entry.law_name) : '') +
+      ' · <span class="m-hint">' + MutuaDesign.escapeHtml(depth) + '</span>' +
       '</div></div>' +
-      '<div><a class="m-button" href="' + studioUrl(entry) + '">' + t('open') + '</a></div></li>';
+      '<div class="m-actions">' + actions + '</div></li>';
   }
   function render() {
     var visible = state.filtered.slice(0, state.limit);
