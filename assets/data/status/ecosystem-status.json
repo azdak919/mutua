@@ -53,5 +53,12 @@
     },
     "vulnerabilities": "unknown-without-remote-audit"
   },
-  "incidents": []
+  "incidents": [],
+  "bot_factory": {
+    "ready_pct": 100.0,
+    "source_pct": 100.0,
+    "open_bot_prs": 2,
+    "kill_switch": false,
+    "generated_at": "2026-07-23T10:07:20Z"
+  }
 }
