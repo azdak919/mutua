@@ -8,3 +8,4 @@
 6. No product identity other than Mutua / Standard / Atlas / Studio / Forge.
 7. Licensing: [`LICENSING.md`](./LICENSING.md).
 8. Governance: [`GOVERNANCE.md`](./GOVERNANCE.md) · stewards: [`STEWARDS.md`](./STEWARDS.md).
+9. Bots: free under constitution — [BOTS-CONSTITUTION](https://github.com/azdak919/mutua-ops/blob/main/docs/BOTS-CONSTITUTION.md).

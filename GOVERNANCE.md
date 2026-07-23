@@ -36,7 +36,19 @@ Every non-deprecated territory in the catalogue:
 
 Bots may enrich leaves; they must not mark a territory “second class.”
 
-## Machines under tutelage
+## Bots free under constitution
+
+Daily babysitting is rejected. Bots have **freedom of initiative** (discover, complete structure, rebuild, open PRs, retry). They are chained only to the **constitution**:
+
+1. No silent merge of legal substance, SOUL, or stewardship  
+2. No founder grade ladder  
+3. Proof via CI + public metrics  
+4. Emergency kill-switch (not a permission queue)  
+5. Multi-steward capture resistance  
+
+Full text: [mutua-ops/docs/BOTS-CONSTITUTION.md](https://github.com/azdak919/mutua-ops/blob/main/docs/BOTS-CONSTITUTION.md).
+
+## Machines under constitution (not monarchical tutelage)
 
 | Allowed without human merge | Requires human review |
 |-----------------------------|------------------------|
