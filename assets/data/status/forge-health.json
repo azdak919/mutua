@@ -1,8 +1,18 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-07-16T05:41:14+00:00",
-  "source_commit": "8879b564f65f519897406df0fb17d7a90bafbda2",
+  "generated_at": "2026-07-23T10:03:18+00:00",
+  "source_commit": "bc6b5cb87161db7c9e99759d9dd9f7c3aef39065",
   "bots": [
+    {
+      "id": "bot-automerge-structural",
+      "file": ".github/workflows/bot-automerge-structural.yml",
+      "status": "unknown",
+      "last_run": null,
+      "duration": null,
+      "repository": "mutua-ops",
+      "review_required": true,
+      "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/bot-automerge-structural.yml"
+    },
     {
       "id": "ci-smoke",
       "file": ".github/workflows/ci-smoke.yml",
@@ -92,6 +102,16 @@
       "repository": "mutua-ops",
       "review_required": true,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/repo-health-bot.yml"
+    },
+    {
+      "id": "sovereign-bot",
+      "file": ".github/workflows/sovereign-bot.yml",
+      "status": "unknown",
+      "last_run": null,
+      "duration": null,
+      "repository": "mutua-ops",
+      "review_required": true,
+      "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/sovereign-bot.yml"
     }
   ],
   "work_packages": "local-or-github-only",
