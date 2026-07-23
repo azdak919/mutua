@@ -1,7 +1,7 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-07-23T10:03:18+00:00",
-  "source_commit": "bc6b5cb87161db7c9e99759d9dd9f7c3aef39065",
+  "generated_at": "2026-07-23T10:48:42+00:00",
+  "source_commit": "593fb62920443c536ae6579a2be37a53ec38be3c",
   "bots": [
     {
       "id": "bot-automerge-structural",
@@ -44,6 +44,16 @@
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/dco.yml"
     },
     {
+      "id": "founder-guard-bot",
+      "file": ".github/workflows/founder-guard-bot.yml",
+      "status": "unknown",
+      "last_run": null,
+      "duration": null,
+      "repository": "mutua-ops",
+      "review_required": true,
+      "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/founder-guard-bot.yml"
+    },
+    {
       "id": "global-runtime",
       "file": ".github/workflows/global-runtime.yml",
       "status": "unknown",
@@ -52,6 +62,16 @@
       "repository": "mutua-ops",
       "review_required": true,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/global-runtime.yml"
+    },
+    {
+      "id": "hygiene-bot",
+      "file": ".github/workflows/hygiene-bot.yml",
+      "status": "unknown",
+      "last_run": null,
+      "duration": null,
+      "repository": "mutua-ops",
+      "review_required": true,
+      "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/hygiene-bot.yml"
     },
     {
       "id": "intent-propagation-bot",
