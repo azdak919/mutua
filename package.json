@@ -8,7 +8,11 @@
     "test:i18n": "node tests/i18n.mjs",
     "test:a11y": "node tests/accessibility.mjs",
     "test:performance": "node tests/performance.mjs",
-    "test:visual": "node tests/visual-regression.mjs"
+    "test:visual": "node tests/visual-regression.mjs",
+    "agents:ledger": "node scripts/agents-ledger.mjs",
+    "agents:propose": "node scripts/agents-ledger.mjs --propose",
+    "agents:record-sold": "node scripts/agents-ledger.mjs --record-sold",
+    "agents:reset-session": "node scripts/agents-ledger.mjs --reset-session"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.12.1",
