@@ -1,8 +1,8 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-07-25T05:59:33+00:00",
+  "generated_at": "2026-07-25T10:16:41+00:00",
   "source": "mutua-jurisdictions/registry/registry.json",
-  "source_commit": "5f94be5753a15dd8bcc2b100313d1f6fbd5fc317",
+  "source_commit": "288bc1f936ae4933193dd48d1497872d6d6fa4ca",
   "items": [
     {
       "id": "ar",
@@ -887,6 +887,90 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "us-ak",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.akleg.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-al",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://alison.legislature.state.al.us/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-ar",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.arkleg.state.ar.us/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-az",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.azleg.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "us-ca",
       "grade": "peer",
       "status": "active",
@@ -902,6 +986,90 @@
           "concordance": true,
           "statuts": true,
           "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-co",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://leg.colorado.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-ct",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.cga.ct.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-dc",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://code.dccouncil.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-de",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://legis.delaware.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
           "form_options": true
         }
       },
@@ -929,6 +1097,531 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "us-fl",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "http://www.leg.state.fl.us/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-ga",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.legis.ga.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-hi",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.capitol.hawaii.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-ia",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.legis.iowa.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-id",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://legislature.idaho.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-il",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ilga.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-in",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://iga.in.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-ks",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "http://www.kslegislature.org/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-ky",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://legislature.ky.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-la",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.legis.la.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-ma",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://malegislature.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-md",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://mgaleg.maryland.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-me",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://legislature.maine.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-mi",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.legislature.mi.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-mn",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.revisor.mn.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-mo",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.mo.gov/government/legislative-branch/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-ms",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.legislature.ms.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-mt",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://leg.mt.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-nc",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ncleg.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-nd",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ndlegis.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-ne",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://nebraskalegislature.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-nh",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.gencourt.state.nh.us/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-nj",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.njleg.state.nj.us/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-nm",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.nmlegis.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-nv",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.leg.state.nv.us/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "us-ny",
       "grade": "peer",
       "status": "active",
@@ -944,6 +1637,342 @@
           "concordance": true,
           "statuts": true,
           "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-oh",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.legislature.ohio.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-ok",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "http://www.oklegislature.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-or",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.oregonlegislature.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-pa",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.legis.state.pa.us/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-ri",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.rilegislature.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-sc",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.scstatehouse.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-sd",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://sdlegislature.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-tn",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.capitol.tn.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-tx",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://capitol.texas.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-ut",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://le.utah.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-va",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://lis.virginia.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-vt",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://legislature.vermont.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-wa",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://leg.wa.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-wi",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://docs.legis.wisconsin.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-wv",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.wvlegislature.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-wy",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": "2026-07-25",
+      "maintainer_status": "maintained",
+      "source_url": "https://www.wyoleg.gov/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
           "form_options": true
         }
       },
