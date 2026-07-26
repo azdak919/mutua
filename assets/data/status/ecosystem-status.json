@@ -1,16 +1,16 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-07-26T05:03:50+00:00",
+  "generated_at": "2026-07-26T05:06:23+00:00",
   "sources": {
-    "mutua": "f8e876387ecc43d724fee5a4388d32b988f66d57",
+    "mutua": "95309fa16efdb156314fd3cdd728c3e3390b61b5",
     "mutua-spec": "f206f8177112d0ef0fbcef0d0c8fdd89254fe1f7",
     "mutua-jurisdictions": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
-    "mutua-studio": "c085cc66ea165dd9c225502ff0d335f9ae1337c4",
+    "mutua-studio": "b012276adde0b79c5ba1c2aff6cad9b1971155be",
     "mutua-ops": "cba09d206de861d3d5154989525f1827598e2b51"
   },
   "standard": {
     "schema_version": "1",
-    "generated_at": "2026-07-26T05:03:50+00:00",
+    "generated_at": "2026-07-26T05:06:23+00:00",
     "source_commit": "f206f8177112d0ef0fbcef0d0c8fdd89254fe1f7",
     "version": "1.x",
     "spec_compat": ">=1.0 <2.0",
