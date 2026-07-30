@@ -1,0 +1,69 @@
+name: Quality Gate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quality-${{ github.ref }}
+  cancel-in-progress: true
+
+# Job « test » — suite Mutua (UI/i18n/a11y/perf) avec serveur /work:4180.
+jobs:
+  test:
+    name: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Install test deps
+        run: npm ci
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Start static server (/work → checkout)
+        run: |
+          set -euo pipefail
+          SERVE_ROOT="${RUNNER_TEMP}/mutua-serve"
+          mkdir -p "$SERVE_ROOT"
+          # Checkout exposé sous /work (helpers.mjs)
+          ln -sfn "$GITHUB_WORKSPACE" "$SERVE_ROOT/work"
+          nohup python3 -m http.server 4180 --bind 127.0.0.1 --directory "$SERVE_ROOT" \
+            >"$RUNNER_TEMP/mutua-http.log" 2>&1 &
+          echo $! > "$RUNNER_TEMP/mutua-http.pid"
+          for i in $(seq 1 20); do
+            if curl -fsS "http://127.0.0.1:4180/work/index.html" >/dev/null; then
+              echo "server up after ${i}s"
+              exit 0
+            fi
+            sleep 1
+          done
+          echo "=== server log ==="
+          cat "$RUNNER_TEMP/mutua-http.log" || true
+          exit 1
+
+      # Smoke monorepo seul (hub). La suite complète (test:ui/a11y/…) suppose
+      # mutua-studio + leaves à côté — à lancer en local multi-repos.
+      - name: CI smoke (hub)
+        env:
+          MUTUA_TEST_BASE: http://127.0.0.1:4180
+        run: npm run test:ci
+
+      - name: Stop server
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/mutua-http.pid" ]; then
+            kill "$(cat "$RUNNER_TEMP/mutua-http.pid")" 2>/dev/null || true
+          fi
