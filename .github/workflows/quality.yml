@@ -1,0 +1,61 @@
+name: Quality Gate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quality-${{ github.ref }}
+  cancel-in-progress: true
+
+# Check requis pour merger dans main : job « test ».
+# Suite UI : serveur local sur :4180 avec le checkout exposé en /work/
+# (voir tests/helpers.mjs MUTUA_TEST_BASE).
+jobs:
+  test:
+    name: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install test deps
+        run: npm ci
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Serve checkout as /work on :4180
+        run: |
+          SERVE_ROOT="${RUNNER_TEMP}/mutua-serve"
+          mkdir -p "$SERVE_ROOT"
+          ln -sfn "$GITHUB_WORKSPACE" "$SERVE_ROOT/work"
+          python3 -c "
+from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+import os
+os.chdir('${SERVE_ROOT}')
+ThreadingHTTPServer(('127.0.0.1', 4180), SimpleHTTPRequestHandler).serve_forever()
+" &
+          echo $! > /tmp/mutua-http.pid
+          for i in 1 2 3 4 5 6 7 8 9 10; do
+            if curl -fsS "http://127.0.0.1:4180/work/index.html" >/dev/null; then
+              echo "server up"
+              exit 0
+            fi
+            sleep 1
+          done
+          echo "server failed to start"
+          exit 1
+      - name: Unit / UI suite
+        env:
+          MUTUA_TEST_BASE: http://127.0.0.1:4180
+        run: npm test
+      - name: Stop server
+        if: always()
+        run: kill $(cat /tmp/mutua-http.pid) 2>/dev/null || true
