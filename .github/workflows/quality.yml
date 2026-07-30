@@ -54,10 +54,12 @@ jobs:
           cat "$RUNNER_TEMP/mutua-http.log" || true
           exit 1
 
-      - name: Unit / UI suite
+      # Smoke monorepo seul (hub). La suite complète (test:ui/a11y/…) suppose
+      # mutua-studio + leaves à côté — à lancer en local multi-repos.
+      - name: CI smoke (hub)
         env:
           MUTUA_TEST_BASE: http://127.0.0.1:4180
-        run: npm test
+        run: npm run test:ci
 
       - name: Stop server
         if: always()
