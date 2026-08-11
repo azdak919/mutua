@@ -44,8 +44,13 @@ Stewards must know who holds:
 ## What stewards do *not* do alone
 
 - Amend SOUL without the public process in [`GOVERNANCE.md`](./GOVERNANCE.md)  
-- Auto-merge bot PRs that change **jurisdiction legal substance**  
 - Inflate or reintroduce founder-facing grade ladders  
+
+## Bot factory (2026-08)
+
+- `bot/*` PRs **ship on green CI** (automerge). No standing review queue for bots.  
+- **Operators** of Mutua products own legal fitness for their use-case.  
+- Constitution files still require a human: SOUL, stewardship, trademarks, STEWARDS.  
 
 ## Related
 
