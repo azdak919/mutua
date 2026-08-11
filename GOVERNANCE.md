@@ -1,7 +1,7 @@
 # Governance (hub summary)
 
 Full normative process lives in [mutua-spec](https://github.com/azdak919/mutua-spec).  
-This file orients newcomers and implements focus-group commitments: **peer equity**, **human final say**, **rare SOUL amendments**.
+This file orients newcomers and implements focus-group commitments: **peer equity**, **rare SOUL amendments**, and **factory velocity** (bots ship on green CI).
 
 ## Decision classes
 
@@ -9,22 +9,22 @@ This file orients newcomers and implements focus-group commitments: **peer equit
 |-------|-------------|-----------|
 | Constitution (`SOUL.md`) | Human stewards, rare | Explicit amendment process (below) |
 | Standard intents / Core | Maintainers + RFC | mutua-spec RFCs |
-| Jurisdiction **substance** (local law expression) | Domain maintainers + human review | PR on mutua-jurisdictions — **never auto-merged by bots** |
-| Jurisdiction **structure** (form/lexicon defaults for peer usability) | Ops bots under tutelage | Sovereign bot proposes via PR only |
-| Studio UX | Product maintainers | mutua-studio PRs |
-| Bot hygiene / pack rebuilds | Bots + CI | mutua-ops; structural only |
+| Jurisdiction leaves (structure **and** bot proposals for local expression) | Bots + **green CI** | `bot/*` PR auto-merge — see BOTS-CONSTITUTION |
+| Studio packs / hub catalogue | Bots + **green CI** | Same |
+| Studio UX (human product code) | Product maintainers | mutua-studio PRs (non-bot) |
+| Bot hygiene / pack rebuilds | Bots + CI | mutua-ops |
 
-There is **no product grade ladder** (no S0–S3 for founders). Depth and review quality are maintainer concerns, not a hierarchy shown to users.
+**Legal fitness of a Mutua instance** is owned by the **operator of that product**, not by a maintainer PR review queue. Concordance / language / intent bot output is factory material; operators verify conformity for their use.
+
+There is **no product grade ladder** (no S0–S3 for founders). Depth is a maintainer concern, not a hierarchy shown to users.
 
 ## Roles
 
-- **Stewards** (plural) — protect SOUL and project integrity; multi-person by design  
+- **Stewards** — protect SOUL and project integrity  
 - **Standard maintainers** — Core & process  
-- **Domain maintainers** — one or more jurisdiction leaves  
-- **Product maintainers** — Studio  
+- **Product maintainers** — Studio human UX  
 - **Ops maintainers** — Forge / bots  
-- **Bots** — detect, complete structure, test, package, open PRs — **not sovereign on law**
-
+- **Bots** — discover, complete, test, open `bot/*` PRs; **ship when CI is green** (except constitution files)
 ## Peer equity (product rule)
 
 Every non-deprecated territory in the catalogue:
@@ -36,28 +36,28 @@ Every non-deprecated territory in the catalogue:
 
 Bots may enrich leaves; they must not mark a territory “second class.”
 
-## Bots free under constitution
+## Bots free under constitution (DOGE / sole-maintainer)
 
-Daily babysitting is rejected. Bots have **freedom of initiative** (discover, complete structure, rebuild, open PRs, retry). They are chained only to the **constitution**:
+Daily babysitting and “waiting for human review” of bot PRs are rejected.  
+Bots have **freedom of initiative** and **ship on green CI**. They are chained only to the **constitution**:
 
-1. No silent merge of legal substance, SOUL, or stewardship  
+1. No silent rewrite of **SOUL**, **stewardship covenant**, **trademarks**, or **STEWARDS** roster without a human  
 2. No founder grade ladder  
-3. Proof via CI + public metrics  
+3. Proof via CI + public metrics (not a review theatre)  
 4. Emergency kill-switch (not a permission queue)  
-5. Multi-steward capture resistance  
+5. **Instance operators** own legal conformity of deployments  
 
 Full text: [mutua-ops/docs/BOTS-CONSTITUTION.md](https://github.com/azdak919/mutua-ops/blob/main/docs/BOTS-CONSTITUTION.md).
 
-## Machines under constitution (not monarchical tutelage)
+## Machines under constitution
 
-| Allowed without human merge | Requires human review |
-|-----------------------------|------------------------|
-| form_options structural completion | Concordance / legal text changes |
-| registry & pack rebuilds | SOUL, stewardship, trademarks |
-| CI, DCO, health reports | Jurisdiction substance PRs |
+| Ships on green CI (`bot/*`) | Human merge only |
+|-----------------------------|------------------|
+| form_options, packs, registry, hub status | `SOUL.md` |
+| concordance / language / intent bot proposals | stewardship covenant, trademarks, `STEWARDS.md` |
+| CI, DCO, hygiene, sovereign rebuilds | non-bot human product PRs (as usual) |
 
-**Sovereign bot** (ops): keeps peers Studio-ready; **opens PRs only**; writes an audit log; never force-pushes `main` on substance.
-
+**Sovereign bot** (ops): keeps peers Studio-ready; opens `bot/*` PRs; automerge when checks pass; audit log retained.
 ## SOUL amendment process (rare, public)
 
 1. **Proposal** — public issue or RFC describing the change and why it passes SOUL §11 (coherence test).  
