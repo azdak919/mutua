@@ -15,3 +15,8 @@ Registry is a **catalogue** only. Legal rules live in leaves.
 ```text
 Registry → per-leaf packs → Studio
 ```
+
+## Horizon
+
+See [docs/HORIZON.md](./docs/HORIZON.md) for shipped vs remaining (honest).
+
