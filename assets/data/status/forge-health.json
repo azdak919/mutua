@@ -1,7 +1,7 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-08-11T05:16:04+00:00",
-  "source_commit": "404d6fc426ef940faf619d4a8e0014bc5e974a63",
+  "generated_at": "2026-08-12T05:00:50+00:00",
+  "source_commit": "d350e28c848f06428aa812f28a0d24b79b3aad2d",
   "bots": [
     {
       "id": "bot-automerge-structural",
