@@ -1,7 +1,7 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-08-17T07:43:25+00:00",
-  "source_commit": "d350e28c848f06428aa812f28a0d24b79b3aad2d",
+  "generated_at": "2026-08-18T03:56:37+00:00",
+  "source_commit": "2956c8546f065715f7a2b3d1ab87826b9ae184de",
   "bots": [
     {
       "id": "bot-automerge-structural",
@@ -12,16 +12,6 @@
       "repository": "mutua-ops",
       "review_required": true,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/bot-automerge-structural.yml"
-    },
-    {
-      "id": "ci-smoke",
-      "file": ".github/workflows/ci-smoke.yml",
-      "status": "unknown",
-      "last_run": null,
-      "duration": null,
-      "repository": "mutua-ops",
-      "review_required": false,
-      "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/ci-smoke.yml"
     },
     {
       "id": "concordance-bot",
@@ -142,6 +132,16 @@
       "repository": "mutua-ops",
       "review_required": true,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/sovereign-bot.yml"
+    },
+    {
+      "id": "verification",
+      "file": ".github/workflows/verification.yml",
+      "status": "unknown",
+      "last_run": null,
+      "duration": null,
+      "repository": "mutua-ops",
+      "review_required": true,
+      "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/verification.yml"
     }
   ],
   "work_packages": "local-or-github-only",
