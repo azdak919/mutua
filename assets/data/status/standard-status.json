@@ -1,7 +1,7 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-08-17T07:43:25+00:00",
-  "source_commit": "6477415227de797fa9db99ef4ceed3b9f410cd01",
+  "generated_at": "2026-08-18T03:56:37+00:00",
+  "source_commit": "50c55de07421bb850a72c26a155ad5e0c3570355",
   "version": "1.x",
   "spec_compat": ">=1.0 <2.0",
   "schemas": 3,

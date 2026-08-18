@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-08-17T07:43:25+00:00",
+  "generated_at": "2026-08-18T03:56:37+00:00",
   "source": "local public repository evidence only",
   "dependency_vulnerabilities": "unknown-without-remote-audit",
   "dco": {
@@ -16,7 +16,7 @@
     "mutua-studio": "present",
     "mutua-ops": "present"
   },
-  "soul_sync": "present",
+  "soul_sync": "missing",
   "secrets": "values-never-projected",
   "github_app": "unknown",
   "incidents": []
