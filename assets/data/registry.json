@@ -3,9 +3,12 @@
   "github_owner": "azdak919",
   "generated_at": "2026-08-20T03:57:00Z",
   "notes": [
-    "Peer catalogue — every non-deprecated territory is Studio-usable.",
-    "Packs auto-completed by mutua-ops sovereign bot.",
-    "Legal expression lives in mutua-jurisdictions leaves."
+    "Registry is a catalogue only — legal expression lives in jurisdiction leaves.",
+    "Packs are derived projections built by mutua-ops bots.",
+    "Peer model: every non-deprecated leaf is fully Studio-usable.",
+    "Soft transparency: depthSignal base|enriched (not a grade ladder).",
+    "Missing form/lexicon fields are auto-completed with neutral defaults.",
+    "Global coverage — no grade ladder, no regional-club filter."
   ],
   "counts": {
     "total": 95,
