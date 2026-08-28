@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-08-27T14:22:16+00:00",
+  "generated_at": "2026-08-28T15:19:31+00:00",
   "source_commit": "3c01a4adf4a8bd6bf9b0332a34cc0503bf3f169c",
   "release": "static-main",
   "build": "static-files-present",
