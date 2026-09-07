@@ -19,6 +19,10 @@
 
 Product health is **green**. The remaining work is **queue hygiene**, not a readiness crisis.
 
+> **Note (policy 2026-09-07):** do not reuse the historical PR body line
+> « Legal review required… » in future bot templates. Bots push without
+> obligatory human/legal gates; the Mutua user verifies the governance document.
+
 ## Members
 
 | ID | Persona | Role in this session |
@@ -109,7 +113,8 @@ statutory amendments when nothing in the concordance rows changed.
    “site chrome noise” after hash rebaseline in `.bot_state` alone).
 3. Never bundle false verification stamps with empty RFC templates.
 4. Structural-only `.bot_state` hash rebaselines may follow the structural
-   allowlist path; legal prose remains human-merge only.
+   allowlist path. (Policy 2026-09-07: no obligatory legal-review PR gate;
+   user verifies the produced governance document.)
 
 ---
 
