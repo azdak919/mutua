@@ -10,7 +10,7 @@
       "last_run": null,
       "duration": null,
       "repository": "mutua-ops",
-      "review_required": true,
+      "review_required": false,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/bot-automerge-structural.yml"
     },
     {
@@ -20,7 +20,7 @@
       "last_run": null,
       "duration": null,
       "repository": "mutua-ops",
-      "review_required": true,
+      "review_required": false,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/concordance-bot.yml"
     },
     {
@@ -40,7 +40,7 @@
       "last_run": null,
       "duration": null,
       "repository": "mutua-ops",
-      "review_required": true,
+      "review_required": false,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/founder-guard-bot.yml"
     },
     {
@@ -50,7 +50,7 @@
       "last_run": null,
       "duration": null,
       "repository": "mutua-ops",
-      "review_required": true,
+      "review_required": false,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/global-runtime.yml"
     },
     {
@@ -60,7 +60,7 @@
       "last_run": null,
       "duration": null,
       "repository": "mutua-ops",
-      "review_required": true,
+      "review_required": false,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/hygiene-bot.yml"
     },
     {
@@ -70,7 +70,7 @@
       "last_run": null,
       "duration": null,
       "repository": "mutua-ops",
-      "review_required": true,
+      "review_required": false,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/intent-propagation-bot.yml"
     },
     {
@@ -80,7 +80,7 @@
       "last_run": null,
       "duration": null,
       "repository": "mutua-ops",
-      "review_required": true,
+      "review_required": false,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/language-compliance-bot.yml"
     },
     {
@@ -90,7 +90,7 @@
       "last_run": null,
       "duration": null,
       "repository": "mutua-ops",
-      "review_required": true,
+      "review_required": false,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/meta-bot.yml"
     },
     {
@@ -100,7 +100,7 @@
       "last_run": null,
       "duration": null,
       "repository": "mutua-ops",
-      "review_required": true,
+      "review_required": false,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/peer-adapt-bot.yml"
     },
     {
@@ -110,7 +110,7 @@
       "last_run": null,
       "duration": null,
       "repository": "mutua-ops",
-      "review_required": true,
+      "review_required": false,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/release-bot.yml"
     },
     {
@@ -120,7 +120,7 @@
       "last_run": null,
       "duration": null,
       "repository": "mutua-ops",
-      "review_required": true,
+      "review_required": false,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/repo-health-bot.yml"
     },
     {
@@ -130,7 +130,7 @@
       "last_run": null,
       "duration": null,
       "repository": "mutua-ops",
-      "review_required": true,
+      "review_required": false,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/sovereign-bot.yml"
     },
     {
@@ -140,11 +140,11 @@
       "last_run": null,
       "duration": null,
       "repository": "mutua-ops",
-      "review_required": true,
+      "review_required": false,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/verification.yml"
     }
   ],
   "work_packages": "local-or-github-only",
-  "human_review_queue": "unknown",
+  "human_review_queue": "none",
   "repository": "mutua-ops"
 }

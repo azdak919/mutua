@@ -7,7 +7,7 @@ Appris des retours sur l’accueil hub (2026-07-23).
 - Ton **institutionnel / civique**, calme
 - Formules **courtes** : libellé + une ligne
 - Héros digne : *« Votre coopérative, conçue pour durer. »*
-- Confiance : *« Pourquoi lui faire confiance »* → Loi locale, Parcours unique, Provenance, Contrôle humain
+- Confiance : *« Pourquoi lui faire confiance »* → Loi locale, Parcours unique, Provenance, Vérification (utilisateur)
 - Structure « Que voulez-vous faire? » + « Ce que vous obtenez » / « Équité territoriale »
 
 ## Non

@@ -83,7 +83,7 @@ try {
 
   const forge = await openChecked(browser, '/work/forge.html', { width: 390, height: 844 });
   await forge.locator('#health').waitFor();
-  assert.match(await forge.locator('#bots').innerText(), /état distant est inconnu/i);
+  assert.match(await forge.locator('#bots').innerText(), /état distant inconnu/i);
   assert.match(await forge.locator('#workflows').innerText(), /mutua-ops/);
   assertNoOverflow(await forge.evaluate(() => ({ scrollWidth: document.documentElement.scrollWidth, clientWidth: document.documentElement.clientWidth })), 'forge@390');
   await forge.close();
