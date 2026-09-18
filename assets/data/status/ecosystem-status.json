@@ -1,26 +1,57 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-09-18T08:12:35Z",
+  "generated_at": "2026-09-18T08:13:08+00:00",
+  "sources": {
+    "mutua": "d332458788887566df8e31932466fcb31bdda0e7",
+    "mutua-spec": "51099dfc2f50716d6194f96a68169dbba78a3517",
+    "mutua-jurisdictions": "a3c7a7a346f5d4a4e998e0dbab325a154a9aaaa2",
+    "mutua-studio": "8e3b7da5c84c9ed7ec1d2ce5f7eb5b3f395b7696",
+    "mutua-ops": "8d6a1e57d2e5b5cda597edeb41bcd4b2dca8ebcb"
+  },
+  "standard": {
+    "schema_version": "1",
+    "generated_at": "2026-09-18T08:13:08+00:00",
+    "source_commit": "51099dfc2f50716d6194f96a68169dbba78a3517",
+    "version": "1.x",
+    "spec_compat": ">=1.0 <2.0",
+    "schemas": 3,
+    "intents": "present",
+    "open_rfcs": "unknown",
+    "breaking_changes": "unknown",
+    "validation": "source-present",
+    "repository": "mutua-spec"
+  },
   "jurisdictions": {
     "total": 95,
-    "peer": 95,
-    "ready": 95
+    "grades": {
+      "total": 95,
+      "peer": 95,
+      "SX": 0,
+      "ready": 95
+    }
   },
   "packs": {
+    "total": 95,
     "ready": 95,
     "incomplete": 0
   },
-  "forge": {
-    "workflows": 8
-  },
   "studio": {
-    "build": "peer-equity"
+    "build": "static-files-present",
+    "release": "static-main"
   },
-  "bot_factory": {
-    "ready_pct": 100.0,
-    "source_pct": 100.0,
-    "open_bot_prs": 0,
-    "kill_switch": false,
-    "generated_at": "2026-09-18T08:12:36Z"
-  }
+  "forge": {
+    "workflows": 14,
+    "remote_health": "unknown"
+  },
+  "security": {
+    "dco": {
+      "mutua": "present",
+      "mutua-spec": "present",
+      "mutua-jurisdictions": "present",
+      "mutua-studio": "present",
+      "mutua-ops": "present"
+    },
+    "vulnerabilities": "unknown-without-remote-audit"
+  },
+  "incidents": []
 }
