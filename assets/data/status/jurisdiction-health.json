@@ -1,8 +1,8 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-10-04T09:45:02+00:00",
+  "generated_at": "2026-10-04T09:57:33+00:00",
   "source": "mutua-jurisdictions/registry/registry.json",
-  "source_commit": "db4ce0292e7e375306a47c33364961481cb04fec",
+  "source_commit": "3e7144a7ebbfa2075cba2fb338fbd2097de4e4b5",
   "items": [
     {
       "id": "ar",
