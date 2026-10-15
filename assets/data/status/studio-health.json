@@ -1,7 +1,7 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-10-15T08:15:35+00:00",
-  "source_commit": "9109c0f4aa3750aed96ae0e3844c25a134ad746e",
+  "generated_at": "2026-10-15T08:27:47+00:00",
+  "source_commit": "ddc892da144e59713107b83c6cc897e67b47bf8e",
   "release": "static-main",
   "build": "static-files-present",
   "e2e": "not-run-in-projection",
