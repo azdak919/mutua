@@ -1,8 +1,8 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-10-26T07:09:20+00:00",
+  "generated_at": "2026-10-26T07:09:53+00:00",
   "source": "canonical Registry pack entries",
-  "source_commit": "48143c48cdb64a52202e8547f1f5e1b6f09a6e0a",
+  "source_commit": "cddbaec49f653fd710163c9d20fc47af0c7dc2bc",
   "items": [
     {
       "leaf": "ar",
