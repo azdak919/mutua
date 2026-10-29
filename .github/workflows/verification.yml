@@ -10,8 +10,9 @@ permissions:
   contents: read
 
 concurrency:
-  group: quality-${{ github.ref }}
-  cancel-in-progress: true
+  # PR : un nouveau push remplace la vérification périmée. main : jamais annulé.
+  group: verif-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 # Job « test » — suite Mutua (UI/i18n/a11y/perf) avec serveur /work:4180.
 jobs:
