@@ -1,17 +1,56 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Licences — Mutua</title><link rel="stylesheet" href="assets/design-system/mutua.css"><script src="assets/design-system/mutua.js" defer></script></head><body><a class="m-skip-link" href="#main">Aller au contenu</a><header class="m-topnav"><div class="m-topnav__inner"><a class="m-brand" href="./"><span class="m-brand__mark">M</span>Mutua</a><button class="m-button m-button--secondary m-icon-button m-nav-toggle" data-nav-toggle aria-controls="main-nav" aria-expanded="false">☰</button>      <nav class="m-nav" id="main-nav" aria-label="Navigation principale">
-        <a href="create.html" data-fr="Créer" data-en="Create">Créer</a>
-        <a href="atlas.html">Atlas</a>
-        <a href="docs.html" data-fr="Aide" data-en="Help">Aide</a>
-        <a href="standard.html" data-fr="Comprendre" data-en="About">Comprendre</a>
-      </nav></div></header><main class="m-main" id="main"><span class="m-eyebrow">Confiance</span><h1>Licences</h1><div class="m-card"><p>Mutua sépare les licences du code, du contenu, des schémas et des sorties générées. Vos données et documents restent sous votre contrôle.</p><p><a class="m-button m-button--primary" href="LICENSING.md">Lire la politique canonique</a></p></div></main>  <footer class="m-footer"><div class="m-footer__inner">
-    <span>© Mutua</span>
-    <nav aria-label="Liens secondaires">
-      <a href="outputs.html" data-fr="Vos documents" data-en="Your documents">Vos documents</a>
-      <a href="governance.html" data-fr="Confiance" data-en="Trust">Confiance</a>
-      <a href="contribute.html" data-fr="Communauté" data-en="Community">Communauté</a>
-      <a href="status.html" data-fr="État du service" data-en="Service status">État du service</a>
-      <a href="forge.html" data-fr="Technique" data-en="Technical">Technique</a>
-      <a href="licensing.html" data-fr="Licences" data-en="Licensing">Licences</a>
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Licences de Mutua et projets libres utilisés.">
+  <title>Licences et crédits — Mutua</title>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/design-system/mutua.js" defer></script>
+</head>
+<body class="bg-background text-foreground antialiased">
+<a class="m-skip-link" href="#main" data-fr="Aller au contenu" data-en="Skip to content">Aller au contenu</a>
+<header class="sticky top-0 z-40 border-b bg-background/85 backdrop-blur">
+  <div class="mx-auto flex h-16 max-w-6xl items-center gap-4 px-4 md:px-6">
+    <a class="flex items-center gap-2.5 font-semibold" href="./"><span class="grid size-8 place-items-center rounded-lg bg-primary text-sm text-primary-foreground" aria-hidden="true">M</span>Mutua</a>
+    <nav id="main-nav" class="site-nav ml-4 hidden items-center gap-1 md:flex" aria-label="Navigation principale"><a class="rounded-md px-3 py-2 text-sm text-muted-foreground hover:bg-muted hover:text-foreground" href="index.html#etapes" data-fr="Comment ça marche" data-en="How it works">Comment ça marche</a><a class="rounded-md px-3 py-2 text-sm text-muted-foreground hover:bg-muted hover:text-foreground" href="territoires.html" data-fr="Territoires" data-en="Places">Territoires</a><a class="rounded-md px-3 py-2 text-sm text-muted-foreground hover:bg-muted hover:text-foreground" href="docs.html" data-fr="Aide" data-en="Help">Aide</a></nav>
+    <div class="ml-auto flex items-center gap-1">
+      <button class="btn h-8 px-2.5 text-[0.8rem]" data-variant="ghost" type="button" data-locale-toggle>English</button>
+      <button class="btn size-8 px-0" data-variant="ghost" type="button" data-theme-toggle aria-label="Thème">☾</button>
+      <a class="btn ml-1 h-9 px-4 max-sm:hidden" href="https://azdak919.github.io/mutua-studio/" data-fr="Commencer" data-en="Get started">Commencer</a>
+      <button class="btn size-9 px-0 md:hidden" data-variant="outline" type="button" data-nav-toggle aria-controls="main-nav" aria-expanded="false" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<main id="main" class="mx-auto w-full max-w-3xl px-4 py-12 md:px-6 md:py-16">
+  <h1 class="text-3xl font-semibold tracking-tight md:text-5xl" data-fr="Licences et crédits" data-en="Licences and credits">Licences et crédits</h1>
+  <p class="mt-3 text-lg text-muted-foreground" data-fr="Mutua est un logiciel libre. Le code, les textes et les documents produits ont chacun leur licence." data-en="Mutua is free software. The code, the texts and the generated documents each have their own licence.">Mutua est un logiciel libre. Le code, les textes et les documents produits ont chacun leur licence.</p>
+  <div class="mt-8 flex flex-col gap-3 rounded-xl border bg-card p-6 text-sm">
+    <p class="font-medium" data-fr="Les documents que vous produisez vous appartiennent." data-en="The documents you produce belong to you.">Les documents que vous produisez vous appartiennent.</p>
+    <p class="text-muted-foreground"><span data-fr="Le détail des licences est dans" data-en="Licence details are in">Le détail des licences est dans</span> <a class="font-medium text-foreground underline underline-offset-4" href="LICENSING.md">LICENSING.md</a>.</p>
+  </div>
+  <h2 class="mt-12 text-2xl font-semibold tracking-tight" data-fr="Projets libres utilisés" data-en="Open-source projects used">Projets libres utilisés</h2>
+  <div class="mt-4 overflow-x-auto rounded-xl border bg-card px-5"><table class="w-full text-left text-sm"><thead><tr class="border-b text-muted-foreground"><th class="py-3 pr-4 font-medium" data-fr="Projet" data-en="Project">Projet</th><th class="py-3 pr-4 font-medium" data-fr="Licence" data-en="Licence">Licence</th><th class="py-3 font-medium" data-fr="Usage" data-en="Use">Usage</th></tr></thead><tbody><tr class="border-b last:border-0"><td class="py-3 pr-4 font-medium"><a class="underline underline-offset-4" href="https://github.com/hunvreus/basecoat">Basecoat</a></td><td class="py-3 pr-4">MIT</td><td class="py-3 text-muted-foreground"><span data-fr="Composants d’interface (boutons, champs, cartes)." data-en="Interface components (buttons, fields, cards).">Composants d’interface (boutons, champs, cartes).</span></td></tr><tr class="border-b last:border-0"><td class="py-3 pr-4 font-medium"><a class="underline underline-offset-4" href="https://github.com/tailwindlabs/tailwindcss">Tailwind CSS</a></td><td class="py-3 pr-4">MIT</td><td class="py-3 text-muted-foreground"><span data-fr="Moteur de styles utilisé pour compiler l’interface." data-en="Styling engine used to build the interface.">Moteur de styles utilisé pour compiler l’interface.</span></td></tr><tr class="border-b last:border-0"><td class="py-3 pr-4 font-medium"><a class="underline underline-offset-4" href="https://github.com/arthelokyo/astrowind">AstroWind</a></td><td class="py-3 pr-4">MIT</td><td class="py-3 text-muted-foreground"><span data-fr="Inspiration pour la structure de la page d’accueil (aucun code repris)." data-en="Inspiration for the home page structure (no code copied).">Inspiration pour la structure de la page d’accueil (aucun code repris).</span></td></tr><tr class="border-b last:border-0"><td class="py-3 pr-4 font-medium"><a class="underline underline-offset-4" href="https://github.com/lucide-icons/lucide">Lucide</a></td><td class="py-3 pr-4">ISC</td><td class="py-3 text-muted-foreground"><span data-fr="Icônes de la page d’accueil." data-en="Home page icons.">Icônes de la page d’accueil.</span></td></tr><tr class="border-b last:border-0"><td class="py-3 pr-4 font-medium"><a class="underline underline-offset-4" href="https://github.com/lipis/flag-icons">flag-icons</a></td><td class="py-3 pr-4">MIT</td><td class="py-3 text-muted-foreground"><span data-fr="Drapeaux des pays." data-en="Country flags.">Drapeaux des pays.</span></td></tr><tr class="border-b last:border-0"><td class="py-3 pr-4 font-medium"><a class="underline underline-offset-4" href="https://github.com/Stuk/jszip">JSZip</a></td><td class="py-3 pr-4">MIT</td><td class="py-3 text-muted-foreground"><span data-fr="Création des fichiers modifiables." data-en="Builds the editable files.">Création des fichiers modifiables.</span></td></tr><tr class="border-b last:border-0"><td class="py-3 pr-4 font-medium"><a class="underline underline-offset-4" href="https://github.com/parallax/jsPDF">jsPDF</a></td><td class="py-3 pr-4">MIT</td><td class="py-3 text-muted-foreground"><span data-fr="Création des PDF." data-en="Builds the PDFs.">Création des PDF.</span></td></tr></tbody></table></div>
+</main>
+<footer class="border-t bg-muted/30">
+  <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 md:grid-cols-[1.5fr_1fr_1fr] md:px-6">
+    <div class="flex flex-col gap-3">
+      <a class="flex items-center gap-2.5 font-semibold" href="./"><span class="grid size-8 place-items-center rounded-lg bg-primary text-sm text-primary-foreground" aria-hidden="true">M</span>Mutua</a>
+      <p class="max-w-xs text-sm text-muted-foreground" data-fr="Les statuts de votre coopérative, en cinq étapes. Gratuit et ouvert à tous." data-en="Your co-op’s bylaws in five steps. Free and open to everyone.">Les statuts de votre coopérative, en cinq étapes. Gratuit et ouvert à tous.</p>
+    </div>
+    <nav class="flex flex-col gap-2 text-sm" aria-label="Produit">
+      <p class="font-medium" data-fr="Produit" data-en="Product">Produit</p>
+      <a class="text-muted-foreground hover:text-foreground" href="https://azdak919.github.io/mutua-studio/" data-fr="Commencer" data-en="Get started">Commencer</a>
+      <a class="text-muted-foreground hover:text-foreground" href="territoires.html" data-fr="Territoires" data-en="Places">Territoires</a>
+      <a class="text-muted-foreground hover:text-foreground" href="docs.html" data-fr="Aide" data-en="Help">Aide</a>
     </nav>
-  </div></footer>
-</body></html>
+    <nav class="flex flex-col gap-2 text-sm" aria-label="Projet">
+      <p class="font-medium" data-fr="Projet" data-en="Project">Projet</p>
+      <a class="text-muted-foreground hover:text-foreground" href="licensing.html" data-fr="Licences et crédits" data-en="Licences and credits">Licences et crédits</a>
+      <a class="text-muted-foreground hover:text-foreground" href="https://github.com/azdak919/mutua" data-fr="Code source" data-en="Source code">Code source</a>
+    </nav>
+  </div>
+  <div class="mx-auto max-w-6xl border-t px-4 py-5 text-xs text-muted-foreground md:px-6">© Mutua</div>
+</footer>
+</body>
+</html>
