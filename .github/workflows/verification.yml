@@ -75,7 +75,7 @@ jobs:
 
       - name: Langue des fiches par territoire
         env:
-          MUTUA_TEST_BASE: http://127.0.0.1:4180
+          MUTUA_TEST_BASE: http://127.0.0.1:4180/work
         run: node tests/jurisdiction-lang.mjs
 
       - name: Stop server
