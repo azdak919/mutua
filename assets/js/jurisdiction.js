@@ -6,6 +6,8 @@
   'use strict';
   var host = document.getElementById('jurisdiction-view');
   var id = new URLSearchParams(location.search).get('id');
+  // Anciens liens : Australie au-<état> → aus-<état> (au seul = Union africaine).
+  if (id && /^au-[a-z]+$/.test(id)) id = 'aus-' + id.slice(3);
   var entry = null;
   var support = null;
   var copy = {
