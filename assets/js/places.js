@@ -18,7 +18,8 @@
     if (code === 'EU') return locale() === 'fr' ? 'Union européenne' : 'European Union';
     // AU = Union africaine (pas un code ISO de pays ici) ; l'Australie est AU dans le registre via AUS/.
     if (code === 'XAU') return locale() === 'fr' ? 'Union africaine' : 'African Union';
-    try { return new Intl.DisplayNames([locale()], { type: 'region' }).of(String(code).toUpperCase()) || code; } catch (_) { return code; }
+    var dn = (window.MutuaDesign && MutuaDesign.language) || locale();
+    try { return new Intl.DisplayNames([dn], { type: 'region' }).of(String(code).toUpperCase()) || code; } catch (_) { return code; }
   }
   function name(entry) {
     var fr = locale() === 'fr';
