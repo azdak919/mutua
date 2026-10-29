@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-10-29T17:57:34Z",
+  "generated_at": "2026-10-29T19:27:30Z",
   "jurisdictions": [
     {
       "id": "ar",
@@ -494,7 +494,7 @@
       "name": "Saskatchewan",
       "name_en": "Saskatchewan",
       "country": "CA",
-      "law": "The Co-operatives Act, 1996 (Saskatchewan)",
+      "law": "The Co-operatives Act, 1996",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
@@ -1281,6 +1281,60 @@
       }
     },
     {
+      "id": "in-gj",
+      "key": "in-gj",
+      "name": "Gujarat",
+      "name_en": "Gujarat",
+      "country": "IN",
+      "law": "Gujarat Co-operative Societies Act, 1961",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=in-gj",
+      "path": "IN/GJ",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "in-hr",
+      "key": "in-hr",
+      "name": "Haryana",
+      "name_en": "Haryana",
+      "country": "IN",
+      "law": "Haryana Co-operative Societies Act, 1984",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=in-hr",
+      "path": "IN/HR",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "in-kl",
+      "key": "in-kl",
+      "name": "Kerala",
+      "name_en": "Kerala",
+      "country": "IN",
+      "law": "Kerala Co-operative Societies Act, 1969",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=in-kl",
+      "path": "IN/KL",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
       "id": "in-mh",
       "key": "in-mh",
       "name": "Maharashtra (Inde)",
@@ -1310,6 +1364,24 @@
       "last_verified": null,
       "generatorUrl": "web/generate.html?jur=in-multi",
       "path": "IN/MULTI",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "in-tg",
+      "key": "in-tg",
+      "name": "Telangana",
+      "name_en": "Telangana",
+      "country": "IN",
+      "law": "Telangana Co-operative Societies Act, 1964",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=in-tg",
+      "path": "IN/TG",
       "usable_in_studio": true,
       "runtime_readiness": {
         "status": "ready",
@@ -1616,6 +1688,42 @@
       "last_verified": null,
       "generatorUrl": "web/generate.html?jur=ph",
       "path": "PH",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "pk-kp",
+      "key": "pk-kp",
+      "name": "Khyber Pakhtunkhwa",
+      "name_en": "Khyber Pakhtunkhwa",
+      "country": "PK",
+      "law": "Co-operative Societies Act, 1925 (Khyber Pakhtunkhwa)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=pk-kp",
+      "path": "PK/KP",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "pk-sd",
+      "key": "pk-sd",
+      "name": "Sindh",
+      "name_en": "Sindh",
+      "country": "PK",
+      "law": "Sindh Co-operative Societies Act, 2020",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=pk-sd",
+      "path": "PK/SD",
       "usable_in_studio": true,
       "runtime_readiness": {
         "status": "ready",
@@ -1970,7 +2078,7 @@
       "name": "Connecticut",
       "name_en": "Connecticut",
       "country": "US",
-      "law": "Connecticut co-operative / association statute (verify)",
+      "law": "Connecticut — Cooperative Associations (Conn. Gen. Stat. ch. 595)",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
@@ -2240,7 +2348,7 @@
       "name": "Maryland",
       "name_en": "Maryland",
       "country": "US",
-      "law": "Maryland co-operative / association statute (verify)",
+      "law": "Md. Code, Corps. & Ass’ns tit. 5 subtit. 5 — Cooperatives",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
@@ -2366,7 +2474,7 @@
       "name": "Caroline du Nord",
       "name_en": "North Carolina",
       "country": "US",
-      "law": "North Carolina co-operative / association statute (verify)",
+      "law": "North Carolina — Mutual and Marketing Associations (N.C. Gen. Stat. ch. 54, subch. III-IV)",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
@@ -2474,7 +2582,7 @@
       "name": "Nevada",
       "name_en": "Nevada",
       "country": "US",
-      "law": "Nevada co-operative / association statute (verify)",
+      "law": "Nevada — Cooperative Corporations and Associations (NRS ch. 81)",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
@@ -2528,7 +2636,7 @@
       "name": "Oklahoma",
       "name_en": "Oklahoma",
       "country": "US",
-      "law": "Oklahoma co-operative / association statute (verify)",
+      "law": "18 O.S. ch. 10 (§§ 421-437) — Cooperative Corporations",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
@@ -3358,7 +3466,7 @@
       "name": "Saskatchewan",
       "name_en": "Saskatchewan",
       "country": "CA",
-      "law": "The Co-operatives Act, 1996 (Saskatchewan)",
+      "law": "The Co-operatives Act, 1996",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
@@ -4145,6 +4253,60 @@
       }
     },
     {
+      "id": "in-gj",
+      "key": "in-gj",
+      "name": "Gujarat",
+      "name_en": "Gujarat",
+      "country": "IN",
+      "law": "Gujarat Co-operative Societies Act, 1961",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=in-gj",
+      "path": "IN/GJ",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "in-hr",
+      "key": "in-hr",
+      "name": "Haryana",
+      "name_en": "Haryana",
+      "country": "IN",
+      "law": "Haryana Co-operative Societies Act, 1984",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=in-hr",
+      "path": "IN/HR",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "in-kl",
+      "key": "in-kl",
+      "name": "Kerala",
+      "name_en": "Kerala",
+      "country": "IN",
+      "law": "Kerala Co-operative Societies Act, 1969",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=in-kl",
+      "path": "IN/KL",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
       "id": "in-mh",
       "key": "in-mh",
       "name": "Maharashtra (Inde)",
@@ -4174,6 +4336,24 @@
       "last_verified": null,
       "generatorUrl": "web/generate.html?jur=in-multi",
       "path": "IN/MULTI",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "in-tg",
+      "key": "in-tg",
+      "name": "Telangana",
+      "name_en": "Telangana",
+      "country": "IN",
+      "law": "Telangana Co-operative Societies Act, 1964",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=in-tg",
+      "path": "IN/TG",
       "usable_in_studio": true,
       "runtime_readiness": {
         "status": "ready",
@@ -4480,6 +4660,42 @@
       "last_verified": null,
       "generatorUrl": "web/generate.html?jur=ph",
       "path": "PH",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "pk-kp",
+      "key": "pk-kp",
+      "name": "Khyber Pakhtunkhwa",
+      "name_en": "Khyber Pakhtunkhwa",
+      "country": "PK",
+      "law": "Co-operative Societies Act, 1925 (Khyber Pakhtunkhwa)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=pk-kp",
+      "path": "PK/KP",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "pk-sd",
+      "key": "pk-sd",
+      "name": "Sindh",
+      "name_en": "Sindh",
+      "country": "PK",
+      "law": "Sindh Co-operative Societies Act, 2020",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=pk-sd",
+      "path": "PK/SD",
       "usable_in_studio": true,
       "runtime_readiness": {
         "status": "ready",
@@ -4834,7 +5050,7 @@
       "name": "Connecticut",
       "name_en": "Connecticut",
       "country": "US",
-      "law": "Connecticut co-operative / association statute (verify)",
+      "law": "Connecticut — Cooperative Associations (Conn. Gen. Stat. ch. 595)",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
@@ -5104,7 +5320,7 @@
       "name": "Maryland",
       "name_en": "Maryland",
       "country": "US",
-      "law": "Maryland co-operative / association statute (verify)",
+      "law": "Md. Code, Corps. & Ass’ns tit. 5 subtit. 5 — Cooperatives",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
@@ -5230,7 +5446,7 @@
       "name": "Caroline du Nord",
       "name_en": "North Carolina",
       "country": "US",
-      "law": "North Carolina co-operative / association statute (verify)",
+      "law": "North Carolina — Mutual and Marketing Associations (N.C. Gen. Stat. ch. 54, subch. III-IV)",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
@@ -5338,7 +5554,7 @@
       "name": "Nevada",
       "name_en": "Nevada",
       "country": "US",
-      "law": "Nevada co-operative / association statute (verify)",
+      "law": "Nevada — Cooperative Corporations and Associations (NRS ch. 81)",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
@@ -5392,7 +5608,7 @@
       "name": "Oklahoma",
       "name_en": "Oklahoma",
       "country": "US",
-      "law": "Oklahoma co-operative / association statute (verify)",
+      "law": "18 O.S. ch. 10 (§§ 421-437) — Cooperative Corporations",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
@@ -5731,9 +5947,9 @@
   ],
   "in_test": [],
   "counts": {
-    "total": 159,
-    "peer": 159,
+    "total": 165,
+    "peer": 165,
     "SX": 0,
-    "ready": 159
+    "ready": 165
   }
 }
