@@ -16,7 +16,9 @@
     "agents:reset-session": "node scripts/agents-ledger.mjs --reset-session",
     "build:css": "tailwindcss -i assets/css/site.src.css -o assets/css/site.css --minify",
     "build:hub-index": "node scripts/build-hub-index.mjs",
-    "check:hub-index": "node scripts/build-hub-index.mjs --check"
+    "check:hub-index": "node scripts/build-hub-index.mjs --check",
+    "sync:accompagnement": "node scripts/sync-accompagnement.mjs",
+    "check:accompagnement": "node scripts/sync-accompagnement.mjs --check"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.12.1",
