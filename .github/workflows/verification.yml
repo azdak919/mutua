@@ -4,6 +4,7 @@ on:
   pull_request:
   push:
     branches: [main]
+    paths-ignore: ["**/*.md", "docs/**", "LICENSES/**"]
   workflow_dispatch:
 
 permissions:
@@ -18,7 +19,7 @@ concurrency:
 jobs:
   test:
     name: test
-    runs-on: ubuntu-24.04
+    runs-on: ${{ vars.RUNNER_MODE == 'self' && fromJSON('["self-hosted","mutua"]') || 'ubuntu-24.04' }}
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
@@ -43,6 +44,9 @@ jobs:
         if: steps.playwright-cache.outputs.cache-hit != 'true'
         run: npx playwright install chromium
 
+      - name: Port libre (runner partagé)
+        run: echo "CI_PORT=$(python3 -c 'import socket;s=socket.socket();s.bind(("127.0.0.1",0));print(s.getsockname()[1])')" >> "$GITHUB_ENV"
+
       - name: Start static server (/work → checkout)
         run: |
           set -euo pipefail
@@ -50,11 +54,11 @@ jobs:
           mkdir -p "$SERVE_ROOT"
           # Checkout exposé sous /work (helpers.mjs)
           ln -sfn "$GITHUB_WORKSPACE" "$SERVE_ROOT/work"
-          nohup python3 -m http.server 4180 --bind 127.0.0.1 --directory "$SERVE_ROOT" \
+          nohup python3 -m http.server "$CI_PORT" --bind 127.0.0.1 --directory "$SERVE_ROOT" \
             >"$RUNNER_TEMP/mutua-http.log" 2>&1 &
           echo $! > "$RUNNER_TEMP/mutua-http.pid"
           for i in $(seq 1 20); do
-            if curl -fsS "http://127.0.0.1:4180/work/index.html" >/dev/null; then
+            if curl -fsS "http://127.0.0.1:${CI_PORT}/work/index.html" >/dev/null; then
               echo "server up after ${i}s"
               exit 0
             fi
@@ -71,22 +75,22 @@ jobs:
       # mutua-studio + leaves à côté — à lancer en local multi-repos.
       - name: CI smoke (hub)
         env:
-          MUTUA_TEST_BASE: http://127.0.0.1:4180
+          MUTUA_TEST_BASE: http://127.0.0.1:${{ env.CI_PORT }}
         run: npm run test:ci
 
       - name: Langue des fiches par territoire
         env:
-          MUTUA_TEST_BASE: http://127.0.0.1:4180/work
+          MUTUA_TEST_BASE: http://127.0.0.1:${{ env.CI_PORT }}/work
         run: node tests/jurisdiction-lang.mjs
 
       - name: Questionnaire d’orientation par territoire
         env:
-          MUTUA_TEST_BASE: http://127.0.0.1:4180/work
+          MUTUA_TEST_BASE: http://127.0.0.1:${{ env.CI_PORT }}/work
         run: node tests/orientation.mjs
 
       - name: Atlas et hub-index — tous les territoires
         env:
-          MUTUA_TEST_BASE: http://127.0.0.1:4180/work
+          MUTUA_TEST_BASE: http://127.0.0.1:${{ env.CI_PORT }}/work
         run: node tests/atlas-all.mjs
 
       - name: Stop server
