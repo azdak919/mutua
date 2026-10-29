@@ -83,6 +83,11 @@ jobs:
           MUTUA_TEST_BASE: http://127.0.0.1:4180/work
         run: node tests/orientation.mjs
 
+      - name: Atlas et hub-index — tous les territoires
+        env:
+          MUTUA_TEST_BASE: http://127.0.0.1:4180/work
+        run: node tests/atlas-all.mjs
+
       - name: Stop server
         if: always()
         run: |

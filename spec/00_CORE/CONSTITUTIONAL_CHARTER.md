@@ -1,7 +1,7 @@
 # 00_CORE: Constitutional Charter
 
 **Version:** 1.0
-**Status:** Draft
+**Version:** 1.0.0
 **Maintainer:** Charles Tison
 
 ---

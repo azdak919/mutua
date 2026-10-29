@@ -35,7 +35,7 @@ const out = {
   generated_at: registry.generated_at,
   jurisdictions: cards,
   live: cards.filter((c) => c.usable_in_studio),
-  draft: cards.filter((c) => !c.usable_in_studio),
+  in_test: cards.filter((c) => !c.usable_in_studio),
   counts: registry.counts,
 };
 const text = JSON.stringify(out, null, 2) + '\n';
