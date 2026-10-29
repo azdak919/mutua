@@ -61,3 +61,7 @@ node scripts/agents-ledger.mjs --record-sold D1
 node scripts/agents-ledger.mjs --reset-session
 node scripts/agents-ledger.mjs --json
 ```
+
+## Questionnaire d’orientation
+
+`assets/data/orientation.json` est copié depuis `mutua-jurisdictions/registry/orientation.json` (généré par mutua-ops) en même temps que `registry.json`. Ne pas le modifier à la main. Moteur : `assets/js/orientation.js`. Test : `tests/orientation.mjs`.

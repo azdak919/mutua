@@ -169,7 +169,41 @@
       '<div><dt class="text-sm text-muted-foreground">' + l.law + '</dt><dd class="mt-1 font-medium">' + e(law || l.confirm) + '</dd></div>' +
       (soon && entry.soon_reason ? '<div class="sm:col-span-2"><dt class="text-sm text-muted-foreground">' + l.soon + '</dt><dd class="mt-1">' + e(entry.soon_reason[ui] || entry.soon_reason.en || '') + '</dd></div>' : '') +
       (support && support.url ? '<div class="sm:col-span-2"><dt class="text-sm text-muted-foreground">' + l.support + '</dt><dd class="mt-1 font-medium"><a class="underline underline-offset-4" href="' + e(support.url) + '" rel="noopener" target="_blank">' + e((MutuaDesign.locale === 'en' && support.name_en) || support.name) + ' ↗</a></dd></div>' : '') +
-      '</dl>';
+      '</dl>' +
+      (soon ? '' : '<section class="mt-10" aria-labelledby="orientation-title"><h2 id="orientation-title" class="text-xl font-semibold"></h2><div id="orientation-host" class="orientation-host mt-4" hidden></div></section>');
+    renderOrientation(entry, studio);
+  }
+  // Noms génériques des types (mêmes libellés que les dictionnaires du Studio).
+  var TYPE_NAMES = {
+    fr: { worker: 'Coopérative de travail', consumer: 'Coopérative de consommateurs ou d’usagers', multi_stakeholder: 'Coopérative multipartite', producer: 'Coopérative de producteurs' },
+    es: { worker: 'Cooperativa de trabajo', consumer: 'Cooperativa de consumo o de usuarios', multi_stakeholder: 'Cooperativa de múltiples partes interesadas', producer: 'Cooperativa de productores' },
+    de: { worker: 'Arbeitergenossenschaft', consumer: 'Verbraucher- oder Nutzergenossenschaft', multi_stakeholder: 'Multi-Stakeholder-Genossenschaft', producer: 'Produzentengenossenschaft' },
+    it: { worker: 'Cooperativa di lavoro', consumer: 'Cooperativa di consumo o di utenza', multi_stakeholder: 'Cooperativa multistakeholder', producer: 'Cooperativa di produttori' },
+    nl: { worker: 'Werknemerscoöperatie', consumer: 'Consumenten- of gebruikerscoöperatie', multi_stakeholder: 'Multistakeholdercoöperatie', producer: 'Producentencoöperatie' },
+    pt: { worker: 'Cooperativa de trabalho', consumer: 'Cooperativa de consumo ou de utentes', multi_stakeholder: 'Cooperativa multissetorial', producer: 'Cooperativa de produtores' }
+  };
+  var GENERIC_EN = ['Worker co-operative', 'Consumer / user co-operative', 'Multi-stakeholder co-operative', 'Producer co-operative'];
+  var orientationData = null;
+  function renderOrientation(en, studio) {
+    var box = document.getElementById('orientation-host');
+    if (!box || !orientationData || !window.MutuaOrient) return;
+    window.MutuaOrientation = orientationData;
+    var leaf = MutuaOrient.leafOf(en.id);
+    var t = MutuaOrient.textFor(en.id, ui);
+    if (!leaf || !t) return;
+    document.getElementById('orientation-title').textContent = t.ui.hubTitle;
+    MutuaOrient.mount(box, {
+      jur: en.id, lang: ui, title: t.ui.title,
+      labelOf: function (tid) {
+        var ty = leaf.types.find(function (x) { return x.id === tid; });
+        if (!ty) return tid;
+        if (ty.labels && ty.labels[ui]) return ty.labels[ui];
+        if (GENERIC_EN.indexOf(ty.label) >= 0 && TYPE_NAMES[ui] && TYPE_NAMES[ui][ty.ir]) return TYPE_NAMES[ui][ty.ir];
+        return ty.label;
+      },
+      goLabel: t.ui.hubGo,
+      goHref: function (tid) { return studio + '&type=' + encodeURIComponent(tid); }
+    });
   }
   function renderMissing() {
     var l = copy[MutuaDesign.locale] || copy.fr;
@@ -185,6 +219,7 @@
       var acc = await MutuaDesign.fetchJson('assets/data/accompagnement.json');
       support = (acc.entries || {})[entry.id] || null;
     } catch (_) { support = null; }
+    try { orientationData = await MutuaDesign.fetchJson('assets/data/orientation.json'); } catch (_) { orientationData = null; }
     wanted = chooseLang(entry);
     renderLangSelect(entry);
     applyLang(wanted);
