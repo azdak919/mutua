@@ -17,7 +17,7 @@
       base: 'Structure de base',
       enriched: 'Données locales',
       noneTitle: 'Aucun territoire trouvé',
-      noneText: 'Essayez un autre mot, ou proposez un nouveau territoire.',
+      noneText: 'Essayez un autre mot, ou dites-nous quel territoire ajouter.',
       contribute: 'Proposer un territoire',
       place: ' territoire',
       places: ' territoires',
@@ -50,6 +50,7 @@
     return entry.subdivision ? 'subnational' : 'national';
   }
   function localizedName(entry) {
+    if (window.MutuaPlaces) return MutuaPlaces.name(entry);
     var locale = window.MutuaDesign.locale;
     return (entry.names && (entry.names[locale] || entry.names.en || entry.names.fr)) || entry.id;
   }
@@ -101,13 +102,13 @@
     var cc = String(entry.country || '').toLowerCase();
     if (cc === 'uk') cc = 'gb';
     if (sub) {
-      return '<img class="m-place__flag" src="' + MutuaDesign.escapeHtml(sub) +
+      return '<img class="h-6 w-8 shrink-0 rounded-sm border object-cover" src="' + MutuaDesign.escapeHtml(sub) +
         '" width="28" height="21" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">';
     }
     if (/^[a-z]{2}$/.test(cc) || cc === 'eu') {
       var src = 'https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/flags/4x3/' +
         (cc === 'eu' ? 'eu' : cc) + '.svg';
-      return '<img class="m-place__flag" src="' + MutuaDesign.escapeHtml(src) +
+      return '<img class="h-6 w-8 shrink-0 rounded-sm border object-cover" src="' + MutuaDesign.escapeHtml(src) +
         '" width="28" height="21" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">';
     }
     return '';
@@ -135,26 +136,24 @@
     render();
   }
   function renderPlace(entry) {
-    var meta = level(entry) === 'subnational'
-      ? t('subdivision') + (entry.subdivision ? ' · ' + entry.subdivision : '')
-      : level(entry) === 'coordination' ? t('coordination') : t('national');
+    var e = MutuaDesign.escapeHtml;
+    var law = window.MutuaPlaces ? MutuaPlaces.law(entry) : (entry.law_name || '');
     var src = sourceUrl(entry);
-    var depth = depthLabel(entry);
-    var actions = '<a class="m-button" href="' + studioUrl(entry) + '">' + t('open') + '</a>';
+    var soon = entry.publication && entry.publication.visible_in_studio === false;
+    var actions = soon
+      ? '<span class="text-sm text-muted-foreground">' + (MutuaDesign.locale === 'fr' ? 'Bientôt' : 'Coming soon') + '</span>'
+      : '<a class="btn h-9 px-4" href="' + studioUrl(entry) + '">' + t('open') + '</a>';
     if (src) {
-      actions += ' <a class="m-button m-button--quiet" href="' + MutuaDesign.escapeHtml(src) +
+      actions += '<a class="btn h-9 px-3" data-variant="ghost" href="' + e(src) +
         '" rel="noopener" target="_blank">' + t('source') + ' ↗</a>';
     }
-    return '<li class="m-place">' +
-      '<div class="m-place__main">' + flagMarkup(entry) +
-      '<div><a class="m-place__name" href="jurisdiction.html?id=' + encodeURIComponent(entry.id) + '">' +
-      MutuaDesign.escapeHtml(localizedName(entry)) + '</a>' +
-      '<div class="m-place__meta"><code class="m-place__id">' + MutuaDesign.escapeHtml(entry.id) + '</code> · ' +
-      MutuaDesign.escapeHtml(meta) +
-      (entry.law_name ? ' · ' + MutuaDesign.escapeHtml(entry.law_name) : '') +
-      ' · <span class="m-hint">' + MutuaDesign.escapeHtml(depth) + '</span>' +
-      '</div></div></div>' +
-      '<div class="m-actions">' + actions + '</div></li>';
+    return '<li class="flex flex-col gap-3 py-4 sm:flex-row sm:items-center sm:justify-between">' +
+      '<div class="flex min-w-0 items-center gap-3">' + flagMarkup(entry) +
+      '<div class="min-w-0"><a class="font-medium hover:underline" href="jurisdiction.html?id=' + encodeURIComponent(entry.id) + '">' +
+      e(localizedName(entry)) + '</a>' +
+      (law ? '<p class="truncate text-sm text-muted-foreground">' + e(law) + '</p>' : '') +
+      '</div></div>' +
+      '<div class="flex shrink-0 items-center gap-1">' + actions + '</div></li>';
   }
   function render() {
     var visible = state.filtered.slice(0, state.limit);
@@ -166,16 +165,19 @@
     });
     ui.results.innerHTML = '';
     if (!visible.length) {
-      ui.results.innerHTML = '<div class="m-empty"><h3>' + t('noneTitle') + '</h3><p>' + t('noneText') +
-        '</p><a href="contribute.html#jurisdiction">' + t('contribute') + '</a></div>';
+      ui.results.innerHTML = '<div class="rounded-xl border border-dashed p-8 text-center"><h3 class="font-semibold">' + t('noneTitle') + '</h3><p class="mt-1 text-sm text-muted-foreground">' + t('noneText') +
+        '</p><a class="btn mt-4 h-9 px-4" data-variant="outline" href="https://github.com/azdak919/mutua/issues">' + t('contribute') + '</a></div>';
     } else {
-      Array.from(groups.keys()).sort().forEach(function (country) {
+      Array.from(groups.keys()).sort(function (a, b) {
+        var c = window.MutuaPlaces ? MutuaPlaces.country : countryLabel;
+        return String(c(a)).localeCompare(String(c(b)), MutuaDesign.locale);
+      }).forEach(function (country) {
         var details = document.createElement('details');
-        details.className = 'm-country';
+        details.className = 'group rounded-xl border bg-card px-5';
         details.open = groups.size <= 12 || !!(ui.query && ui.query.value);
-        details.innerHTML = '<summary>' + MutuaDesign.escapeHtml(countryLabel(country)) +
-          '<span class="m-country__count">' + groups.get(country).length + '</span></summary>' +
-          '<ul class="m-place-list">' + groups.get(country).map(renderPlace).join('') + '</ul>';
+        details.innerHTML = '<summary class="flex items-center justify-between gap-3 py-4 font-semibold">' + MutuaDesign.escapeHtml(window.MutuaPlaces ? MutuaPlaces.country(country) : countryLabel(country)) +
+          '<span class="badge rounded-full bg-muted text-muted-foreground">' + groups.get(country).length + '</span></summary>' +
+          '<ul class="m-0 list-none divide-y border-t p-0">' + groups.get(country).map(renderPlace).join('') + '</ul>';
         ui.results.appendChild(details);
       });
     }
@@ -201,8 +203,7 @@
       filter();
     } catch (error) {
       ui.results.setAttribute('aria-busy', 'false');
-      ui.results.innerHTML = '<div class="m-alert m-alert--danger"><h3>Catalogue indisponible</h3>' +
-        '<p>Réessayez plus tard ou ouvrez le dépôt sur GitHub.</p></div>';
+      ui.results.innerHTML = '<p class="text-sm text-destructive">' + (MutuaDesign.locale === 'fr' ? 'Liste indisponible. Réessayez dans un instant.' : 'List unavailable. Please try again shortly.') + '</p>';
       ui.count.textContent = '—';
     }
     var controls = [ui.query, ui.level].filter(Boolean);
