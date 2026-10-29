@@ -14,7 +14,9 @@
     "agents:propose": "node scripts/agents-ledger.mjs --propose",
     "agents:record-sold": "node scripts/agents-ledger.mjs --record-sold",
     "agents:reset-session": "node scripts/agents-ledger.mjs --reset-session",
-    "build:css": "tailwindcss -i assets/css/site.src.css -o assets/css/site.css --minify"
+    "build:css": "tailwindcss -i assets/css/site.src.css -o assets/css/site.css --minify",
+    "build:hub-index": "node scripts/build-hub-index.mjs",
+    "check:hub-index": "node scripts/build-hub-index.mjs --check"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.12.1",
