@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "description": "Stable IDs for Mutua Core intents (the alpha). Jurisdiction modules map local expression onto these IDs. Bots propagate changes up/down/sideways without ever overriding local statute.",
+  "hierarchy": [
+    "local_statute",
+    "core_intent",
+    "jurisdiction_module",
+    "adopter_docs",
+    "practice"
+  ],
+  "intents": [
+    {
+      "id": "mission.single",
+      "title": "Single mission / purpose (but)",
+      "summary": "The co-op exists for one clear purpose; handbooks say but/mission; statutes may use local legal synonyms (objet, objects).",
+      "core_paths": [
+        "00_CORE/MISSION_AND_PRINCIPLES.md",
+        "00_CORE/CONSTITUTIONAL_CHARTER.md"
+      ],
+      "keywords": [
+        "mission",
+        "purpose",
+        "objet",
+        "but",
+        "objects",
+        "scope amendment"
+      ],
+      "must_not_weaken": true
+    },
+    {
+      "id": "decisions.evidence",
+      "title": "Evidence-based decisions",
+      "summary": "Decisions grounded in verifiable reasoning, not faction pressure.",
+      "core_paths": [
+        "00_CORE/MISSION_AND_PRINCIPLES.md"
+      ],
+      "keywords": [
+        "evidence",
+        "preuve",
+        "facts",
+        "analysis"
+      ],
+      "must_not_weaken": true
+    },
+    {
+      "id": "neutrality.institutional",
+      "title": "Institutional neutrality",
+      "summary": "The co-op is neither podium nor party; no lending name/channels outside mission.",
+      "core_paths": [
+        "00_CORE/MISSION_AND_PRINCIPLES.md",
+        "00_CORE/CONSTITUTIONAL_CHARTER.md"
+      ],
+      "keywords": [
+        "neutrality",
+        "neutralité",
+        "tribune",
+        "podium",
+        "advocacy"
+      ],
+      "must_not_weaken": true
+    },
+    {
+      "id": "governance.rational",
+      "title": "Rational / competence-based governance",
+      "summary": "Authority follows demonstrated capability and mission alignment.",
+      "core_paths": [
+        "00_CORE/MISSION_AND_PRINCIPLES.md",
+        "01_GOVERNANCE/GOVERNANCE_FRAMEWORK.md"
+      ],
+      "keywords": [
+        "competence",
+        "maintainer",
+        "authority",
+        "gouvernance"
+      ],
+      "must_not_weaken": true
+    },
+    {
+      "id": "deliberation.cooling",
+      "title": "Deliberative process (cooling-off)",
+      "summary": "Major decisions need reflection time (e.g. 72 hours).",
+      "core_paths": [
+        "00_CORE/MISSION_AND_PRINCIPLES.md",
+        "01_GOVERNANCE/DECISION_PROCESS.md"
+      ],
+      "keywords": [
+        "72",
+        "cooling",
+        "délibération",
+        "deliberation"
+      ],
+      "must_not_weaken": true
+    },
+    {
+      "id": "economy.reserves",
+      "title": "Indivisible reserves / economic accountability",
+      "summary": "Surplus protects the mission over time; reserves not private extract.",
+      "core_paths": [
+        "00_CORE/MISSION_AND_PRINCIPLES.md",
+        "00_CORE/CONSTITUTIONAL_CHARTER.md"
+      ],
+      "keywords": [
+        "reserve",
+        "réserve",
+        "impartageable",
+        "indivisible",
+        "ristourne",
+        "patronage"
+      ],
+      "must_not_weaken": true
+    },
+    {
+      "id": "anti.capture",
+      "title": "Anti-capture",
+      "summary": "Brakes against freeloaders and virtuous hijacks of the co-op.",
+      "core_paths": [
+        "00_CORE/CONSTITUTIONAL_CHARTER.md",
+        "00_CORE/MISSION_AND_PRINCIPLES.md"
+      ],
+      "keywords": [
+        "capture",
+        "profiteur",
+        "freeload",
+        "hijack",
+        "détournement"
+      ],
+      "must_not_weaken": true
+    }
+  ]
+}

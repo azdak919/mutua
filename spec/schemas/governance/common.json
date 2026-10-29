@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mutua.coop/schemas/governance/common.json",
+  "title": "Mutua governance common types",
+  "description": "Jurisdiction-neutral governance modelling. No local law hardcoding.",
+  "$defs": {
+    "ruleSource": {
+      "type": "string",
+      "enum": [
+        "local_law",
+        "mutua_safeguard",
+        "organization_choice",
+        "recommendation",
+        "open_question",
+        "optional_content"
+      ],
+      "description": "Origin / force of a modelled rule"
+    },
+    "normativeLevel": {
+      "type": "string",
+      "enum": [
+        "statute_reference",
+        "articles",
+        "charter",
+        "bylaw",
+        "policy",
+        "resolution",
+        "procedure",
+        "guidance"
+      ],
+      "description": "Document layer where the rule should live"
+    },
+    "threshold": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["simple_majority", "supermajority", "unanimity", "absolute_majority", "custom"]
+        },
+        "value": { "type": "number", "minimum": 0, "maximum": 1 },
+        "basis": {
+          "type": "string",
+          "enum": ["present_voting", "all_members", "board_seats", "custom"]
+        },
+        "notes": { "type": "string" }
+      },
+      "required": ["type"]
+    },
+    "labeledId": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "canonical_id": { "type": "string", "minLength": 1 },
+        "legal_label": { "type": "string" },
+        "organization_label": { "type": "string" },
+        "description": { "type": "string" }
+      },
+      "required": ["canonical_id"]
+    },
+    "ruleMeta": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source": { "$ref": "#/$defs/ruleSource" },
+        "normative_level": { "$ref": "#/$defs/normativeLevel" },
+        "requires_professional_review": { "type": "boolean" },
+        "notes": { "type": "string" }
+      },
+      "required": ["source", "normative_level"]
+    }
+  }
+}
