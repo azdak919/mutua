@@ -1,7 +1,7 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-10-29T17:57:39+00:00",
-  "source_commit": "651e97abd2a9b238d7800f6dde7fef1ccf198ffe",
+  "generated_at": "2026-10-29T19:27:36+00:00",
+  "source_commit": "2e0c1f083d86ac7acbbe758f1a91a1f9d2000872",
   "bots": [
     {
       "id": "bot-automerge-structural",
@@ -52,6 +52,16 @@
       "repository": "mutua-ops",
       "review_required": false,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/pdf-audit.yml"
+    },
+    {
+      "id": "quota-canary",
+      "file": ".github/workflows/quota-canary.yml",
+      "status": "unknown",
+      "last_run": null,
+      "duration": null,
+      "repository": "mutua-ops",
+      "review_required": false,
+      "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/quota-canary.yml"
     },
     {
       "id": "verification",
