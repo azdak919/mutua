@@ -23,7 +23,7 @@
     if (entry.id === 'au') return fr ? 'Union africaine' : 'African Union';
     if (entry.id.indexOf('-') < 0) return country(entry.country);
     if (fr && FR[entry.id]) return FR[entry.id];
-    var base = (entry.names && (entry.names.en || entry.names.fr)) || entry.id;
+    var base = (entry.names && (entry.names[locale()] || entry.names.en || entry.names.fr)) || entry.id;
     return String(base).replace(/^Alba \/ /, '').replace(/ \(national\)$/, '');
   }
   function law(entry) {
