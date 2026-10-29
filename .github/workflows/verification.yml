@@ -63,6 +63,9 @@ jobs:
           cat "$RUNNER_TEMP/mutua-http.log" || true
           exit 1
 
+      - name: hub-index.json généré depuis registry.json
+        run: npm run check:hub-index
+
       # Smoke monorepo seul (hub). La suite complète (test:ui/a11y/…) suppose
       # mutua-studio + leaves à côté — à lancer en local multi-repos.
       - name: CI smoke (hub)
