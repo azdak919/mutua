@@ -3,9 +3,9 @@
 (function () {
   'use strict';
   var FR = {
-    'gb-sct': 'Écosse', 'gb-ews': 'Angleterre et pays de Galles', 'au-act': 'Territoire de la capitale australienne',
-    'au-nsw': 'Nouvelle-Galles du Sud', 'au-nt': 'Territoire du Nord', 'au-sa': 'Australie-Méridionale', 'au-tas': 'Tasmanie',
-    'au-wa': 'Australie-Occidentale', 'ca-bc': 'Colombie-Britannique', 'ca-fed': 'Canada (fédéral)', 'ca-nb': 'Nouveau-Brunswick',
+    'gb-sct': 'Écosse', 'gb-ews': 'Angleterre et pays de Galles', 'aus-act': 'Territoire de la capitale australienne',
+    'aus-nsw': 'Nouvelle-Galles du Sud', 'aus-nt': 'Territoire du Nord', 'aus-sa': 'Australie-Méridionale', 'aus-tas': 'Tasmanie',
+    'aus-wa': 'Australie-Occidentale', 'ca-bc': 'Colombie-Britannique', 'ca-fed': 'Canada (fédéral)', 'ca-nb': 'Nouveau-Brunswick',
     'ca-ns': 'Nouvelle-Écosse', 'ca-pe': 'Île-du-Prince-Édouard', 'ca-nl': 'Terre-Neuve-et-Labrador', 'ca-nt': 'Territoires du Nord-Ouest',
     'us-ca': 'Californie', 'us-nc': 'Caroline du Nord', 'us-sc': 'Caroline du Sud', 'us-dc': 'District de Columbia',
     'us-nd': 'Dakota du Nord', 'us-sd': 'Dakota du Sud', 'us-fl': 'Floride', 'us-ga': 'Géorgie', 'us-hi': 'Hawaï',
@@ -16,6 +16,8 @@
   function country(code) {
     if (!code) return '';
     if (code === 'EU') return locale() === 'fr' ? 'Union européenne' : 'European Union';
+    // AU = Union africaine (pas un code ISO de pays ici) ; l'Australie est AU dans le registre via AUS/.
+    if (code === 'XAU') return locale() === 'fr' ? 'Union africaine' : 'African Union';
     try { return new Intl.DisplayNames([locale()], { type: 'region' }).of(String(code).toUpperCase()) || code; } catch (_) { return code; }
   }
   function name(entry) {
