@@ -9,9 +9,9 @@
   var entry = null;
   var copy = {
     fr: {
-      local: 'Cadre local',
+      local: 'Loi applicable',
       scope: 'Portée',
-      subdivision: 'Région',
+      subdivision: 'Province, État ou région',
       national: 'Pays',
       law: 'Loi de référence',
       confirm: 'À préciser',
@@ -22,13 +22,13 @@
       enriched: 'Données locales enrichies',
       depthHelp: 'Même parcours partout. « Enrichi » signifie que la communauté a déjà documenté ce lieu plus en profondeur — ce n’est pas un rang.',
       missingTitle: 'Territoire introuvable',
-      missingText: 'Cette fiche n’existe pas dans le catalogue.',
-      back: 'Retour à l’Atlas'
+      missingText: 'Ce territoire n’est pas encore offert.',
+      back: 'Voir tous les territoires'
     },
     en: {
       local: 'Local framework',
       scope: 'Scope',
-      subdivision: 'Region',
+      subdivision: 'Province, state or region',
       national: 'Country',
       law: 'Reference law',
       confirm: 'To confirm',
@@ -39,8 +39,8 @@
       enriched: 'Locally enriched data',
       depthHelp: 'Same journey everywhere. “Enriched” means the community already documented this place more deeply — not a rank.',
       missingTitle: 'Place not found',
-      missingText: 'This record is not in the catalogue.',
-      back: 'Back to Atlas'
+      missingText: 'This place is not available yet.',
+      back: 'See all places'
     }
   };
   function depthInfo(entry) {
@@ -52,37 +52,34 @@
     var l = copy[MutuaDesign.locale];
     var e = MutuaDesign.escapeHtml;
     if (!entry) return;
-    var name = entry.names && (entry.names[MutuaDesign.locale] || entry.names.en || entry.names.fr) || entry.id;
+    var name = window.MutuaPlaces ? MutuaPlaces.name(entry) : (entry.names && (entry.names[MutuaDesign.locale] || entry.names.en) || entry.id);
+    var law = window.MutuaPlaces ? MutuaPlaces.law(entry) : entry.law_name;
+    var country = window.MutuaPlaces && entry.id.indexOf('-') > 0 ? MutuaPlaces.country(entry.country) : '';
     var studio = 'https://azdak919.github.io/mutua-studio/web/generate.html?jur=' + encodeURIComponent(entry.id);
     var src = entry.source_url || '';
+    var soon = entry.publication && entry.publication.visible_in_studio === false;
     document.title = name + ' — Mutua';
     var crumb = document.getElementById('crumb');
     if (crumb) crumb.textContent = name;
-    host.className = '';
+    host.className = 'mt-6';
     host.innerHTML =
-      '<section class="m-section">' +
-      '<span class="m-eyebrow">Mutua</span>' +
-      '<h1 style="font-size:var(--m-text-2xl)">' + e(name) + '</h1>' +
-      '<p class="m-hint" style="margin-top:0.5rem">' + e(depthInfo(entry)) + ' — ' + e(l.depthHelp) + '</p>' +
-      '<div class="m-actions" style="margin-top:1rem">' +
-      '<a class="m-button" href="' + e(studio) + '">' + l.start + '</a>' +
-      (src
-        ? '<a class="m-button m-button--secondary" href="' + e(src) + '" rel="noopener" target="_blank">' + l.source + ' ↗</a>'
-        : '') +
-      '<a class="m-button m-button--quiet" href="atlas.html">' + l.back + '</a>' +
-      '</div></section>' +
-      '<section class="m-card"><h2 style="font-size:1.35rem">' + l.local + '</h2>' +
-      '<dl class="m-summary-list">' +
-      '<div><dt>' + l.scope + '</dt><dd>' + e(entry.subdivision ? l.subdivision + ' ' + entry.subdivision : l.national) + '</dd></div>' +
-      '<div><dt>' + l.law + '</dt><dd>' + e(entry.law_name || l.confirm) + '</dd></div>' +
-      '<div><dt>' + l.depth + '</dt><dd>' + e(depthInfo(entry)) + '</dd></div>' +
-      '</dl></section>';
+      '<h1 class="text-3xl font-semibold tracking-tight md:text-5xl">' + e(name) + '</h1>' +
+      (country ? '<p class="mt-2 text-lg text-muted-foreground">' + e(country) + '</p>' : '') +
+      '<div class="mt-6 flex flex-wrap gap-2">' +
+      (soon ? '' : '<a class="btn h-11 px-6" href="' + e(studio) + '">' + l.start + '</a>') +
+      (src ? '<a class="btn h-11 px-5" data-variant="outline" href="' + e(src) + '" rel="noopener" target="_blank">' + l.source + ' ↗</a>' : '') +
+      '</div>' +
+      '<dl class="mt-10 grid gap-5 rounded-xl border bg-card p-6 sm:grid-cols-2">' +
+      '<div><dt class="text-sm text-muted-foreground">' + l.scope + '</dt><dd class="mt-1 font-medium">' + e(entry.id.indexOf('-') > 0 ? l.subdivision : l.national) + '</dd></div>' +
+      '<div><dt class="text-sm text-muted-foreground">' + l.law + '</dt><dd class="mt-1 font-medium">' + e(law || l.confirm) + '</dd></div>' +
+      (soon && entry.soon_reason ? '<div class="sm:col-span-2"><dt class="text-sm text-muted-foreground">' + (MutuaDesign.locale === 'fr' ? 'Bientôt' : 'Coming soon') + '</dt><dd class="mt-1">' + e(entry.soon_reason[MutuaDesign.locale] || entry.soon_reason.en || '') + '</dd></div>' : '') +
+      '</dl>';
   }
   function renderMissing() {
     var l = copy[MutuaDesign.locale];
-    host.className = 'm-alert m-alert--danger';
-    host.innerHTML = '<h1 style="font-size:1.5rem">' + l.missingTitle + '</h1><p>' + l.missingText +
-      '</p><a href="atlas.html">' + l.back + '</a>';
+    host.className = 'mt-6 rounded-xl border border-dashed p-8';
+    host.innerHTML = '<h1 class="text-2xl font-semibold">' + l.missingTitle + '</h1><p class="mt-2 text-muted-foreground">' + l.missingText +
+      '</p><a class="btn mt-4 h-9 px-4" data-variant="outline" href="territoires.html">' + l.back + '</a>';
   }
   try {
     var registry = await MutuaDesign.fetchJson('assets/data/registry.json');

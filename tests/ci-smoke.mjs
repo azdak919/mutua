@@ -19,7 +19,7 @@ try {
   );
   await home.close();
 
-  const atlas = await openChecked(browser, '/work/atlas.html');
+  const atlas = await openChecked(browser, '/work/territoires.html');
   await waitForAtlas(atlas);
   assert.match(await atlas.locator('#atlas-count').innerText(), /^\d+ territoires/);
   const total = parseInt((await atlas.locator('#atlas-count').innerText()).match(/^(\d+)/)?.[1] || '0', 10);
