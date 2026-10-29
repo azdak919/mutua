@@ -1,8 +1,8 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-10-29T16:38:12+00:00",
+  "generated_at": "2026-10-29T17:32:43+00:00",
   "source": "mutua-jurisdictions/registry/registry.json",
-  "source_commit": "9e51d0366f2b2d507af8afc619604f65bc5edbcb",
+  "source_commit": "e89a7608a1c19412f069c79120a33b57dde8765d",
   "items": [
     {
       "id": "ar",
@@ -68,12 +68,12 @@
       "repository": "mutua-jurisdictions"
     },
     {
-      "id": "au-act",
+      "id": "aus",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://www.legislation.act.gov.au/",
+      "source_url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2012-029",
       "readiness": "ready",
       "depth_signal": {
         "label": "enriched",
@@ -81,7 +81,7 @@
         "label_en": "locally enriched data",
         "signals": {
           "concordance": true,
-          "statuts": true,
+          "statuts": false,
           "intent_map": false,
           "form_options": true
         }
@@ -89,12 +89,12 @@
       "repository": "mutua-jurisdictions"
     },
     {
-      "id": "au-nsw",
+      "id": "aus-act",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://legislation.nsw.gov.au/",
+      "source_url": "https://www.legislation.act.gov.au/a/2017-8/",
       "readiness": "ready",
       "depth_signal": {
         "label": "enriched",
@@ -103,19 +103,19 @@
         "signals": {
           "concordance": true,
           "statuts": true,
-          "intent_map": false,
+          "intent_map": true,
           "form_options": true
         }
       },
       "repository": "mutua-jurisdictions"
     },
     {
-      "id": "au-nt",
+      "id": "aus-nsw",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://legislation.nt.gov.au/",
+      "source_url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2012-029",
       "readiness": "ready",
       "depth_signal": {
         "label": "enriched",
@@ -124,19 +124,19 @@
         "signals": {
           "concordance": true,
           "statuts": true,
-          "intent_map": false,
+          "intent_map": true,
           "form_options": true
         }
       },
       "repository": "mutua-jurisdictions"
     },
     {
-      "id": "au-qld",
+      "id": "aus-nt",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://www.legislation.qld.gov.au/",
+      "source_url": "https://legislation.nt.gov.au/en/Legislation/COOPERATIVES-NATIONAL-UNIFORM-LEGISLATION-ACT-2015",
       "readiness": "ready",
       "depth_signal": {
         "label": "enriched",
@@ -145,19 +145,19 @@
         "signals": {
           "concordance": true,
           "statuts": true,
-          "intent_map": false,
+          "intent_map": true,
           "form_options": true
         }
       },
       "repository": "mutua-jurisdictions"
     },
     {
-      "id": "au-sa",
+      "id": "aus-qld",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://www.legislation.sa.gov.au/",
+      "source_url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2020-018",
       "readiness": "ready",
       "depth_signal": {
         "label": "enriched",
@@ -166,19 +166,19 @@
         "signals": {
           "concordance": true,
           "statuts": true,
-          "intent_map": false,
+          "intent_map": true,
           "form_options": true
         }
       },
       "repository": "mutua-jurisdictions"
     },
     {
-      "id": "au-tas",
+      "id": "aus-sa",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://www.legislation.tas.gov.au/",
+      "source_url": "https://www.legislation.sa.gov.au/lz?path=/c/a/co-operatives%20national%20law%20(south%20australia)%20act%202013",
       "readiness": "ready",
       "depth_signal": {
         "label": "enriched",
@@ -187,19 +187,19 @@
         "signals": {
           "concordance": true,
           "statuts": true,
-          "intent_map": false,
+          "intent_map": true,
           "form_options": true
         }
       },
       "repository": "mutua-jurisdictions"
     },
     {
-      "id": "au-vic",
+      "id": "aus-tas",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://www.legislation.vic.gov.au/",
+      "source_url": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2015-006",
       "readiness": "ready",
       "depth_signal": {
         "label": "enriched",
@@ -208,19 +208,19 @@
         "signals": {
           "concordance": true,
           "statuts": true,
-          "intent_map": false,
+          "intent_map": true,
           "form_options": true
         }
       },
       "repository": "mutua-jurisdictions"
     },
     {
-      "id": "au-wa",
+      "id": "aus-vic",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://www.legislation.wa.gov.au/",
+      "source_url": "https://www.legislation.vic.gov.au/in-force/acts/co-operatives-national-law-application-act-2013",
       "readiness": "ready",
       "depth_signal": {
         "label": "enriched",
@@ -229,7 +229,28 @@
         "signals": {
           "concordance": true,
           "statuts": true,
-          "intent_map": false,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "aus-wa",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a146722.html",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
           "form_options": true
         }
       },

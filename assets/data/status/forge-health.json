@@ -1,7 +1,7 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-10-29T16:38:12+00:00",
-  "source_commit": "3d146a3cd0c63225ef1a40cf150f6a59181e9e54",
+  "generated_at": "2026-10-29T17:32:43+00:00",
+  "source_commit": "39215278658f44d1ca2fc5d15c86d1d0b7d26d63",
   "bots": [
     {
       "id": "bot-automerge-structural",
@@ -42,6 +42,16 @@
       "repository": "mutua-ops",
       "review_required": false,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/global-runtime.yml"
+    },
+    {
+      "id": "pdf-audit",
+      "file": ".github/workflows/pdf-audit.yml",
+      "status": "unknown",
+      "last_run": null,
+      "duration": null,
+      "repository": "mutua-ops",
+      "review_required": false,
+      "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/pdf-audit.yml"
     },
     {
       "id": "verification",
