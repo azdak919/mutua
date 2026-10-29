@@ -13,10 +13,14 @@
     "agents:ledger": "node scripts/agents-ledger.mjs",
     "agents:propose": "node scripts/agents-ledger.mjs --propose",
     "agents:record-sold": "node scripts/agents-ledger.mjs --record-sold",
-    "agents:reset-session": "node scripts/agents-ledger.mjs --reset-session"
+    "agents:reset-session": "node scripts/agents-ledger.mjs --reset-session",
+    "build:css": "tailwindcss -i assets/css/site.src.css -o assets/css/site.css --minify"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.12.1",
-    "playwright": "1.61.1"
+    "@tailwindcss/cli": "^4.3.3",
+    "basecoat-css": "^1.1.0",
+    "playwright": "1.61.1",
+    "tailwindcss": "^4.3.3"
   }
 }
