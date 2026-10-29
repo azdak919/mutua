@@ -1,4 +1,4 @@
-/** SPDX-License-Identifier: MPL-2.0 */
+/** SPDX-License-Identifier: Apache-2.0 */
 /**
  * Place page — peer start + official source + soft depth (base|enriched).
  */

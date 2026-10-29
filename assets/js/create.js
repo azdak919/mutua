@@ -1,4 +1,4 @@
-/** SPDX-License-Identifier: MPL-2.0 */
+/** SPDX-License-Identifier: Apache-2.0 */
 /** Create flow — catalogue places, plain language, no grade labels. */
 (async function () {
   'use strict';

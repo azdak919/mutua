@@ -1,4 +1,4 @@
-/** SPDX-License-Identifier: MPL-2.0
+/** SPDX-License-Identifier: Apache-2.0
  * Smoke CI pour le monorepo mutua seul (sans mutua-studio / jurisdictions clonés à côté).
  * La suite complète (test:ui / a11y / …) reste pour un checkout multi-repos local.
  */
