@@ -1,8 +1,8 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-10-29T17:57:39+00:00",
+  "generated_at": "2026-10-29T19:27:36+00:00",
   "source": "mutua-jurisdictions/registry/registry.json",
-  "source_commit": "07a342bcdb25c10c01e3260ee1d929e88ad2301d",
+  "source_commit": "f6c9760b2384a91ca4177c46336605f6b44181f9",
   "items": [
     {
       "id": "ar",
@@ -577,7 +577,7 @@
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://www.saskatchewan.ca/",
+      "source_url": "https://publications.saskatchewan.ca/#/products/434",
       "readiness": "ready",
       "depth_signal": {
         "label": "enriched",
@@ -1496,6 +1496,69 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "in-gj",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://indiacode.gov.in/handle/123456789/553995",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "in-hr",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://indiacode.gov.in/handle/123456789/554572",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "in-kl",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://indiacode.gov.in/handle/123456789/565177",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "in-mh",
       "grade": "peer",
       "status": "active",
@@ -1532,6 +1595,27 @@
           "concordance": true,
           "statuts": true,
           "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "in-tg",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://indiacode.gov.in/handle/123456789/598803",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
           "form_options": true
         }
       },
@@ -1889,6 +1973,48 @@
           "concordance": false,
           "statuts": false,
           "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "pk-kp",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://kpcode.kp.gov.pk/homepage/lawDetails/912",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "pk-sd",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.sindhlaws.gov.pk/GazetteDetail.aspx?X=ACT&Year=2020",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
           "form_options": true
         }
       },
