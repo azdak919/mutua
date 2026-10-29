@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-10-29T16:17:52Z",
+  "generated_at": "2026-10-29T16:32:36Z",
   "jurisdictions": [
     {
       "id": "ar",
@@ -561,6 +561,24 @@
       }
     },
     {
+      "id": "cn-hk",
+      "key": "cn-hk",
+      "name": "Hong Kong (RAS)",
+      "name_en": "Hong Kong",
+      "country": "CN",
+      "law": "Co-operative Societies Ordinance (Cap. 33)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=cn-hk",
+      "path": "CN/HK",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
       "id": "co",
       "key": "co",
       "name": "Colombie",
@@ -1076,6 +1094,24 @@
       "last_verified": null,
       "generatorUrl": "web/generate.html?jur=gb-ews",
       "path": "GB/EWS",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "gb-nir",
+      "key": "gb-nir",
+      "name": "Irlande du Nord",
+      "name_en": "Northern Ireland",
+      "country": "GB",
+      "law": "Co-operative and Community Benefit Societies Act (Northern Ireland) 1969",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=gb-nir",
+      "path": "GB/NIR",
       "usable_in_studio": true,
       "runtime_readiness": {
         "status": "ready",
@@ -2516,6 +2552,24 @@
       "last_verified": null,
       "generatorUrl": "web/generate.html?jur=us-pa",
       "path": "US/PA",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "us-pr",
+      "key": "us-pr",
+      "name": "Porto Rico",
+      "name_en": "Puerto Rico",
+      "country": "US",
+      "law": "Ley General de Sociedades Cooperativas de Puerto Rico de 2004 (Ley Núm. 239 de 1 de septiembre de 2004, según enmendada)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=us-pr",
+      "path": "US/PR",
       "usable_in_studio": true,
       "runtime_readiness": {
         "status": "ready",
@@ -3353,6 +3407,24 @@
       }
     },
     {
+      "id": "cn-hk",
+      "key": "cn-hk",
+      "name": "Hong Kong (RAS)",
+      "name_en": "Hong Kong",
+      "country": "CN",
+      "law": "Co-operative Societies Ordinance (Cap. 33)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=cn-hk",
+      "path": "CN/HK",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
       "id": "co",
       "key": "co",
       "name": "Colombie",
@@ -3868,6 +3940,24 @@
       "last_verified": null,
       "generatorUrl": "web/generate.html?jur=gb-ews",
       "path": "GB/EWS",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "gb-nir",
+      "key": "gb-nir",
+      "name": "Irlande du Nord",
+      "name_en": "Northern Ireland",
+      "country": "GB",
+      "law": "Co-operative and Community Benefit Societies Act (Northern Ireland) 1969",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=gb-nir",
+      "path": "GB/NIR",
       "usable_in_studio": true,
       "runtime_readiness": {
         "status": "ready",
@@ -5315,6 +5405,24 @@
       }
     },
     {
+      "id": "us-pr",
+      "key": "us-pr",
+      "name": "Porto Rico",
+      "name_en": "Puerto Rico",
+      "country": "US",
+      "law": "Ley General de Sociedades Cooperativas de Puerto Rico de 2004 (Ley Núm. 239 de 1 de septiembre de 2004, según enmendada)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=us-pr",
+      "path": "US/PR",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
       "id": "us-ri",
       "key": "us-ri",
       "name": "Rhode Island",
@@ -5587,9 +5695,9 @@
   ],
   "in_test": [],
   "counts": {
-    "total": 155,
-    "peer": 155,
+    "total": 158,
+    "peer": 158,
     "SX": 0,
-    "ready": 155
+    "ready": 158
   }
 }

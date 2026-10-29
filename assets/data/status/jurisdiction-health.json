@@ -1,8 +1,8 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-10-29T16:31:30+00:00",
+  "generated_at": "2026-10-29T16:38:12+00:00",
   "source": "mutua-jurisdictions/registry/registry.json",
-  "source_commit": "02624c43a0f59bda1666fa5ed4e068fa3d238349",
+  "source_commit": "9e51d0366f2b2d507af8afc619604f65bc5edbcb",
   "items": [
     {
       "id": "ar",
@@ -656,6 +656,27 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "cn-hk",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.elegislation.gov.hk/hk/cap33",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "co",
       "grade": "peer",
       "status": "active",
@@ -1259,6 +1280,27 @@
           "concordance": true,
           "statuts": true,
           "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "gb-nir",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.legislation.gov.uk/apni/1969/24",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
           "form_options": true
         }
       },
@@ -2939,6 +2981,27 @@
           "concordance": false,
           "statuts": false,
           "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "us-pr",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Cooperativas/239-2004/239-2004.pdf",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
           "form_options": true
         }
       },

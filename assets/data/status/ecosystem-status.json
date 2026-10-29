@@ -1,16 +1,16 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-10-29T16:31:30+00:00",
+  "generated_at": "2026-10-29T16:38:12+00:00",
   "sources": {
     "mutua": "bfef3f3a26b1883a398aa63545ae1de6f2b19fb6",
     "mutua-spec": "bfef3f3a26b1883a398aa63545ae1de6f2b19fb6",
-    "mutua-jurisdictions": "02624c43a0f59bda1666fa5ed4e068fa3d238349",
-    "mutua-studio": "a14b8a6b81577768ff72b74b8ff1eb8039717a42",
-    "mutua-ops": "d2ec05b4af8aa7107ea5fa2dc646e05108ab7604"
+    "mutua-jurisdictions": "9e51d0366f2b2d507af8afc619604f65bc5edbcb",
+    "mutua-studio": "4fe6efd8726d2feef864767ea445997127ee7e3e",
+    "mutua-ops": "3d146a3cd0c63225ef1a40cf150f6a59181e9e54"
   },
   "standard": {
     "schema_version": "1",
-    "generated_at": "2026-10-29T16:31:30+00:00",
+    "generated_at": "2026-10-29T16:38:12+00:00",
     "source_commit": "bfef3f3a26b1883a398aa63545ae1de6f2b19fb6",
     "version": "1.x",
     "spec_compat": ">=1.0 <2.0",
@@ -22,17 +22,17 @@
     "repository": "mutua-spec"
   },
   "jurisdictions": {
-    "total": 155,
+    "total": 158,
     "grades": {
-      "total": 155,
-      "peer": 155,
+      "total": 158,
+      "peer": 158,
       "SX": 0,
-      "ready": 155
+      "ready": 158
     }
   },
   "packs": {
-    "total": 155,
-    "ready": 155,
+    "total": 158,
+    "ready": 158,
     "incomplete": 0
   },
   "studio": {
