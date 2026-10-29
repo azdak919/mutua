@@ -1,7 +1,7 @@
 # 01_GOVERNANCE: Contribution Guidelines
 
 **Version:** 1.0
-**Status:** Draft
+**Version:** 1.0.0
 **Maintainer:** Charles Tison
 
 ---

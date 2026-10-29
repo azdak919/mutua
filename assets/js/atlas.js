@@ -69,6 +69,18 @@
     var label = ds.label || 'base';
     return label === 'enriched' ? t('enriched') : t('base');
   }
+  function inTest(entry) {
+    var ds = (entry.pack && entry.pack.depth_signal) || {};
+    var langs = entry.languages || {};
+    return (entry.publication && entry.publication.visible_in_studio === false) ||
+      ds.label !== 'enriched' || langs.doc_ready === false;
+  }
+  function statusBadge(entry) {
+    var fr = MutuaDesign.locale === 'fr';
+    var testing = inTest(entry);
+    return '<span class="badge ml-2" data-variant="' + (testing ? 'outline' : 'primary') +
+      '" data-status="' + (testing ? 'test' : 'ready') + '">' + (testing ? (fr ? 'En test' : 'In testing') : (fr ? 'Prêt' : 'Ready')) + '</span>';
+  }
   function sourceUrl(entry) {
     return entry.source_url || (entry.law && entry.law.source_url) || '';
   }
@@ -129,7 +141,8 @@
     state.filtered = state.all.filter(function (entry) {
       if (f.level && level(entry) !== f.level) return false;
       if (!f.q) return true;
-      return normalize([entry.id, entry.country, entry.leaf_path, localizedName(entry), entry.law_name].join(' ')).includes(f.q);
+      var c = window.MutuaPlaces ? MutuaPlaces.country(entry.country) : countryLabel(entry.country);
+      return normalize([entry.id, entry.country, c, entry.leaf_path, localizedName(entry), entry.law_name].join(' ')).includes(f.q);
     });
     state.limit = 100;
     updateUrl(f);
@@ -147,10 +160,10 @@
       actions += '<a class="btn h-9 px-3" data-variant="ghost" href="' + e(src) +
         '" rel="noopener" target="_blank">' + t('source') + ' ↗</a>';
     }
-    return '<li class="flex flex-col gap-3 py-4 sm:flex-row sm:items-center sm:justify-between">' +
+    return '<li data-jur="' + e(entry.id) + '" class="flex flex-col gap-3 py-4 sm:flex-row sm:items-center sm:justify-between">' +
       '<div class="flex min-w-0 items-center gap-3">' + flagMarkup(entry) +
       '<div class="min-w-0"><a class="font-medium hover:underline" href="jurisdiction.html?id=' + encodeURIComponent(entry.id) + '">' +
-      e(localizedName(entry)) + '</a>' +
+      e(localizedName(entry)) + '</a>' + statusBadge(entry) +
       (law ? '<p class="truncate text-sm text-muted-foreground">' + e(law) + '</p>' : '') +
       '</div></div>' +
       '<div class="flex shrink-0 items-center gap-1">' + actions + '</div></li>';
@@ -199,7 +212,10 @@
     if (ui.level) ui.level.value = params.get('level') || '';
     try {
       var registry = await MutuaDesign.fetchJson('assets/data/registry.json');
-      state.all = registry.jurisdictions || [];
+      // Seul <J>/publication.json peut masquer un territoire (visible_in_atlas: false).
+      state.all = (registry.jurisdictions || []).filter(function (entry) {
+        return !(entry.publication && entry.publication.visible_in_atlas === false);
+      });
       filter();
     } catch (error) {
       ui.results.setAttribute('aria-busy', 'false');
