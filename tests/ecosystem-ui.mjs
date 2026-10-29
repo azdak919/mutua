@@ -40,7 +40,7 @@ try {
   await detail.close();
 
   const studio = await openChecked(browser, '/mutua-studio/web/generate.html?jur=qc'); await waitForStudio(studio);
-  assert.equal(await studio.locator('.step-rail li').count(), 12);
+  assert.equal(await studio.locator('.step-rail li').count(), 5);
   assert.equal(await studio.locator('.studio-steps').getAttribute('open'), '', 'desktop step map must stay open');
   assert.equal(await studio.locator('.studio-summary').getAttribute('open'), '', 'desktop project summary must stay open');
   const stepMapMetrics = await studio.locator('.studio-steps').evaluate(node => ({ height: node.getBoundingClientRect().height, scrollHeight: node.scrollHeight, railDisplay: getComputedStyle(node.querySelector('.step-rail')).display, open: node.open }));
@@ -51,12 +51,11 @@ try {
   assert.ok(!/\bOriginal\b/.test(await studio.locator('body').innerText()), 'Studio exposes the ambiguous Original label');
   assert.equal(await studio.locator('.studio-summary-list').count(), 1);
   assert.equal(await studio.locator('.pack-grade-banner').getAttribute('data-grade'), 'S2');
-  for (let step = 0; step < 11; step += 1) {
+  for (let step = 0; step < 4; step += 1) {
     await fillVisibleRequired(studio);
-    if (step === 9) await studio.locator('#gov-run-resilience').click();
     await studio.locator('#wizard-next').click();
   }
-  assert.equal(await studio.evaluate(() => document.querySelector('#survey-form')._wizardApi.index), 11);
+  assert.equal(await studio.evaluate(() => document.querySelector('#survey-form')._wizardApi.index), 4);
   assert.match(await studio.locator('#gov-docs-preview').innerText(), /document|dossier/i);
   const [download] = await Promise.all([studio.waitForEvent('download'), studio.locator('#gov-export-master-odt').click()]);
   assert.match(download.suggestedFilename(), /\.odt$/i);
