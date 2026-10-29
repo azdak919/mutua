@@ -7,6 +7,7 @@
   var host = document.getElementById('jurisdiction-view');
   var id = new URLSearchParams(location.search).get('id');
   var entry = null;
+  var support = null;
   var copy = {
     fr: {
       local: 'Loi applicable',
@@ -23,7 +24,8 @@
       depthHelp: 'Même parcours partout. « Enrichi » signifie que la communauté a déjà documenté ce lieu plus en profondeur — ce n’est pas un rang.',
       missingTitle: 'Territoire introuvable',
       missingText: 'Ce territoire n’est pas encore offert.',
-      back: 'Voir tous les territoires'
+      back: 'Voir tous les territoires',
+      support: 'Se faire accompagner'
     },
     en: {
       local: 'Local framework',
@@ -40,7 +42,8 @@
       depthHelp: 'Same journey everywhere. “Enriched” means the community already documented this place more deeply — not a rank.',
       missingTitle: 'Place not found',
       missingText: 'This place is not available yet.',
-      back: 'See all places'
+      back: 'See all places',
+      support: 'Get support'
     }
   };
   function depthInfo(entry) {
@@ -73,6 +76,7 @@
       '<div><dt class="text-sm text-muted-foreground">' + l.scope + '</dt><dd class="mt-1 font-medium">' + e(entry.id.indexOf('-') > 0 ? l.subdivision : l.national) + '</dd></div>' +
       '<div><dt class="text-sm text-muted-foreground">' + l.law + '</dt><dd class="mt-1 font-medium">' + e(law || l.confirm) + '</dd></div>' +
       (soon && entry.soon_reason ? '<div class="sm:col-span-2"><dt class="text-sm text-muted-foreground">' + (MutuaDesign.locale === 'fr' ? 'Bientôt' : 'Coming soon') + '</dt><dd class="mt-1">' + e(entry.soon_reason[MutuaDesign.locale] || entry.soon_reason.en || '') + '</dd></div>' : '') +
+      (support && support.url ? '<div class="sm:col-span-2"><dt class="text-sm text-muted-foreground">' + l.support + '</dt><dd class="mt-1 font-medium"><a class="underline underline-offset-4" href="' + e(support.url) + '" rel="noopener" target="_blank">' + e((MutuaDesign.locale === 'en' && support.name_en) || support.name) + ' ↗</a></dd></div>' : '') +
       '</dl>';
   }
   function renderMissing() {
@@ -85,6 +89,10 @@
     var registry = await MutuaDesign.fetchJson('assets/data/registry.json');
     entry = (registry.jurisdictions || []).find(function (item) { return item.id === id; });
     if (!entry) throw new Error('not-found');
+    try {
+      var acc = await MutuaDesign.fetchJson('assets/data/accompagnement.json');
+      support = (acc.entries || {})[entry.id] || null;
+    } catch (_) { support = null; }
     render();
   } catch (_) {
     renderMissing();
