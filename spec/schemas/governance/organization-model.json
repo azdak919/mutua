@@ -1,0 +1,426 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mutua.coop/schemas/governance/organization-model.json",
+  "title": "Mutua Organization Governance Model",
+  "description": "Canonical structured governance for a co-operative design session. Not a substitute for local law.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "identity", "mission", "memberClasses", "bodies", "powers", "documentHierarchy"],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "specCompat": { "type": "string", "default": ">=1.0 <2.0" },
+    "jurisdictionLeafId": { "type": "string" },
+    "packHash": { "type": "string" },
+    "identity": { "$ref": "#/$defs/OrganizationIdentity" },
+    "mission": { "$ref": "#/$defs/Mission" },
+    "memberClasses": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/MemberClass" },
+      "minItems": 1
+    },
+    "bodies": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/GovernanceBody" },
+      "minItems": 1
+    },
+    "roles": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/Role" }
+    },
+    "powers": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/Power" }
+    },
+    "delegationRules": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/DelegationRule" }
+    },
+    "meetingRules": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/MeetingRule" }
+    },
+    "continuity": { "$ref": "#/$defs/ContinuityBundle" },
+    "dueProcess": { "$ref": "#/$defs/DueProcessBundle" },
+    "emergency": { "$ref": "#/$defs/EmergencyBundle" },
+    "financialControls": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/FinancialControl" }
+    },
+    "policyModules": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/PolicyModule" }
+    },
+    "documentHierarchy": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/DocumentHierarchyEntry" },
+      "minItems": 1
+    },
+    "amendmentRules": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/AmendmentRule" }
+    },
+    "inactivityRule": { "$ref": "#/$defs/InactivityRule" },
+    "dissolutionRule": { "$ref": "#/$defs/DissolutionRule" },
+    "vocabulary": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/VocabularyMapping" },
+      "description": "Organization labels mapped to stable canonical ids"
+    },
+    "openQuestions": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "$defs": {
+    "OrganizationIdentity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["legalName"],
+      "properties": {
+        "legalName": { "type": "string" },
+        "displayName": { "type": "string" },
+        "sector": { "type": "string" },
+        "theme": { "type": "string" },
+        "registeredOfficeCity": { "type": "string" },
+        "coopTypeLocalId": { "type": "string" }
+      }
+    },
+    "Mission": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["statement"],
+      "properties": {
+        "statement": { "type": "string" },
+        "protected": { "type": "boolean", "default": true },
+        "amendmentPowerId": { "type": "string" },
+        "source": { "type": "string", "enum": ["local_law", "mutua_safeguard", "organization_choice", "recommendation", "open_question", "optional_content"] },
+        "normative_level": { "type": "string", "enum": ["statute_reference", "articles", "charter", "bylaw", "policy", "resolution", "procedure", "guidance"] }
+      }
+    },
+    "MemberClass": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "canonical_id"],
+      "properties": {
+        "id": { "type": "string" },
+        "canonical_id": { "type": "string", "enum": ["worker", "user", "support", "producer", "investor_limited", "other"] },
+        "legal_label": { "type": "string" },
+        "organization_label": { "type": "string" },
+        "voting": { "type": "boolean", "default": true },
+        "countsInQuorum": { "type": "boolean", "default": true },
+        "patronageEligible": { "type": "boolean" },
+        "source": { "type": "string" },
+        "normative_level": { "type": "string" }
+      }
+    },
+    "GovernanceBody": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "canonical_id"],
+      "properties": {
+        "id": { "type": "string" },
+        "canonical_id": {
+          "type": "string",
+          "enum": ["general_assembly", "board", "executive_committee", "audit_committee", "special_committee", "other"]
+        },
+        "legal_label": { "type": "string" },
+        "organization_label": { "type": "string" },
+        "sizeMin": { "type": "integer", "minimum": 1 },
+        "sizeMax": { "type": "integer", "minimum": 1 },
+        "sizeTarget": { "type": "integer", "minimum": 1 },
+        "independentFrom": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Body ids this body must remain independent from"
+        }
+      }
+    },
+    "Role": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["canonical_id"],
+      "properties": {
+        "id": { "type": "string" },
+        "canonical_id": {
+          "type": "string",
+          "enum": [
+            "board.chair",
+            "board.vice_chair",
+            "board.secretary",
+            "board.treasurer",
+            "board.director",
+            "assembly.chair",
+            "committee.chair",
+            "other"
+          ]
+        },
+        "legal_label": { "type": "string" },
+        "organization_label": { "type": "string" },
+        "bodyId": { "type": "string" },
+        "sitsOnSupervisedBody": {
+          "type": "boolean",
+          "description": "If true while role is declared independent, contradiction"
+        }
+      }
+    },
+    "Power": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "ownerBodyCanonical", "reserved"],
+      "properties": {
+        "id": { "type": "string" },
+        "label": { "type": "string" },
+        "ownerBodyCanonical": { "type": "string" },
+        "reserved": { "type": "boolean" },
+        "delegable": { "type": "boolean", "default": false },
+        "threshold": {
+          "type": "object",
+          "properties": {
+            "type": { "type": "string" },
+            "value": { "type": "number" },
+            "basis": { "type": "string" }
+          }
+        },
+        "requiresRatificationBy": { "type": "string" },
+        "normative_level": { "type": "string" },
+        "source": { "type": "string" }
+      }
+    },
+    "DelegationRule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "fromBody", "toBody"],
+      "properties": {
+        "id": { "type": "string" },
+        "fromBody": { "type": "string" },
+        "toBody": { "type": "string" },
+        "scope": { "type": "string", "enum": ["general", "limited"] },
+        "excludedPowerIds": { "type": "array", "items": { "type": "string" } },
+        "normative_level": { "type": "string" },
+        "source": { "type": "string" }
+      }
+    },
+    "MeetingRule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "bodyId"],
+      "properties": {
+        "id": { "type": "string" },
+        "bodyId": { "type": "string" },
+        "noticeDays": { "type": "integer", "minimum": 0 },
+        "quorumFraction": { "type": "number", "minimum": 0, "maximum": 1 },
+        "quorumProtectedFraction": { "type": "number", "minimum": 0, "maximum": 1 },
+        "votingDefault": { "type": "string" },
+        "proxyAllowed": { "type": "boolean" },
+        "convocationAuthorityRole": { "type": "string" },
+        "alternateConvocationRole": { "type": "string" },
+        "normative_level": { "type": "string" },
+        "source": { "type": "string" }
+      }
+    },
+    "ContinuityBundle": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "termYears": { "type": "integer", "minimum": 1 },
+        "staggeredElections": { "type": "boolean" },
+        "maxRenewals": { "type": ["integer", "null"] },
+        "vacancyRules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": { "type": "string" },
+              "trigger": { "type": "string", "enum": ["single", "majority_board", "all_board", "chair"] },
+              "temporaryReplacement": { "type": "boolean" },
+              "cooptationRequiresRatification": { "type": "boolean" },
+              "appointmentAuthority": { "type": "string" },
+              "successionOrder": { "type": "array", "items": { "type": "string" } },
+              "normative_level": { "type": "string" },
+              "source": { "type": "string" }
+            },
+            "required": ["id", "trigger"]
+          }
+        },
+        "archiveCustodyRole": { "type": "string" },
+        "digitalAccessTransfer": { "type": "boolean" },
+        "bankingAuthorityTransfer": { "type": "boolean" },
+        "founderDeparturePlan": { "type": "boolean" }
+      }
+    },
+    "DueProcessBundle": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "conflictOfInterest": {
+          "type": "object",
+          "properties": {
+            "disclosureRequired": { "type": "boolean" },
+            "recusalRequired": { "type": "boolean" },
+            "normative_level": { "type": "string" },
+            "source": { "type": "string" }
+          }
+        },
+        "disciplinary": {
+          "type": "object",
+          "properties": {
+            "writtenNotice": { "type": "boolean" },
+            "factsDescribed": { "type": "boolean" },
+            "responseDelayDays": { "type": "integer" },
+            "rightToRespond": { "type": "boolean" },
+            "impartialDecider": { "type": "boolean" },
+            "reasonedDecision": { "type": "boolean" },
+            "proportionalSanction": { "type": "boolean" },
+            "appealDefined": { "type": "boolean" },
+            "confidentiality": { "type": "boolean" },
+            "recordKept": { "type": "boolean" },
+            "appealIndependent": { "type": "boolean" },
+            "normative_level": { "type": "string" },
+            "source": { "type": "string" }
+          }
+        },
+        "removal": {
+          "type": "object",
+          "properties": {
+            "noticeRequired": { "type": "boolean" },
+            "rightToBeHeard": { "type": "boolean" },
+            "ownerBody": { "type": "string" },
+            "normative_level": { "type": "string" },
+            "source": { "type": "string" }
+          }
+        }
+      }
+    },
+    "EmergencyBundle": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "holderRoleOrBody": { "type": "string" },
+        "scope": { "type": "string" },
+        "requiresRatification": { "type": "boolean" },
+        "ratificationBody": { "type": "string" },
+        "ratificationDays": { "type": "integer" },
+        "lapseIfNotRatified": { "type": "boolean" },
+        "normative_level": { "type": "string" },
+        "source": { "type": "string" }
+      }
+    },
+    "FinancialControl": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id"],
+      "properties": {
+        "id": { "type": "string" },
+        "label": { "type": "string" },
+        "dualSignature": { "type": "boolean" },
+        "budgetApprovalBody": { "type": "string" },
+        "normative_level": { "type": "string" },
+        "source": { "type": "string" }
+      }
+    },
+    "PolicyModule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "category", "voluntary"],
+      "properties": {
+        "id": { "type": "string" },
+        "category": {
+          "type": "string",
+          "enum": [
+            "financial", "partnerships", "conflicts", "procurement",
+            "environment", "communications", "privacy", "technology",
+            "conduct", "safety", "other"
+          ]
+        },
+        "title": { "type": "string" },
+        "requiredByLaw": { "type": "boolean", "default": false },
+        "recommendedByMutua": { "type": "boolean", "default": false },
+        "voluntary": { "type": "boolean" },
+        "adoptionBody": { "type": "string" },
+        "amendmentBody": { "type": "string" },
+        "normative_level": {
+          "type": "string",
+          "enum": ["policy", "procedure", "guidance", "bylaw"]
+        },
+        "reviewDate": { "type": "string" },
+        "cannotCaptureMission": { "type": "boolean", "default": true },
+        "contentSummary": { "type": "string" }
+      }
+    },
+    "DocumentHierarchyEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["level", "rank"],
+      "properties": {
+        "level": {
+          "type": "string",
+          "enum": [
+            "applicable_law",
+            "articles",
+            "charter",
+            "bylaw",
+            "policy",
+            "resolution",
+            "procedure",
+            "guidance"
+          ]
+        },
+        "rank": { "type": "integer", "minimum": 1 },
+        "label": { "type": "string" },
+        "prevailsOverLower": { "type": "boolean", "default": true }
+      }
+    },
+    "AmendmentRule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "targetLevel", "ownerBody"],
+      "properties": {
+        "id": { "type": "string" },
+        "targetLevel": { "type": "string" },
+        "ownerBody": { "type": "string" },
+        "threshold": { "type": "object" },
+        "boardMaySelfLimit": {
+          "type": "boolean",
+          "description": "If true, board can amend rules that limit itself — often a contradiction"
+        },
+        "source": { "type": "string" },
+        "normative_level": { "type": "string" }
+      }
+    },
+    "InactivityRule": {
+      "type": "object",
+      "properties": {
+        "defined": { "type": "boolean" },
+        "triggerMonths": { "type": "integer" },
+        "consequence": { "type": "string" },
+        "revivalProcedure": { "type": "boolean" },
+        "normative_level": { "type": "string" },
+        "source": { "type": "string" }
+      }
+    },
+    "DissolutionRule": {
+      "type": "object",
+      "properties": {
+        "defined": { "type": "boolean" },
+        "ownerBody": { "type": "string" },
+        "assetDestinationDefined": { "type": "boolean" },
+        "assetDestination": { "type": "string" },
+        "threshold": { "type": "object" },
+        "normative_level": { "type": "string" },
+        "source": { "type": "string" }
+      }
+    },
+    "VocabularyMapping": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["canonical_id"],
+      "properties": {
+        "canonical_id": { "type": "string" },
+        "legal_label": { "type": "string" },
+        "organization_label": { "type": "string" },
+        "usedInOfficialFilings": { "type": "boolean", "default": false }
+      }
+    }
+  }
+}
