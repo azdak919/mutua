@@ -41,7 +41,13 @@
       groups: ' countries'
     }
   };
-  function t(key) { return copy[MutuaDesign.locale][key]; }
+  function lang() { return MutuaDesign.language || MutuaDesign.locale; }
+  // Autres langues : la table du site, clé = texte anglais (assets/i18n/site/<langue>.js).
+  function t(key) {
+    var l = lang();
+    if (l === 'fr' || l === 'en' || !MutuaDesign.t) return copy[MutuaDesign.locale][key];
+    return MutuaDesign.t(copy.en[key]);
+  }
   function normalize(value) {
     return String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   }
@@ -57,7 +63,7 @@
   function countryLabel(code) {
     try {
       return typeof Intl.DisplayNames === 'function'
-        ? new Intl.DisplayNames([MutuaDesign.locale], { type: 'region' }).of(code)
+        ? new Intl.DisplayNames([lang()], { type: 'region' }).of(code)
         : code;
     } catch (_) { return code; }
   }
@@ -79,7 +85,7 @@
     var fr = MutuaDesign.locale === 'fr';
     var testing = inTest(entry);
     return '<span class="badge ml-2" data-variant="' + (testing ? 'outline' : 'primary') +
-      '" data-status="' + (testing ? 'test' : 'ready') + '">' + (testing ? (fr ? 'En test' : 'In testing') : (fr ? 'Prêt' : 'Ready')) + '</span>';
+      '" data-status="' + (testing ? 'test' : 'ready') + '">' + (testing ? MutuaDesign.t('In testing', 'En test') : MutuaDesign.t('Ready', 'Prêt')) + '</span>';
   }
   function sourceUrl(entry) {
     return entry.source_url || (entry.law && entry.law.source_url) || '';
@@ -154,7 +160,7 @@
     var src = sourceUrl(entry);
     var soon = entry.publication && entry.publication.visible_in_studio === false;
     var actions = soon
-      ? '<span class="text-sm text-muted-foreground">' + (MutuaDesign.locale === 'fr' ? 'Bientôt' : 'Coming soon') + '</span>'
+      ? '<span class="text-sm text-muted-foreground">' + MutuaDesign.t('Coming soon', 'Bientôt') + '</span>'
       : '<a class="btn h-9 px-4" href="' + studioUrl(entry) + '">' + t('open') + '</a>';
     if (src) {
       actions += '<a class="btn h-9 px-3" data-variant="ghost" href="' + e(src) +
@@ -183,7 +189,7 @@
     } else {
       Array.from(groups.keys()).sort(function (a, b) {
         var c = window.MutuaPlaces ? MutuaPlaces.country : countryLabel;
-        return String(c(a)).localeCompare(String(c(b)), MutuaDesign.locale);
+        return String(c(a)).localeCompare(String(c(b)), lang());
       }).forEach(function (country) {
         var details = document.createElement('details');
         details.className = 'group rounded-xl border bg-card px-5';
@@ -195,7 +201,8 @@
       });
     }
     ui.results.setAttribute('aria-busy', 'false');
-    ui.count.textContent = state.filtered.length + (state.filtered.length === 1 ? t('place') : t('places')) +
+    if (lang() !== 'fr' && lang() !== 'en') ui.count.textContent = MutuaDesign.t('Places: {n} · Countries: {g}', null, { n: state.filtered.length, g: groups.size });
+    else ui.count.textContent = state.filtered.length + (state.filtered.length === 1 ? t('place') : t('places')) +
       ' · ' + groups.size + (groups.size === 1 ? t('group') : t('groups'));
     ui.more.hidden = state.limit >= state.filtered.length;
   }
@@ -219,7 +226,7 @@
       filter();
     } catch (error) {
       ui.results.setAttribute('aria-busy', 'false');
-      ui.results.innerHTML = '<p class="text-sm text-destructive">' + (MutuaDesign.locale === 'fr' ? 'Liste indisponible. Réessayez dans un instant.' : 'List unavailable. Please try again shortly.') + '</p>';
+      ui.results.innerHTML = '<p class="text-sm text-destructive">' + MutuaDesign.t('List unavailable. Please try again shortly.', 'Liste indisponible. Réessayez dans un instant.') + '</p>';
       ui.count.textContent = '—';
     }
     var controls = [ui.query, ui.level].filter(Boolean);
