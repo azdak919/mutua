@@ -1,7 +1,7 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-10-28T09:52:43+00:00",
-  "source_commit": "b5bf340e7fddff506bbb4d4265992c4b28151d67",
+  "generated_at": "2026-10-29T16:38:12+00:00",
+  "source_commit": "3d146a3cd0c63225ef1a40cf150f6a59181e9e54",
   "bots": [
     {
       "id": "bot-automerge-structural",
@@ -12,16 +12,6 @@
       "repository": "mutua-ops",
       "review_required": false,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/bot-automerge-structural.yml"
-    },
-    {
-      "id": "concordance-bot",
-      "file": ".github/workflows/concordance-bot.yml",
-      "status": "unknown",
-      "last_run": null,
-      "duration": null,
-      "repository": "mutua-ops",
-      "review_required": false,
-      "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/concordance-bot.yml"
     },
     {
       "id": "dco",
@@ -52,86 +42,6 @@
       "repository": "mutua-ops",
       "review_required": false,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/global-runtime.yml"
-    },
-    {
-      "id": "hygiene-bot",
-      "file": ".github/workflows/hygiene-bot.yml",
-      "status": "unknown",
-      "last_run": null,
-      "duration": null,
-      "repository": "mutua-ops",
-      "review_required": false,
-      "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/hygiene-bot.yml"
-    },
-    {
-      "id": "intent-propagation-bot",
-      "file": ".github/workflows/intent-propagation-bot.yml",
-      "status": "unknown",
-      "last_run": null,
-      "duration": null,
-      "repository": "mutua-ops",
-      "review_required": false,
-      "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/intent-propagation-bot.yml"
-    },
-    {
-      "id": "language-compliance-bot",
-      "file": ".github/workflows/language-compliance-bot.yml",
-      "status": "unknown",
-      "last_run": null,
-      "duration": null,
-      "repository": "mutua-ops",
-      "review_required": false,
-      "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/language-compliance-bot.yml"
-    },
-    {
-      "id": "meta-bot",
-      "file": ".github/workflows/meta-bot.yml",
-      "status": "unknown",
-      "last_run": null,
-      "duration": null,
-      "repository": "mutua-ops",
-      "review_required": false,
-      "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/meta-bot.yml"
-    },
-    {
-      "id": "peer-adapt-bot",
-      "file": ".github/workflows/peer-adapt-bot.yml",
-      "status": "unknown",
-      "last_run": null,
-      "duration": null,
-      "repository": "mutua-ops",
-      "review_required": false,
-      "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/peer-adapt-bot.yml"
-    },
-    {
-      "id": "release-bot",
-      "file": ".github/workflows/release-bot.yml",
-      "status": "unknown",
-      "last_run": null,
-      "duration": null,
-      "repository": "mutua-ops",
-      "review_required": false,
-      "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/release-bot.yml"
-    },
-    {
-      "id": "repo-health-bot",
-      "file": ".github/workflows/repo-health-bot.yml",
-      "status": "unknown",
-      "last_run": null,
-      "duration": null,
-      "repository": "mutua-ops",
-      "review_required": false,
-      "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/repo-health-bot.yml"
-    },
-    {
-      "id": "sovereign-bot",
-      "file": ".github/workflows/sovereign-bot.yml",
-      "status": "unknown",
-      "last_run": null,
-      "duration": null,
-      "repository": "mutua-ops",
-      "review_required": false,
-      "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/sovereign-bot.yml"
     },
     {
       "id": "verification",
