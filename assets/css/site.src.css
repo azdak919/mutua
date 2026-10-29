@@ -12,6 +12,22 @@
   a { text-decoration: none; }
 }
 @layer components {
+  .orientation-host[hidden], .orientation [hidden] { display: none; }
+  .orientation { @apply rounded-xl border bg-card p-5; }
+  .orientation__summary { @apply cursor-pointer font-medium; }
+  .orientation__form { @apply mt-4 grid gap-5; }
+  .orientation__intro { @apply text-sm text-muted-foreground; }
+  .orientation__q { @apply m-0 grid gap-1.5 border-0 p-0; }
+  .orientation__label { @apply mb-1 text-sm font-medium; }
+  .orientation__opt { @apply flex items-start gap-2 text-sm; }
+  .orientation__opt input { @apply mt-0.5; }
+  .orientation__error { @apply text-sm text-destructive; }
+  .orientation__submit, .orientation__go, .orientation__pick, .orientation__restart { @apply justify-self-start; }
+  .orientation__result { @apply mt-5 grid gap-3; }
+  .orientation__card { @apply grid gap-1 rounded-lg border p-4; }
+  .orientation__kicker { @apply text-xs uppercase tracking-wide text-muted-foreground; }
+  .orientation__type { @apply font-semibold; }
+  .orientation__why { @apply text-sm; }
   .m-skip-link { @apply sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-md focus:bg-background focus:px-3 focus:py-2 focus:shadow-md; }
   .m-loading { @apply text-sm text-muted-foreground; }
   .site-nav[data-open='true'] { @apply absolute top-16 right-0 left-0 m-0 flex flex-col items-stretch gap-1 border-b bg-background p-3 shadow-md; }
