@@ -1,4 +1,4 @@
-/** SPDX-License-Identifier: MPL-2.0 */
+/** SPDX-License-Identifier: Apache-2.0 */
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';

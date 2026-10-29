@@ -1,4 +1,4 @@
-/** SPDX-License-Identifier: MPL-2.0 */
+/** SPDX-License-Identifier: Apache-2.0 */
 import assert from 'node:assert/strict';
 
 export const base = process.env.MUTUA_TEST_BASE || 'http://127.0.0.1:4180';

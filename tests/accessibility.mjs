@@ -1,4 +1,4 @@
-/** SPDX-License-Identifier: MPL-2.0 */
+/** SPDX-License-Identifier: Apache-2.0 */
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 import AxeBuilder from '@axe-core/playwright';

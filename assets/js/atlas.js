@@ -1,4 +1,4 @@
-/** SPDX-License-Identifier: MPL-2.0 */
+/** SPDX-License-Identifier: Apache-2.0 */
 /**
  * Atlas — peer equity: every place equal.
  * Soft transparency: base | enriched. Official source always one click when known.

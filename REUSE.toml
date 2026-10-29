@@ -1,0 +1,21 @@
+version = 1
+SPDX-PackageName = "mutua"
+SPDX-PackageDownloadLocation = "https://github.com/azdak919/mutua"
+
+[[annotations]]
+path = ["*.html", "assets/**/*.css", "assets/**/*.js", "tests/**", "scripts/**", "package.json", "package-lock.json", ".github/**", ".gitignore", "spec/schemas/**", "spec/00_CORE/*.json", "ecosystem.yaml"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "azdak919"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["**/*.md", "docs/**", "spec/**/*.md", "spec/02_LEGAL/.gitkeep", "adopters/**", "assets/data/**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "azdak919"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["LICENSE", "LICENSES/**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "Auteurs respectifs des licences"
+SPDX-License-Identifier = "LicenseRef-Not-Copyrightable"
