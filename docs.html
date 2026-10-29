@@ -3,99 +3,85 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Par où commencer selon votre situation.">
   <title>Aide — Mutua</title>
-  <link rel="stylesheet" href="assets/design-system/mutua.css">
+  <link rel="stylesheet" href="assets/css/site.css">
   <script src="assets/design-system/mutua.js" defer></script>
 </head>
-<body>
-<a class="m-skip-link" href="#main">Aller au contenu</a>
-<header class="m-topnav"><div class="m-topnav__inner">
-  <a class="m-brand" href="./"><span class="m-brand__mark">M</span>Mutua</a>
-  <button class="m-button m-button--secondary m-icon-button m-nav-toggle" data-nav-toggle aria-controls="main-nav" aria-expanded="false">☰</button>
-  <nav class="m-nav" id="main-nav" aria-label="Navigation principale">
-    <a href="create.html">Créer</a>
-    <a href="atlas.html">Atlas</a>
-    <a href="docs.html" aria-current="page">Aide</a>
-    <a href="standard.html">Comprendre</a>
-  </nav>
-</div></header>
-<main class="m-main" id="main">
-  <span class="m-eyebrow">Documentation par besoin</span>
-  <h1>Que cherchez-vous à accomplir?</h1>
-  <p class="m-section__intro">Choisissez votre situation. Chaque guide dit d’où partir, ce que vous obtenez, et les pièges à éviter.</p>
-
-  <div class="m-grid m-grid--2" style="margin-top:2rem">
-    <details class="m-card" open>
-      <summary><strong>Je crée une coopérative</strong></summary>
-      <dl class="m-summary-list">
-        <div><dt>Objectif</dt><dd>Transformer un projet collectif en dossier cohérent.</dd></div>
-        <div><dt>Prérequis</dt><dd>Territoire de constitution et premières personnes fondatrices.</dd></div>
-        <div><dt>Étapes</dt><dd>Choisir le lieu → répondre aux questions → lancer le contrôle de résilience → exporter → faire relire.</dd></div>
-        <div><dt>Résultat</dt><dd>Un document maître à faire valider par un pro.</dd></div>
-        <div><dt>Erreur fréquente</dt><dd>Confondre le dossier Mutua avec un dépôt officiel ou un avis juridique.</dd></div>
-      </dl>
-      <a class="m-button" href="create.html">Commencer</a>
-    </details>
-
-    <details class="m-card">
-      <summary><strong>J’accompagne des fondateurs</strong></summary>
-      <dl class="m-summary-list">
-        <div><dt>Objectif</dt><dd>Préparer un atelier et situer le territoire.</dd></div>
-        <div><dt>Prérequis</dt><dd>Lieu envisagé et activité coopérative.</dd></div>
-        <div><dt>Étapes</dt><dd>Filtrer l’Atlas, ouvrir la fiche, vérifier la source officielle, lancer le parcours.</dd></div>
-        <div><dt>Résultat</dt><dd>Limites et prochaines actions explicites pour le groupe.</dd></div>
-        <div><dt>Erreur fréquente</dt><dd>Présenter le dossier comme « déjà légal » sans relecture locale.</dd></div>
-      </dl>
-      <a class="m-button" href="atlas.html">Explorer l’Atlas</a>
-    </details>
-
-    <details class="m-card">
-      <summary><strong>Je révise un dossier (juriste / notaire / conseiller)</strong></summary>
-      <dl class="m-summary-list">
-        <div><dt>Objectif</dt><dd>Distinguer loi locale, garde-fous Mutua, choix des fondateurs et questions ouvertes.</dd></div>
-        <div><dt>Prérequis</dt><dd>Dossier exporté et compétence sur le territoire.</dd></div>
-        <div><dt>Étapes</dt><dd>Vérifier la source officielle, la date, la provenance technique en fin de dossier, puis chaque couche.</dd></div>
-        <div><dt>Résultat</dt><dd>Commentaires traçables avant dépôt.</dd></div>
-        <div><dt>Erreur fréquente</dt><dd>Valider sans consulter la source officielle du territoire.</dd></div>
-      </dl>
-      <a class="m-button" href="outputs.html">Comprendre les sorties</a>
-    </details>
-
-    
-
-    <details class="m-card" id="jurisdiction">
-      <summary><strong>Je contribue un territoire (communauté / mainteneur)</strong></summary>
-      <dl class="m-summary-list">
-        <div><dt>Objectif</dt><dd>Enrichir le droit local sans inventer de règles.</dd></div>
-        <div><dt>Prérequis</dt><dd>Source officielle et relecture humaine.</dd></div>
-        <div><dt>Étapes</dt><dd>Voir la page Communauté — les projections générées ne se corrigent pas à la main.</dd></div>
-        <div><dt>Erreur fréquente</dt><dd>Éditer un fichier généré au lieu de la source du territoire.</dd></div>
-      </dl>
-      <a class="m-button" href="contribute.html">Aller à la communauté</a>
-    </details>
-
-    <details class="m-card">
-      <summary><strong>Je suis développeur ou mainteneur technique</strong></summary>
-      <dl class="m-summary-list">
-        <div><dt>Objectif</dt><dd>Évoluer Studio, bots ou Standard sans casser le parcours fondateur.</dd></div>
-        <div><dt>Étapes</dt><dd>Page Communauté + espace Technique (Forge) pour les signaux d’usine.</dd></div>
-        <div><dt>Erreur fréquente</dt><dd>Exposer du jargon technique dans le parcours fondateur.</dd></div>
-      </dl>
-      <a class="m-button m-button--secondary" href="contribute.html">Communauté</a>
-      <a class="m-button m-button--quiet" href="forge.html">Espace technique</a>
-    </details>
+<body class="bg-background text-foreground antialiased">
+<a class="m-skip-link" href="#main" data-fr="Aller au contenu" data-en="Skip to content">Aller au contenu</a>
+<header class="sticky top-0 z-40 border-b bg-background/85 backdrop-blur">
+  <div class="mx-auto flex h-16 max-w-6xl items-center gap-4 px-4 md:px-6">
+    <a class="flex items-center gap-2.5 font-semibold" href="./"><span class="grid size-8 place-items-center rounded-lg bg-primary text-sm text-primary-foreground" aria-hidden="true">M</span>Mutua</a>
+    <nav id="main-nav" class="site-nav ml-4 hidden items-center gap-1 md:flex" aria-label="Navigation principale"><a class="rounded-md px-3 py-2 text-sm text-muted-foreground hover:bg-muted hover:text-foreground" href="index.html#etapes" data-fr="Comment ça marche" data-en="How it works">Comment ça marche</a><a class="rounded-md px-3 py-2 text-sm text-muted-foreground hover:bg-muted hover:text-foreground" href="territoires.html" data-fr="Territoires" data-en="Places">Territoires</a><a class="rounded-md px-3 py-2 text-sm text-muted-foreground hover:bg-muted hover:text-foreground !text-foreground font-medium" href="docs.html" aria-current="page" data-fr="Aide" data-en="Help">Aide</a></nav>
+    <div class="ml-auto flex items-center gap-1">
+      <button class="btn h-8 px-2.5 text-[0.8rem]" data-variant="ghost" type="button" data-locale-toggle>English</button>
+      <button class="btn size-8 px-0" data-variant="ghost" type="button" data-theme-toggle aria-label="Thème">☾</button>
+      <a class="btn ml-1 h-9 px-4 max-sm:hidden" href="https://azdak919.github.io/mutua-studio/" data-fr="Commencer" data-en="Get started">Commencer</a>
+      <button class="btn size-9 px-0 md:hidden" data-variant="outline" type="button" data-nav-toggle aria-controls="main-nav" aria-expanded="false" aria-label="Menu">☰</button>
+    </div>
   </div>
+</header>
+<main id="main" class="mx-auto w-full max-w-6xl px-4 py-12 md:px-6 md:py-16">
+  <h1 class="text-3xl font-semibold tracking-tight md:text-5xl" data-fr="Comment pouvons-nous aider ?" data-en="How can we help?">Comment pouvons-nous aider ?</h1>
+  <p class="mt-3 text-lg text-muted-foreground" data-fr="Choisissez votre situation." data-en="Pick your situation.">Choisissez votre situation.</p>
+  <div class="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3"><div class="flex flex-col gap-3 rounded-xl border bg-card p-6">
+      <h2 class="text-lg font-semibold" data-fr="Je crée une coopérative" data-en="I am starting a co-op">Je crée une coopérative</h2>
+      <p class="text-sm leading-relaxed text-muted-foreground" data-fr="Choisissez votre territoire, répondez aux cinq étapes, puis téléchargez vos documents. Prévoyez environ une heure avec votre groupe." data-en="Pick your place, answer the five steps, then download your documents. Plan about an hour with your group.">Choisissez votre territoire, répondez aux cinq étapes, puis téléchargez vos documents. Prévoyez environ une heure avec votre groupe.</p>
+      <a class="btn mt-auto h-9 w-fit px-4" href="https://azdak919.github.io/mutua-studio/" data-fr="Commencer" data-en="Get started">Commencer</a>
+    </div><div class="flex flex-col gap-3 rounded-xl border bg-card p-6">
+      <h2 class="text-lg font-semibold" data-fr="J’accompagne un groupe" data-en="I support a group">J’accompagne un groupe</h2>
+      <p class="text-sm leading-relaxed text-muted-foreground" data-fr="Ouvrez la fiche du territoire pour voir la loi applicable et son lien officiel, puis faites le parcours ensemble à l’écran." data-en="Open the place page to see the applicable law and its official link, then go through the journey together on screen.">Ouvrez la fiche du territoire pour voir la loi applicable et son lien officiel, puis faites le parcours ensemble à l’écran.</p>
+      <a class="btn mt-auto h-9 w-fit px-4" data-variant="outline" href="territoires.html" data-fr="Voir les territoires" data-en="See the places">Voir les territoires</a>
+    </div><div class="flex flex-col gap-3 rounded-xl border bg-card p-6">
+      <h2 class="text-lg font-semibold" data-fr="Je relis un dossier" data-en="I review a file">Je relis un dossier</h2>
+      <p class="text-sm leading-relaxed text-muted-foreground" data-fr="Chaque document indique la loi suivie, sa date et la source officielle. Les choix du groupe et les protections incluses y sont distingués." data-en="Each document states the law followed, its date and the official source. The group’s choices and the built-in protections are shown separately.">Chaque document indique la loi suivie, sa date et la source officielle. Les choix du groupe et les protections incluses y sont distingués.</p>
+      <a class="btn mt-auto h-9 w-fit px-4" data-variant="outline" href="https://azdak919.github.io/mutua-studio/" data-fr="Ouvrir le Studio" data-en="Open the Studio">Ouvrir le Studio</a>
+    </div><div class="flex flex-col gap-3 rounded-xl border bg-card p-6">
+      <h2 class="text-lg font-semibold" data-fr="Mon territoire manque" data-en="My place is missing">Mon territoire manque</h2>
+      <p class="text-sm leading-relaxed text-muted-foreground" data-fr="Dites-nous lequel : nous ajoutons les territoires à partir de leurs lois officielles." data-en="Tell us which one: we add places from their official laws.">Dites-nous lequel : nous ajoutons les territoires à partir de leurs lois officielles.</p>
+      <a class="btn mt-auto h-9 w-fit px-4" data-variant="outline" href="https://github.com/azdak919/mutua/issues" data-fr="Proposer un territoire" data-en="Suggest a place">Proposer un territoire</a>
+    </div><div class="flex flex-col gap-3 rounded-xl border bg-card p-6" id="contribuer">
+      <h2 class="text-lg font-semibold" data-fr="Je veux contribuer" data-en="I want to contribute">Je veux contribuer</h2>
+      <p class="text-sm leading-relaxed text-muted-foreground" data-fr="Le code est ouvert. Les améliorations passent par des demandes de modification sur GitHub." data-en="The code is open. Improvements go through pull requests on GitHub.">Le code est ouvert. Les améliorations passent par des demandes de modification sur GitHub.</p>
+      <a class="btn mt-auto h-9 w-fit px-4" data-variant="outline" href="https://github.com/azdak919/mutua" data-fr="Voir le code source" data-en="See the source code">Voir le code source</a>
+    </div></div>
+  <section class="mt-16 max-w-3xl">
+    <h2 class="text-2xl font-semibold tracking-tight" data-fr="Questions fréquentes" data-en="FAQ">Questions fréquentes</h2>
+    <div class="mt-6 flex flex-col gap-3"><details class="group rounded-xl border bg-card px-5 py-4">
+          <summary class="flex items-center justify-between gap-4 font-medium"><span data-fr="Combien ça coûte ?" data-en="How much does it cost?">Combien ça coûte ?</span><span class="text-muted-foreground transition-transform group-open:rotate-45" aria-hidden="true">+</span></summary>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground" data-fr="Rien. Mutua est gratuit, sans abonnement et sans publicité." data-en="Nothing. Mutua is free, with no subscription and no ads.">Rien. Mutua est gratuit, sans abonnement et sans publicité.</p>
+        </details><details class="group rounded-xl border bg-card px-5 py-4">
+          <summary class="flex items-center justify-between gap-4 font-medium"><span data-fr="Où vont mes réponses ?" data-en="Where do my answers go?">Où vont mes réponses ?</span><span class="text-muted-foreground transition-transform group-open:rotate-45" aria-hidden="true">+</span></summary>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground" data-fr="Nulle part : elles restent sur votre appareil. Vous pouvez reprendre plus tard sur le même navigateur." data-en="Nowhere: they stay on your device. You can pick up later in the same browser.">Nulle part : elles restent sur votre appareil. Vous pouvez reprendre plus tard sur le même navigateur.</p>
+        </details><details class="group rounded-xl border bg-card px-5 py-4">
+          <summary class="flex items-center justify-between gap-4 font-medium"><span data-fr="Quels territoires sont offerts ?" data-en="Which places are covered?">Quels territoires sont offerts ?</span><span class="text-muted-foreground transition-transform group-open:rotate-45" aria-hidden="true">+</span></summary>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground" data-fr="Toutes les provinces canadiennes, les États américains, plusieurs pays d’Europe et d’ailleurs. Consultez la liste complète." data-en="All Canadian provinces, the US states, several countries in Europe and beyond. See the full list.">Toutes les provinces canadiennes, les États américains, plusieurs pays d’Europe et d’ailleurs. Consultez la liste complète.</p>
+        </details><details class="group rounded-xl border bg-card px-5 py-4">
+          <summary class="flex items-center justify-between gap-4 font-medium"><span data-fr="Puis-je modifier les documents ensuite ?" data-en="Can I edit the documents afterwards?">Puis-je modifier les documents ensuite ?</span><span class="text-muted-foreground transition-transform group-open:rotate-45" aria-hidden="true">+</span></summary>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground" data-fr="Oui. Vous recevez un fichier modifiable en plus du PDF, pour l’adapter avec votre groupe." data-en="Yes. You get an editable file as well as the PDF, to adapt with your group.">Oui. Vous recevez un fichier modifiable en plus du PDF, pour l’adapter avec votre groupe.</p>
+        </details></div>
+  </section>
 </main>
-<footer class="m-footer"><div class="m-footer__inner">
-  <span>© Mutua toujours</span>
-  <nav aria-label="Liens secondaires">
-    <a href="outputs.html">Vos documents</a>
-    <a href="governance.html">Confiance</a>
-    <a href="contribute.html">Communauté</a>
-    <a href="status.html">État du service</a>
-    <a href="forge.html">Technique</a>
-    <a href="licensing.html">Licences</a>
-  </nav>
-</div></footer>
+<footer class="border-t bg-muted/30">
+  <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 md:grid-cols-[1.5fr_1fr_1fr] md:px-6">
+    <div class="flex flex-col gap-3">
+      <a class="flex items-center gap-2.5 font-semibold" href="./"><span class="grid size-8 place-items-center rounded-lg bg-primary text-sm text-primary-foreground" aria-hidden="true">M</span>Mutua</a>
+      <p class="max-w-xs text-sm text-muted-foreground" data-fr="Les statuts de votre coopérative, en cinq étapes. Gratuit et ouvert à tous." data-en="Your co-op’s bylaws in five steps. Free and open to everyone.">Les statuts de votre coopérative, en cinq étapes. Gratuit et ouvert à tous.</p>
+    </div>
+    <nav class="flex flex-col gap-2 text-sm" aria-label="Produit">
+      <p class="font-medium" data-fr="Produit" data-en="Product">Produit</p>
+      <a class="text-muted-foreground hover:text-foreground" href="https://azdak919.github.io/mutua-studio/" data-fr="Commencer" data-en="Get started">Commencer</a>
+      <a class="text-muted-foreground hover:text-foreground" href="territoires.html" data-fr="Territoires" data-en="Places">Territoires</a>
+      <a class="text-muted-foreground hover:text-foreground" href="docs.html" data-fr="Aide" data-en="Help">Aide</a>
+    </nav>
+    <nav class="flex flex-col gap-2 text-sm" aria-label="Projet">
+      <p class="font-medium" data-fr="Projet" data-en="Project">Projet</p>
+      <a class="text-muted-foreground hover:text-foreground" href="licensing.html" data-fr="Licences et crédits" data-en="Licences and credits">Licences et crédits</a>
+      <a class="text-muted-foreground hover:text-foreground" href="https://github.com/azdak919/mutua" data-fr="Code source" data-en="Source code">Code source</a>
+    </nav>
+  </div>
+  <div class="mx-auto max-w-6xl border-t px-4 py-5 text-xs text-muted-foreground md:px-6">© Mutua</div>
+</footer>
 </body>
 </html>
