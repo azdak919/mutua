@@ -142,7 +142,7 @@
       if (f.level && level(entry) !== f.level) return false;
       if (!f.q) return true;
       var c = window.MutuaPlaces ? MutuaPlaces.country(entry.country) : countryLabel(entry.country);
-      return normalize([entry.id, entry.country, c, entry.leaf_path, localizedName(entry), entry.law_name].join(' ')).includes(f.q);
+      return normalize([entry.id, entry.country, c, entry.leaf_path, localizedName(entry), entry.law_name].concat(Object.values(entry.names || {})).join(' ')).includes(f.q);
     });
     state.limit = 100;
     updateUrl(f);
