@@ -1,17 +1,17 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-10-28T09:52:43+00:00",
+  "generated_at": "2026-10-29T16:31:30+00:00",
   "sources": {
-    "mutua": "78ab04d7ab7345c94882dbb5c8eda46440b2bb33",
-    "mutua-spec": "4ed71d8d86e249a8a4ed475e8633f24cccca600a",
-    "mutua-jurisdictions": "46bfaf5958a2df4def954f6b16d99c15c15c5476",
-    "mutua-studio": "49132c8cf115d32ad83cfbab171ab3ff7496666b",
-    "mutua-ops": "b5bf340e7fddff506bbb4d4265992c4b28151d67"
+    "mutua": "bfef3f3a26b1883a398aa63545ae1de6f2b19fb6",
+    "mutua-spec": "bfef3f3a26b1883a398aa63545ae1de6f2b19fb6",
+    "mutua-jurisdictions": "02624c43a0f59bda1666fa5ed4e068fa3d238349",
+    "mutua-studio": "a14b8a6b81577768ff72b74b8ff1eb8039717a42",
+    "mutua-ops": "d2ec05b4af8aa7107ea5fa2dc646e05108ab7604"
   },
   "standard": {
     "schema_version": "1",
-    "generated_at": "2026-10-28T09:52:43+00:00",
-    "source_commit": "4ed71d8d86e249a8a4ed475e8633f24cccca600a",
+    "generated_at": "2026-10-29T16:31:30+00:00",
+    "source_commit": "bfef3f3a26b1883a398aa63545ae1de6f2b19fb6",
     "version": "1.x",
     "spec_compat": ">=1.0 <2.0",
     "schemas": 3,
@@ -22,17 +22,17 @@
     "repository": "mutua-spec"
   },
   "jurisdictions": {
-    "total": 95,
+    "total": 155,
     "grades": {
-      "total": 95,
-      "peer": 95,
+      "total": 155,
+      "peer": 155,
       "SX": 0,
-      "ready": 95
+      "ready": 155
     }
   },
   "packs": {
-    "total": 95,
-    "ready": 95,
+    "total": 155,
+    "ready": 155,
     "incomplete": 0
   },
   "studio": {
@@ -40,13 +40,13 @@
     "release": "static-main"
   },
   "forge": {
-    "workflows": 14,
+    "workflows": 5,
     "remote_health": "unknown"
   },
   "security": {
     "dco": {
       "mutua": "present",
-      "mutua-spec": "present",
+      "mutua-spec": "missing",
       "mutua-jurisdictions": "present",
       "mutua-studio": "present",
       "mutua-ops": "present"

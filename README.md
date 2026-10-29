@@ -5,6 +5,19 @@
 
 Mutua est l’infrastructure ouverte qui aide à concevoir une coopérative sous la loi de son lieu, avec des règles cohérentes, une maturité honnête et une résistance à la capture.
 
+## Fonctionnalités (v1.0.0)
+
+- **155 territoires** dans l'Atlas, dont les 17 communautés autonomes espagnoles et les provinces, États et Länder qui ont leur propre loi ; chacun affiche « Prêt » ou « En test ». Seul `<J>/publication.json` masque un territoire.
+- **Questionnaire d'orientation** : 6 à 10 questions, recommande le type de coop permis par la loi locale.
+- **Interface multilingue** : s'ouvre dans la langue de la juridiction ; 38 langues, droite à gauche pour l'arabe et l'hébreu ; anglais et français en option.
+- **Documents dans la langue de la juridiction** (fr, en, es, de, it, nl, pt ; d'autres suivent), annexes en français et en anglais en option.
+- **Avis juridique unique en page 2**, dans la langue de la juridiction, puis en français, puis en anglais.
+- **Minimums légaux** (convocation, quorum, conseil) et **fondateurs nommés** avec signatures.
+- **Lois archivées article par article**, avec la source et le lien officiel.
+- **Audit PDF automatique** de toutes les juridictions en CI.
+- **Basecoat + Tailwind CSS v4**.
+- Auteur : **Charles Tison** <charles@tison.pro>. Historique : [CHANGELOG.md](./CHANGELOG.md).
+
 ## Start here
 
 | Step | Link |
@@ -15,7 +28,7 @@ Mutua est l’infrastructure ouverte qui aide à concevoir une coopérative sous
 | Stewards / succession | [`STEWARDS.md`](./STEWARDS.md) |
 | Governance | [`GOVERNANCE.md`](./GOVERNANCE.md) |
 | Focus group protocol | [`docs/FOCUS-GROUP-PROTOCOL.md`](./docs/FOCUS-GROUP-PROTOCOL.md) |
-| Atlas | [`atlas.html`](./atlas.html) |
+| Atlas | [`territoires.html`](./territoires.html) — voir [`docs/atlas.md`](./docs/atlas.md) |
 | Studio | https://azdak919.github.io/mutua-studio/ |
 | Statut public | [`status.html`](./status.html) |
 | Dashboard technique | [`forge.html`](./forge.html) |

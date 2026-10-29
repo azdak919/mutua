@@ -1,5 +1,6 @@
 {
   "name": "mutua-ecosystem-ui-tests",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -18,7 +19,10 @@
     "build:hub-index": "node scripts/build-hub-index.mjs",
     "check:hub-index": "node scripts/build-hub-index.mjs --check",
     "sync:accompagnement": "node scripts/sync-accompagnement.mjs",
-    "check:accompagnement": "node scripts/sync-accompagnement.mjs --check"
+    "check:accompagnement": "node scripts/sync-accompagnement.mjs --check",
+    "sync:registry": "node scripts/sync-registry.mjs",
+    "check:registry": "node scripts/sync-registry.mjs --check",
+    "test:atlas": "node tests/atlas-all.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.12.1",
