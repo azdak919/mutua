@@ -46,7 +46,7 @@ Ce dépôt possède le Hub, Atlas et le design system canonique. Les projections
 
 ## License and reuse
 
-See [`LICENSING.md`](./LICENSING.md). Site code: MPL-2.0. Hub content: CC-BY-SA-4.0. Trademarks: [`TRADEMARKS.md`](./TRADEMARKS.md). Studio outputs: [`OUTPUTS.md`](./OUTPUTS.md).
+See [`LICENSING.md`](./LICENSING.md). Site code: Apache-2.0. Hub content: CC-BY-4.0. Charter and statute templates: CC0-1.0. Trademarks: [`TRADEMARKS.md`](./TRADEMARKS.md). Studio outputs: [`OUTPUTS.md`](./OUTPUTS.md).
 
 ## Contributing
 

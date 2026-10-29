@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mutua.coop/schemas/governance/resilience-report.json",
+  "title": "Governance Resilience Report",
+  "type": "object",
+  "required": ["schemaVersion", "scenarios", "contradictions"],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "generatedAt": { "type": "string" },
+    "organizationName": { "type": "string" },
+    "scenarios": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "status"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "status": {
+            "type": "string",
+            "enum": ["COVERED", "PARTIALLY_COVERED", "CONTRADICTORY", "NOT_COVERED", "UNKNOWN"]
+          },
+          "applicableRuleIds": { "type": "array", "items": { "type": "string" } },
+          "powerHolder": { "type": "string" },
+          "deadline": { "type": "string" },
+          "ratification": { "type": "string" },
+          "remainingWeakness": { "type": "string" },
+          "professionalReviewRecommended": { "type": "boolean" },
+          "explanation": { "type": "string" }
+        }
+      }
+    },
+    "contradictions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["code", "severity"],
+        "properties": {
+          "code": { "type": "string" },
+          "severity": { "type": "string", "enum": ["error", "warning"] },
+          "message": { "type": "string" },
+          "relatedIds": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "covered": { "type": "integer" },
+        "partial": { "type": "integer" },
+        "notCovered": { "type": "integer" },
+        "contradictory": { "type": "integer" },
+        "unknown": { "type": "integer" }
+      }
+    }
+  }
+}
