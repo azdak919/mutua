@@ -6,8 +6,6 @@
   'use strict';
   var host = document.getElementById('jurisdiction-view');
   var id = new URLSearchParams(location.search).get('id');
-  // Anciens liens : Australie au-<état> → aus-<état> (au seul = Union africaine).
-  if (id && /^au-[a-z]+$/.test(id)) id = 'aus-' + id.slice(3);
   var entry = null;
   var support = null;
   var copy = {
@@ -216,6 +214,11 @@
   try {
     var registry = await MutuaDesign.fetchJson('assets/data/registry.json');
     entry = (registry.jurisdictions || []).find(function (item) { return item.id === id; });
+    // Anciens liens : Australie au-<état> → aus-<état> (au seul = Union africaine).
+    if (!entry && id && /^au-[a-z]+$/.test(id)) {
+      id = 'aus-' + id.slice(3);
+      entry = (registry.jurisdictions || []).find(function (item) { return item.id === id; });
+    }
     if (!entry) throw new Error('not-found');
     try {
       var acc = await MutuaDesign.fetchJson('assets/data/accompagnement.json');
