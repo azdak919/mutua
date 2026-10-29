@@ -54,4 +54,4 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md). DCO sign-off required on commits.
 
 ## Auteur
 
-Mutua est une œuvre de **Charles Tison** (© 2026). Le dépôt est hébergé par le compte GitHub `azdak919`. Coordonnées : voir `AUTHORS`.
+Mutua est une œuvre de **Charles Tison** (© 2026). Le dépôt est hébergé par le compte GitHub `azdak919`. Coordonnées : [charles@tison.pro](mailto:charles@tison.pro) (voir `AUTHORS`).
