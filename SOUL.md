@@ -370,3 +370,7 @@ Tout le reste est méthode.
 
 —  
 *Texte fondateur d’intention. À amender rarement, en conscience, et jamais en silence.*
+
+---
+
+© 2026 Charles Tison — texte sous CC-BY-SA-4.0 ; toute réutilisation doit attribuer Charles Tison.

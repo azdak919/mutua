@@ -28,9 +28,9 @@ try {
   await expanded.close();
 
   const studio = await openChecked(browser, '/mutua-studio/web/generate.html?jur=qc'); await waitForStudio(studio);
-  assert.match(await studio.locator('#translate-label').innerText(), /Français · Québec/);
+  assert.match(await studio.locator('html').getAttribute('lang'), /^fr$/);
   assert.match(await studio.locator('#jur-identity').innerText(), /Loi sur les coopératives/);
-  assert.match(await studio.locator('label[for="langue"]').innerText(), /Langue des documents/);
+  assert.match(await studio.locator('label[for="langue"]').innerText(), /Langue du document/);
   assert.doesNotMatch(await studio.locator('.wizard-step.is-active-step').innerText(), /\bOriginal\b|\bschema\b|\bruntime\b/i);
   await studio.close();
 
