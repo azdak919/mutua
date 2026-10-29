@@ -1,8 +1,8 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-10-28T09:52:43+00:00",
+  "generated_at": "2026-10-29T16:38:12+00:00",
   "source": "mutua-jurisdictions/registry/registry.json",
-  "source_commit": "46bfaf5958a2df4def954f6b16d99c15c15c5476",
+  "source_commit": "9e51d0366f2b2d507af8afc619604f65bc5edbcb",
   "items": [
     {
       "id": "ar",
@@ -20,6 +20,27 @@
           "concordance": true,
           "statuts": true,
           "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "at",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001680",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
           "form_options": true
         }
       },
@@ -215,6 +236,48 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "be",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2019/03/23/2019A40586/justel",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "bg",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://dv.parliament.bg/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "br",
       "grade": "peer",
       "status": "active",
@@ -320,12 +383,138 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "ca-nb",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://laws.gnb.ca/en/document/cs/2019-C.24",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "ca-nl",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.assembly.nl.ca/legislation/sr/statutes/c35-1.htm",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "ca-ns",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://nslegislature.ca/sites/default/files/legc/statutes/co-operative%20associations.pdf",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "ca-nt",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://gnwt.ca/sites/default/files/legacy_justice/files/legislation/cooperative-associations/cooperative-associations.a.pdf",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "ca-nu",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/co-operative-associations-act-consolidation",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "ca-on",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
       "source_url": "https://www.ontario.ca/laws/statute/90c35",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "ca-pe",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.princeedwardisland.ca/sites/default/files/legislation/c-23-co-operative_associations_act.pdf",
       "readiness": "ready",
       "depth_signal": {
         "label": "enriched",
@@ -383,6 +572,27 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "ca-yt",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0043/2002-0043_1.pdf",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "ch",
       "grade": "peer",
       "status": "active",
@@ -398,6 +608,27 @@
           "concordance": false,
           "statuts": false,
           "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "cl",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.bcn.cl/leychile/navegar?idNorma=221322",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
           "form_options": true
         }
       },
@@ -425,6 +656,90 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "cn-hk",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.elegislation.gov.hk/hk/cap33",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "co",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=9211",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "cy",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.cylaw.org/nomoi/enop/non-ind/1985_1_22/full.html",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "cz",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.e-sbirka.cz/sb/2012/90",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "de",
       "grade": "peer",
       "status": "active",
@@ -446,12 +761,54 @@
       "repository": "mutua-jurisdictions"
     },
     {
-      "id": "es",
+      "id": "dk",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-15681",
+      "source_url": "https://www.retsinformation.dk/eli/lta/2026/639",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "ee",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.riigiteataja.ee/akt/113022026018",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "eg",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.cabinet.gov.eg/",
       "readiness": "ready",
       "depth_signal": {
         "label": "base",
@@ -461,6 +818,384 @@
           "concordance": false,
           "statuts": false,
           "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "es",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-15681",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "es-an",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-877",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "es-ar",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOA-d-2014-90375",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "es-as",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-13298",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "es-cb",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12424",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "es-cl",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-9331",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "es-cm",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-2707",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "es-cn",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-19625",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "es-ct",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2015/07/09/12",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "es-ex",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16345",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "es-ga",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-6940",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "es-ib",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-13762",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "es-mc",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-9417",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "es-md",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-13672",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "es-nc",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-191",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "es-pv",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-615",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "es-ri",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-13944",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "es-vc",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.boe.es/buscar/act.php?id=DOGV-r-2015-90416",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
           "form_options": true
         }
       },
@@ -551,6 +1286,27 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "gb-nir",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.legislation.gov.uk/apni/1969/24",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "gb-sct",
       "grade": "peer",
       "status": "active",
@@ -572,6 +1328,90 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "gh",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.brr.gov.gh/acc/registry/docs/CO-OPERATIVE%20SOCIETIES%20ACT,%201968%20N.L.C.D.%20252.pdf",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "gr",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.et.gr/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "hr",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2011_03_34_764.html",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "hu",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://njt.hu/jogszabaly/2013-5-00-00",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "id",
       "grade": "peer",
       "status": "active",
@@ -586,6 +1426,48 @@
         "signals": {
           "concordance": true,
           "statuts": true,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "ie",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.irishstatutebook.ie/eli/1893/act/39/enacted/en/print.html",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "il",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.btl.gov.il/Laws1/00_0016_000000.pdf",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
           "intent_map": false,
           "form_options": true
         }
@@ -629,6 +1511,27 @@
           "concordance": true,
           "statuts": true,
           "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "is",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.althingi.is/lagas/nuna/1991022.html",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
           "form_options": true
         }
       },
@@ -719,6 +1622,111 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "lt",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://e-seimas.lrs.lt/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "lu",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://legilux.public.lu/eli/etat/leg/loi/1915/08/10/n1/jo",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "lv",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.vestnesis.lv/op/2018/84.1",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "ma",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.odco.gov.ma/download/loi-n-112-12-relative-aux-cooperatives/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "mt",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://legislation.mt/eli/cap/442/eng",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "mx",
       "grade": "peer",
       "status": "active",
@@ -734,6 +1742,69 @@
           "concordance": true,
           "statuts": true,
           "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "ng",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://nass.gov.ng/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "nl",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://wetten.overheid.nl/BWBR0003045/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "no",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://lovdata.no/dokument/NL/lov/2007-06-29-81",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
           "form_options": true
         }
       },
@@ -761,6 +1832,27 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "pe",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.gob.pe/institucion/produce/normas-legales/7658941-001-2026-produce",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "ph",
       "grade": "peer",
       "status": "active",
@@ -782,12 +1874,54 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "pl",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000521",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "pt",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
       "source_url": "https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "ro",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://legislatie.just.ro/",
       "readiness": "ready",
       "depth_signal": {
         "label": "base",
@@ -845,12 +1979,138 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "se",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2018672-om-ekonomiska-foreningar_sfs-2018-672/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "sg",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
       "source_url": "https://sso.agc.gov.sg/Act/CSA1979",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "si",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://pisrs.si/pregledPredpisa?id=ZAKO217",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "sk",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.slov-lex.sk/ezbierka/pravne-predpisy/SK/ZZ/1991/513/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "sn",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "th",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.moac.go.th/law_agri-files-391991791823",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "base",
+        "label_fr": "structure de base",
+        "label_en": "base structure",
+        "signals": {
+          "concordance": false,
+          "statuts": false,
+          "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "tn",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.iort.gov.tn/",
       "readiness": "ready",
       "depth_signal": {
         "label": "base",
@@ -1727,6 +2987,27 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "us-pr",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Cooperativas/239-2004/239-2004.pdf",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "us-ri",
       "grade": "peer",
       "status": "active",
@@ -1973,6 +3254,48 @@
           "concordance": false,
           "statuts": false,
           "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "uy",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.impo.com.uy/bases/leyes/18407-2008",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "vn",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://congbao.chinhphu.vn/van-ban/luat-so-17-2023-qh15-39829.htm",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
           "form_options": true
         }
       },
