@@ -14,6 +14,16 @@
       "reserve_law": null,
       "reserve_cap": "half"
     },
+    "at": {
+      "name": "Österreichischer Genossenschaftsverband (ÖGV)",
+      "name_en": "Austrian Co-operative Association (ÖGV)",
+      "url": "https://genossenschaftsverband.at/",
+      "level": "national",
+      "leaf_path": "AT",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
     "au": {
       "name": "Business Council of Co-operatives and Mutuals",
       "name_en": "Business Council of Co-operatives and Mutuals",
@@ -102,6 +112,26 @@
       "leaf_path": "AU/WA",
       "reserve_min_pct": 10,
       "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "be": {
+      "name": "Febecoop",
+      "name_en": "Febecoop",
+      "url": "https://febecoop.be/",
+      "level": "national",
+      "leaf_path": "BE",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "bg": {
+      "name": "Централен кооперативен съюз (ЦКС)",
+      "name_en": "Central Cooperative Union (CCU)",
+      "url": "https://cks.bg/",
+      "level": "national",
+      "leaf_path": "BG",
+      "reserve_min_pct": 10,
+      "reserve_law": "Закон за кооперациите, чл. 34, ал. 2",
       "reserve_cap": "half"
     },
     "br": {
@@ -274,6 +304,16 @@
       "reserve_law": null,
       "reserve_cap": "half"
     },
+    "cy": {
+      "name": "Υπηρεσία Εποπτείας και Ανάπτυξης Συνεργατικών Εταιρειών",
+      "name_en": "Cooperative Societies’ Supervision and Development Authority",
+      "url": "https://www.gov.cy/cssda/",
+      "level": "national",
+      "leaf_path": "CY",
+      "reserve_min_pct": 50,
+      "reserve_law": "Νόμος 22/1985, άρθρο 41(1)",
+      "reserve_cap": "none"
+    },
     "de": {
       "name": "DGRV",
       "name_en": "DGRV",
@@ -343,6 +383,16 @@
       "reserve_min_pct": 10,
       "reserve_law": null,
       "reserve_cap": "half"
+    },
+    "hr": {
+      "name": "Alliance coopérative internationale (ICA)",
+      "name_en": "International Cooperative Alliance (ICA)",
+      "url": "https://ica.coop/",
+      "level": "ica",
+      "leaf_path": "HR",
+      "reserve_min_pct": 10,
+      "reserve_law": "Zakon o zadrugama, čl. 37. st. 2.",
+      "reserve_cap": "capital"
     },
     "id": {
       "name": "Alliance coopérative internationale (ICA)",
