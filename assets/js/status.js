@@ -1,4 +1,4 @@
-/** SPDX-License-Identifier: MPL-2.0 */
+/** SPDX-License-Identifier: Apache-2.0 */
 /** Public status + bot factory metrics (proof over sermons). */
 (async function () {
   var host = document.getElementById('status-overview');
