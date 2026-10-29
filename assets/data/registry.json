@@ -11,10 +11,10 @@
     "Global coverage — no grade ladder, no regional-club filter."
   ],
   "counts": {
-    "total": 95,
-    "peer": 95,
+    "total": 102,
+    "peer": 102,
     "SX": 0,
-    "ready": 95
+    "ready": 102
   },
   "jurisdictions": [
     {
@@ -787,6 +787,261 @@
       }
     },
     {
+      "id": "ca-nb",
+      "country": "CA",
+      "subdivision": "NB",
+      "names": {
+        "en": "New Brunswick",
+        "fr": "New Brunswick"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "CA/NB",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Cooperatives Act",
+      "source_url": "https://laws.gnb.ca/en/document/cs/2019-C.24",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/ca-nb/ca-nb@1.0.0.json",
+        "content_hash": "sha256:48c9fede58ca2bb4abaf1b03775ceb63d0f5f058e8847ab8245d003be0605363",
+        "source_commit": "3804bcb6b7ddd3e8f9e6b63353573c6b3fafcf7d",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "ca-nl",
+      "country": "CA",
+      "subdivision": "NL",
+      "names": {
+        "en": "Newfoundland and Labrador",
+        "fr": "Newfoundland and Labrador"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "CA/NL",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Co-operatives Act",
+      "source_url": "https://www.assembly.nl.ca/legislation/sr/statutes/c35-1.htm",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/ca-nl/ca-nl@1.0.0.json",
+        "content_hash": "sha256:107dc3e4c303b7e19820a4f4537015a1cc3732f975d6ac92d3aadb77ab12d0a9",
+        "source_commit": "3804bcb6b7ddd3e8f9e6b63353573c6b3fafcf7d",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "ca-ns",
+      "country": "CA",
+      "subdivision": "NS",
+      "names": {
+        "en": "Nova Scotia",
+        "fr": "Nova Scotia"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "CA/NS",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Co-operative Associations Act",
+      "source_url": "https://nslegislature.ca/sites/default/files/legc/statutes/co-operative%20associations.pdf",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/ca-ns/ca-ns@1.0.0.json",
+        "content_hash": "sha256:7d62022d070ba7190ad1bb661bf73ef3f150739de3482cd09e1cd56db75d48eb",
+        "source_commit": "3804bcb6b7ddd3e8f9e6b63353573c6b3fafcf7d",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "ca-nt",
+      "country": "CA",
+      "subdivision": "NT",
+      "names": {
+        "en": "Northwest Territories",
+        "fr": "Northwest Territories"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "CA/NT",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Co-operative Associations Act",
+      "source_url": "https://gnwt.ca/sites/default/files/legacy_justice/files/legislation/cooperative-associations/cooperative-associations.a.pdf",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/ca-nt/ca-nt@1.0.0.json",
+        "content_hash": "sha256:ac22540a2420cf94e7422ad659e557cd9d5a0fa26b99b04a6ae439575bdf9c00",
+        "source_commit": "3804bcb6b7ddd3e8f9e6b63353573c6b3fafcf7d",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "ca-nu",
+      "country": "CA",
+      "subdivision": "NU",
+      "names": {
+        "en": "Nunavut",
+        "fr": "Nunavut"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "CA/NU",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Co-operative Associations Act",
+      "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/co-operative-associations-act-consolidation",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/ca-nu/ca-nu@1.0.0.json",
+        "content_hash": "sha256:e1cfb4d7b2c4cb5a1b6247e17eda076185eaaa6c107abd6a095a8d87ac21aa53",
+        "source_commit": "3804bcb6b7ddd3e8f9e6b63353573c6b3fafcf7d",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
       "id": "ca-on",
       "country": "CA",
       "subdivision": "ON",
@@ -820,6 +1075,57 @@
         "path": "packs/ca-on/ca-on@1.0.0.json",
         "content_hash": "sha256:39606aaf4e1b14276c8fabbdacfecb820fb7d8df42eb151bcf57d8e0ffd38499",
         "source_commit": "ed0752927b5b680d997b13a988b21922c5dfbb8a",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "ca-pe",
+      "country": "CA",
+      "subdivision": "PE",
+      "names": {
+        "en": "Prince Edward Island",
+        "fr": "Prince Edward Island"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "CA/PE",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Co-operative Associations Act",
+      "source_url": "https://www.princeedwardisland.ca/sites/default/files/legislation/c-23-co-operative_associations_act.pdf",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/ca-pe/ca-pe@1.0.0.json",
+        "content_hash": "sha256:a38020f6363d88f60019a56b66de77e871e45d393c94e0164ffbae04238105d8",
+        "source_commit": "3804bcb6b7ddd3e8f9e6b63353573c6b3fafcf7d",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -934,6 +1240,57 @@
             "concordance": true,
             "statuts": true,
             "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "ca-yt",
+      "country": "CA",
+      "subdivision": "YT",
+      "names": {
+        "en": "Yukon",
+        "fr": "Yukon"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "CA/YT",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Cooperative Associations Act",
+      "source_url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0043/2002-0043_1.pdf",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/ca-yt/ca-yt@1.0.0.json",
+        "content_hash": "sha256:57ddd620ae4e33b7f96cd9b07e46e1221e1fabcb22d3d8ce8945fd033a53a67b",
+        "source_commit": "3804bcb6b7ddd3e8f9e6b63353573c6b3fafcf7d",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
             "form_options": true
           }
         }
