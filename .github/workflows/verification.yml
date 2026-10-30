@@ -73,6 +73,9 @@ jobs:
 
       # Smoke monorepo seul (hub). La suite complète (test:ui/a11y/…) suppose
       # mutua-studio + leaves à côté — à lancer en local multi-repos.
+      - name: Liens de la vitrine
+        run: node tests/links.mjs
+
       - name: CI smoke (hub)
         env:
           MUTUA_TEST_BASE: http://127.0.0.1:${{ env.CI_PORT }}

@@ -185,7 +185,7 @@
     ui.results.innerHTML = '';
     if (!visible.length) {
       ui.results.innerHTML = '<div class="rounded-xl border border-dashed p-8 text-center"><h3 class="font-semibold">' + t('noneTitle') + '</h3><p class="mt-1 text-sm text-muted-foreground">' + t('noneText') +
-        '</p><a class="btn mt-4 h-9 px-4" data-variant="outline" href="https://github.com/azdak919/mutua/issues">' + t('contribute') + '</a></div>';
+        '</p><a class="btn mt-4 h-9 px-4" data-variant="outline" href="mailto:charles@tison.pro?subject=Mutua%20%E2%80%93%20territoire">' + t('contribute') + '</a></div>';
     } else {
       Array.from(groups.keys()).sort(function (a, b) {
         var c = window.MutuaPlaces ? MutuaPlaces.country : countryLabel;
@@ -219,9 +219,9 @@
     if (ui.level) ui.level.value = params.get('level') || '';
     try {
       var registry = await MutuaDesign.fetchJson('assets/data/registry.json');
-      // Seul <J>/publication.json peut masquer un territoire (visible_in_atlas: false).
+      // N’afficher que les territoires offerts dans le Studio (publication.json : visible_in_atlas et visible_in_studio).
       state.all = (registry.jurisdictions || []).filter(function (entry) {
-        return !(entry.publication && entry.publication.visible_in_atlas === false);
+        return !(entry.publication && (entry.publication.visible_in_atlas === false || entry.publication.visible_in_studio === false));
       });
       filter();
     } catch (error) {
