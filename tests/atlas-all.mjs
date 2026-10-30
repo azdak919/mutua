@@ -1,5 +1,5 @@
 /** SPDX-License-Identifier: Apache-2.0 */
-// Atlas : chaque territoire du registre (sauf ceux masqués par <J>/publication.json)
+// Atlas : seuls les territoires offerts dans le Studio (publication.json : visible_in_atlas et visible_in_studio)
 // est listé avec un statut clair (Prêt / En test) et un lien de fiche qui fonctionne.
 // hub-index.json doit couvrir exactement le registre.
 import assert from 'node:assert/strict';
@@ -10,7 +10,7 @@ import { base, waitForAtlas } from './helpers.mjs';
 const read = (p) => JSON.parse(fs.readFileSync(new URL(p, import.meta.url)));
 const reg = read('../assets/data/registry.json').jurisdictions;
 const hub = read('../assets/data/hub-index.json');
-const visible = reg.filter((j) => !(j.publication && j.publication.visible_in_atlas === false)).map((j) => j.id).sort();
+const visible = reg.filter((j) => !(j.publication && (j.publication.visible_in_atlas === false || j.publication.visible_in_studio === false))).map((j) => j.id).sort();
 
 // hub-index.json : complet et cohérent avec le registre
 const hubIds = hub.jurisdictions.map((c) => c.id).sort();
