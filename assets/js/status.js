@@ -40,7 +40,7 @@
       'Frein d’urgence : <code>BOTS_KILL_SWITCH</code> — actuellement <strong>' +
       (kill ? 'ON (pause)' : 'OFF (usine active)') + '</strong>.</p>' +
       '<p class="m-hint">Métriques = preuves de boucle, pas une échelle de grades. ' +
-      '<a href="https://github.com/azdak919/mutua-ops/blob/main/docs/BOTS-CONSTITUTION.md">Constitution des bots</a> · ' +
+      'Constitution des bots · ' +
       '<a href="forge.html">Forge</a></p>' +
       '</section>';
   } catch (error) {
