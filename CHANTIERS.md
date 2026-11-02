@@ -5,7 +5,7 @@ Fichier de passation entre IA (Claude Code, Codex, Cursor, OpenCode…). Détail
 ## Index
 - [Carte des territoires : subdivisions (Pakistan, Espagne, Royaume-Uni…)](https://github.com/azdak919/mutua/issues/352)
 - [Équateur : disponible sur la carte (en cours)](https://github.com/azdak919/mutua/issues/353)
-- [Europe : pays « En test » à rendre fonctionnels](https://github.com/azdak919/mutua/issues/354)
+- [Europe : SCE disponible (siège DE, ES, NL) ; lois nationales coop. à faire, pays hachurés](https://github.com/azdak919/mutua/issues/354)
 
 ## Règles de travail (obligatoires pour toute IA)
 - Commits signés `Azdak <azdak-qc@proton.me>` avec `git commit -s`.
