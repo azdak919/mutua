@@ -34,7 +34,7 @@
   var sce = null;
   function entriesFor(shape) {
     var base = baseEntries(shape);
-    if (sce && !shape.s && EEA.indexOf(shape.c) >= 0 && base.indexOf(sce) < 0) base = base.concat([sce]);
+    if (sce && EEA.indexOf(shape.c) >= 0 && base.indexOf(sce) < 0) base = base.concat([sce]);
     return base;
   }
   function baseEntries(shape) {
@@ -63,6 +63,18 @@
     if (others.some(function (e) { return !inTest(e); })) return 'partial';
     if (mine || others.length) return 'test';
     return 'none';
+  }
+  // « 2 provinces sur 8 disponibles » : pour les pays découpés en territoires.
+  function subSummary(shape) {
+    if (!shape.s) return '';
+    var seen = {}, ready = 0, total = 0;
+    shapes.forEach(function (x) {
+      if (x.c !== shape.c || !x.s || seen[x.s]) return;
+      seen[x.s] = 1; total += 1;
+      if (shapeStatus(x) === 'ready') ready += 1;
+    });
+    if (total < 2) return '';
+    return T(ready + ' of ' + total + ' regions available', ready + (ready > 1 ? ' territoires' : ' territoire') + ' sur ' + total + (ready > 1 ? ' disponibles' : ' disponible'));
   }
   function labelOf(shape) {
     if (shape.s && bySub[shape.s]) return name(bySub[shape.s]);
@@ -127,6 +139,7 @@
     var title = labelOf(shape);
     var html = '<div class="tm-panel-head"><div><p class="tm-eyebrow">' + esc(shape.s ? countryName(shape.c) : T('Country', 'Pays')) + '</p>' +
       '<h2 id="tm-panel-title">' + esc(title) + '</h2><span class="tm-pill" data-s="' + st + '">' + esc(STATUS[st]()) + '</span></div>' +
+      (subSummary(shape) ? '<p class="tm-muted tm-sub">' + esc(countryName(shape.c)) + ' · ' + esc(subSummary(shape)) + '</p>' : '') +
       '<button type="button" class="tm-close" aria-label="' + esc(T('Close', 'Fermer')) + '">×</button></div>';
     if (!list.length) {
       html += '<p class="tm-muted">' + esc(T('No co-op law is covered here yet.', 'Aucune loi coopérative n’est encore couverte ici.')) + '</p>' +
@@ -162,7 +175,7 @@
 
   function showTip(shape, x, y) {
     var st = shapeStatus(shape);
-    tip.innerHTML = '<strong>' + esc(labelOf(shape)) + '</strong><span class="tm-dot" data-s="' + st + '"></span>' + esc(STATUS[st]());
+    tip.innerHTML = '<strong>' + esc(labelOf(shape)) + '</strong><span class="tm-dot" data-s="' + st + '"></span>' + esc(STATUS[st]()) + (subSummary(shape) ? '<small class="tm-tip-sub">' + esc(countryName(shape.c)) + ' · ' + esc(subSummary(shape)) + '</small>' : '');
     tip.hidden = false;
     var r = map.getBoundingClientRect();
     tip.style.left = Math.min(x - r.left + 14, r.width - tip.offsetWidth - 8) + 'px';
