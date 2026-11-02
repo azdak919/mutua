@@ -32,6 +32,8 @@
   // SCE (règlement UE 1435/2003) : utilisable dans les 27 États membres de l'UE et les 3 États de l'EEE hors UE.
   var EEA = 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO'.split(' ');
   var sce = null;
+  // États dont le Studio applique déjà la loi de mise en œuvre de la SCE comme loi du siège (art. 8).
+  var SCE_SEATS = ['DE'];
   function entriesFor(shape) {
     var base = baseEntries(shape);
     if (sce && EEA.indexOf(shape.c) >= 0 && base.indexOf(sce) < 0) base = base.concat([sce]);
@@ -151,15 +153,18 @@
         return '<li><div class="tm-row"><a class="tm-name" href="jurisdiction.html?id=' + encodeURIComponent(e.id) + '">' + esc(name(e)) + '</a>' +
           '<span class="tm-pill" data-s="' + s + '">' + esc(STATUS[s]()) + '</span></div>' +
           (law(e) ? '<p class="tm-muted">' + esc(law(e)) + '</p>' : '') +
-          '<div class="tm-actions"><a class="btn h-9 px-4" href="https://azdak919.github.io/mutua-studio/web/generate.html?jur=' + encodeURIComponent(e.id) + '">' + esc(T('Start my bylaws', 'Commencer mes statuts')) + '</a>' +
+          '<div class="tm-actions"><a class="btn h-9 px-4" href="https://azdak919.github.io/mutua-studio/web/generate.html?jur=' + encodeURIComponent(e.id) + (e === sce && !shape.s && SCE_SEATS.indexOf(shape.c) >= 0 ? '&seat=' + shape.c : '') + '">' + esc(T('Start my bylaws', 'Commencer mes statuts')) + '</a>' +
           '<a class="btn h-9 px-3" data-variant="ghost" href="jurisdiction.html?id=' + encodeURIComponent(e.id) + '">' + esc(T('Details', 'Fiche')) + '</a>' +
           (src ? '<a class="btn h-9 px-3" data-variant="ghost" rel="noopener" target="_blank" href="' + esc(src) + '">' + esc(T('Source', 'Source')) + ' ↗</a>' : '') +
           '</div></li>';
       }).join('') + '</ul>';
     }
     if (sce && list.indexOf(sce) >= 0 && !shape.s) {
-      html += '<p class="tm-muted tm-note">' + esc(T('SCE: the law of the member state of the registered office applies in addition (art. 8). The Studio does not ask for that state yet.',
-        'SCE : la loi de l’État du siège s’applique en complément (art. 8). Le Studio ne demande pas encore cet État.')) + '</p>';
+      html += '<p class="tm-muted tm-note">' + esc(SCE_SEATS.indexOf(shape.c) >= 0
+        ? T('This country can use the European Cooperative Society (SCE). With its registered office here, the Studio applies the Regulation plus this country’s SCE implementing law (art. 8).',
+          'Ce pays peut utiliser la société coopérative européenne (SCE). Avec un siège ici, le Studio applique le règlement et la loi de mise en œuvre de ce pays (art. 8).')
+        : T('This country can use the European Cooperative Society (SCE). The law of the member state of the registered office applies in addition (art. 8); the Studio does not cover this country as a seat yet.',
+          'Ce pays peut utiliser la société coopérative européenne (SCE). La loi de l’État du siège s’applique en complément (art. 8) ; le Studio ne couvre pas encore ce pays comme siège.')) + '</p>';
     }
     panel.innerHTML = html;
     panel.hidden = false;
