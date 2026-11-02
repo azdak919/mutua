@@ -33,7 +33,7 @@
   var EEA = 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO'.split(' ');
   var sce = null;
   // États dont le Studio applique déjà la loi de mise en œuvre de la SCE comme loi du siège (art. 8).
-  var SCE_SEATS = ['DE'];
+  var SCE_SEATS = ['DE', 'ES', 'NL'];
   function entriesFor(shape) {
     var base = baseEntries(shape);
     if (sce && EEA.indexOf(shape.c) >= 0 && base.indexOf(sce) < 0) base = base.concat([sce]);
