@@ -2476,7 +2476,7 @@
           "url": "https://www.gesetze-im-internet.de/geng/"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -2820,7 +2820,7 @@
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-15681"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -5495,7 +5495,7 @@
           "url": "https://www.normattiva.it/"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -6254,7 +6254,7 @@
           "url": "https://wetten.overheid.nl/BWBR0003045/"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
