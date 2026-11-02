@@ -8963,8 +8963,8 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Massachusetts General Laws — Cooperative Corporations",
-      "source_url": "https://malegislature.gov/",
+      "law_name": "M.G.L. chapter 157",
+      "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter157/Section1",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -8979,9 +8979,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
