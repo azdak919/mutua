@@ -290,7 +290,7 @@
       base = [0, 0, geo.w, geo.h];
       view = base.slice();
       var defs = document.createElementNS(NS, 'defs');
-      defs.innerHTML = '<pattern id="tm-hatch" patternUnits="userSpaceOnUse" width="3" height="3" patternTransform="rotate(45)"><rect class="tm-hatch-bg" width="3" height="3"></rect><rect class="tm-hatch-fg" width="1.4" height="3"></rect></pattern>';
+      defs.innerHTML = '<pattern id="tm-hatch" patternUnits="userSpaceOnUse" width="3" height="3" patternTransform="rotate(45)"><rect class="tm-hatch-bg" width="3" height="3"></rect><rect class="tm-hatch-fg" width="1.5" height="3"></rect></pattern>';
       svg.appendChild(defs);
       g = document.createElementNS(NS, 'g');
       var frag = document.createDocumentFragment();
