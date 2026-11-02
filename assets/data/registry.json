@@ -8102,8 +8102,8 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "District of Columbia Cooperative Association Act",
-      "source_url": "https://code.dccouncil.gov/",
+      "law_name": "General Cooperative Association Act of 2010",
+      "source_url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-903",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -8118,9 +8118,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -8169,7 +8169,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "6 Del. C. ch. 14 — Delaware Workers Cooperative Act",
-      "source_url": "https://legis.delaware.gov/",
+      "source_url": "https://delcode.delaware.gov/title6/c014/index.html",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -8184,9 +8184,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -8300,8 +8300,8 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Florida co-operative / association statute (verify)",
-      "source_url": "http://www.leg.state.fl.us/",
+      "law_name": "Florida Statutes chapters 618 and 619",
+      "source_url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0618/0618.html",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -8316,9 +8316,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -8831,8 +8831,8 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Kentucky co-operative / association statute (verify)",
-      "source_url": "https://legislature.ky.gov/",
+      "law_name": "KRS chapter 272",
+      "source_url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=13499",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -8847,9 +8847,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -8897,8 +8897,8 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Louisiana co-operative / association statute (verify)",
-      "source_url": "https://www.legis.la.gov/",
+      "law_name": "La. R.S. Title 12, Chapter 4",
+      "source_url": "https://legis.la.gov/Legis/Law.aspx?d=76505",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -8913,9 +8913,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -9030,7 +9030,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "Md. Code, Corps. & Ass’ns tit. 5 subtit. 5 — Cooperatives",
-      "source_url": "https://mgaleg.maryland.gov/",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gca&section=5-503",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -9045,9 +9045,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -9492,7 +9492,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "North Carolina — Mutual and Marketing Associations (N.C. Gen. Stat. ch. 54, subch. III-IV)",
-      "source_url": "https://www.ncleg.gov/",
+      "source_url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_54.html",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -9507,9 +9507,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -10086,7 +10086,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "18 O.S. ch. 10 (§§ 421-437) — Cooperative Corporations",
-      "source_url": "http://www.oklegislature.gov/",
+      "source_url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=66818",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -10101,9 +10101,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -10420,7 +10420,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "S.C. Code tit. 33 ch. 45 — Cooperative Associations Generally",
-      "source_url": "https://www.scstatehouse.gov/",
+      "source_url": "https://www.scstatehouse.gov/code/t33c045.php",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -10435,9 +10435,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -10750,7 +10750,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "Va. Code tit. 13.1 ch. 3 — Cooperative Associations",
-      "source_url": "https://lis.virginia.gov/",
+      "source_url": "https://law.lis.virginia.gov/vacodefull/title13.1/chapter3/",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -10765,9 +10765,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -11014,7 +11014,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "W. Va. Code ch. 19 art. 4 — Cooperative Associations",
-      "source_url": "https://www.wvlegislature.gov/",
+      "source_url": "https://code.wvlegislature.gov/19-4-6/",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -11029,9 +11029,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
