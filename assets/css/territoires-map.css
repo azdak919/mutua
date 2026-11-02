@@ -59,7 +59,7 @@
 @media (min-width:768px){.tm-stage{position:absolute;inset:0}}
 @media (prefers-reduced-motion:reduce){.tm path{transition:none}}
 .tm .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-@media (min-width:768px){.tm-overlay::before{content:"";position:absolute;inset:-60px -80px -40px -60px;z-index:-1;background:radial-gradient(closest-side,var(--ocean) 55%,transparent);pointer-events:none}}
+@media (min-width:768px){.tm-overlay::before{content:"";position:absolute;inset:-24px -32px -20px -24px;z-index:-1;background:radial-gradient(closest-side,var(--ocean) 55%,transparent);pointer-events:none}}
 @media (max-width:767px){.tm-stage{height:auto;min-height:0;aspect-ratio:1000/640}.tm-bottom{position:static;margin:0 10px 10px;order:3}.tm-stage .tm-bottom{position:static}}
 @media (max-width:767px){.tm-zoom{top:10px;bottom:auto;flex-direction:row}.tm-zoom button+button{border-top:0;border-left:1px solid var(--line)}}
 @media (min-width:768px){.tm-overlay::before{background:radial-gradient(closest-side,color-mix(in oklab,var(--ocean) 88%,transparent) 50%,transparent)}}
