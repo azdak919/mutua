@@ -2024,9 +2024,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -6834,9 +6834,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -8037,7 +8037,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "Connecticut — Cooperative Associations (Conn. Gen. Stat. ch. 595)",
-      "source_url": "https://www.cga.ct.gov/",
+      "source_url": "https://www.cga.ct.gov/current/pub/chap_595.htm#sec_33-183",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -8052,9 +8052,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -9095,8 +9095,8 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Maine Cooperative Associations",
-      "source_url": "https://legislature.maine.gov/",
+      "law_name": "Cooperatives, 13 M.R.S. chapter 85 (subchapter 1, Consumer Cooperatives)",
+      "source_url": "https://legislature.maine.gov/statutes/13/title13sec1552.html",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -9111,9 +9111,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -9689,8 +9689,8 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "N.H. RSA ch. 301-A — Consumers' Cooperative Associations",
-      "source_url": "https://www.gencourt.state.nh.us/",
+      "law_name": "N.H. RSA ch. 301 and 301-A — Cooperative Marketing and Consumers' Cooperative Associations",
+      "source_url": "https://gc.nh.gov/rsa/html/XXVII/301-A/301-A-2.htm",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -9705,9 +9705,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -10354,7 +10354,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "R.I. Gen. Laws chs. 7-6.2 and 7-8 — Workers’ and Consumers’ Cooperatives",
-      "source_url": "https://www.rilegislature.gov/",
+      "source_url": "https://webserver.rilegislature.gov/Statutes/TITLE7/7-6.2/7-6.2-3.htm",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -10369,9 +10369,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -10815,8 +10815,8 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Vermont Cooperative Corporations",
-      "source_url": "https://legislature.vermont.gov/",
+      "law_name": "11 V.S.A. chapters 7 and 8",
+      "source_url": "https://legislature.vermont.gov/statutes/section/11/007/00981",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -10831,9 +10831,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
