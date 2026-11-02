@@ -1,8 +1,8 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-01T01:10:09+00:00",
+  "generated_at": "2026-11-02T04:46:25+00:00",
   "source": "mutua-jurisdictions/registry/registry.json",
-  "source_commit": "d0734c5edf490ee43c2bf0b863ee3ba02eb10e26",
+  "source_commit": "99df3322700ad1512f263968fb7e51a4a1b69698",
   "items": [
     {
       "id": "ar",
@@ -788,6 +788,27 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "source_url": "https://www.retsinformation.dk/eli/lta/2026/639",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "ec",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.seps.gob.ec/wp-content/uploads/LEY-ORGANICA-DE-ECONOMIA-POPULAR-Y-SOLIDARIA-1.pdf",
       "readiness": "ready",
       "depth_signal": {
         "label": "enriched",
@@ -3244,15 +3265,15 @@
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://capitol.texas.gov/",
+      "source_url": "https://statutes.capitol.texas.gov/Docs/BO/htm/BO.251.htm",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
-          "concordance": false,
-          "statuts": false,
+          "concordance": true,
+          "statuts": true,
           "intent_map": false,
           "form_options": true
         }
