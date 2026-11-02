@@ -3,7 +3,7 @@
 Fichier de passation entre IA (Claude Code, Codex, Cursor, OpenCode…). Détails dans les issues étiquetées `chantier`.
 
 ## Index
-- Massachusetts : vert sur la carte (M.G.L. c. 157, statuts testés) — https://github.com/azdak919/mutua-jurisdictions/issues/924
+- Nouvelle-Angleterre (MA, ME, CT, VT, NH, RI), Suisse et Portugal : verts sur la carte (lois propres sourcées, statuts testés) — https://github.com/azdak919/mutua-jurisdictions/issues/924
 - Suisse et Portugal : verts sur la carte (loi propre, statuts testés) — https://github.com/azdak919/mutua-jurisdictions/issues/921
 - [Carte des territoires : subdivisions (Pakistan, Royaume-Uni… ; Espagne : 17 communautés disponibles)](https://github.com/azdak919/mutua/issues/352)
 - [Équateur : disponible sur la carte (en cours)](https://github.com/azdak919/mutua/issues/353)
