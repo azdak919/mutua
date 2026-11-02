@@ -63,3 +63,8 @@
 @media (max-width:767px){.tm-stage{height:auto;min-height:0;aspect-ratio:1000/640}.tm-bottom{position:static;margin:0 10px 10px;order:3}.tm-stage .tm-bottom{position:static}}
 @media (max-width:767px){.tm-zoom{top:10px;bottom:auto;flex-direction:row}.tm-zoom button+button{border-top:0;border-left:1px solid var(--line)}}
 @media (min-width:768px){.tm-overlay::before{background:radial-gradient(closest-side,color-mix(in oklab,var(--ocean) 88%,transparent) 50%,transparent)}}
+.tm path[data-s=partial]{fill:url(#tm-hatch)}
+.tm .tm-hatch-bg{fill:var(--land)}.tm .tm-hatch-fg{fill:var(--ready)}
+.tm-dot[data-s=partial],.tm-pill[data-s=partial]::before{background:repeating-linear-gradient(45deg,var(--ready) 0 2px,var(--land) 2px 4px)}
+.tm-n{font-weight:600;color:var(--muted);margin-left:.15rem}
+.tm-note{margin-top:1rem;border-top:1px solid var(--line);padding-top:.75rem}

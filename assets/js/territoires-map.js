@@ -12,6 +12,7 @@
   var STATUS = {
     ready: function () { return T('Available', 'Disponible'); },
     test: function () { return T('Coming soon', 'Bientôt'); },
+    partial: function () { return T('Partly or indirectly covered', 'Couvert en partie ou indirectement'); },
     none: function () { return T('Not covered yet', 'Pas encore couvert'); }
   };
   function inTest(e) {
@@ -48,6 +49,20 @@
   function statusOf(list) {
     if (!list.length) return 'none';
     return list.some(function (e) { return !inTest(e); }) ? 'ready' : 'test';
+  }
+  // Vert plein : seulement une vraie juridiction propre « Prêt ». Hachuré : couverture partielle ou indirecte
+  // (ex. Chine : seul Hong Kong est prêt ; pays de l'UE/EEE couverts seulement par la SCE ; province couverte par le fédéral).
+  function own(shape) {
+    if (shape.s) return bySub[shape.s] || null;
+    return (byCountry[shape.c] || []).find(function (e) { return !e.subdivision; }) || null;
+  }
+  function shapeStatus(shape) {
+    var mine = own(shape);
+    if (mine && !inTest(mine)) return 'ready';
+    var others = entriesFor(shape).filter(function (e) { return e !== mine; });
+    if (others.some(function (e) { return !inTest(e); })) return 'partial';
+    if (mine || others.length) return 'test';
+    return 'none';
   }
   function labelOf(shape) {
     if (shape.s && bySub[shape.s]) return name(bySub[shape.s]);
@@ -108,7 +123,7 @@
     var group = shape.s && !bySub[shape.s] && !(byCountry[shape.c] || []).length ? [el] : [el];
     el.classList.add('is-selected');
     var list = entriesFor(shape);
-    var st = statusOf(list);
+    var st = shape.c ? shapeStatus(shape) : statusOf(list);
     var title = labelOf(shape);
     var html = '<div class="tm-panel-head"><div><p class="tm-eyebrow">' + esc(shape.s ? countryName(shape.c) : T('Country', 'Pays')) + '</p>' +
       '<h2 id="tm-panel-title">' + esc(title) + '</h2><span class="tm-pill" data-s="' + st + '">' + esc(STATUS[st]()) + '</span></div>' +
@@ -129,6 +144,10 @@
           '</div></li>';
       }).join('') + '</ul>';
     }
+    if (sce && list.indexOf(sce) >= 0 && !shape.s) {
+      html += '<p class="tm-muted tm-note">' + esc(T('SCE: the law of the member state of the registered office applies in addition (art. 8). The Studio does not ask for that state yet.',
+        'SCE : la loi de l’État du siège s’applique en complément (art. 8). Le Studio ne demande pas encore cet État.')) + '</p>';
+    }
     panel.innerHTML = html;
     panel.hidden = false;
     map.classList.add('has-panel');
@@ -142,7 +161,7 @@
   }
 
   function showTip(shape, x, y) {
-    var st = statusOf(entriesFor(shape));
+    var st = shapeStatus(shape);
     tip.innerHTML = '<strong>' + esc(labelOf(shape)) + '</strong><span class="tm-dot" data-s="' + st + '"></span>' + esc(STATUS[st]());
     tip.hidden = false;
     var r = map.getBoundingClientRect();
@@ -152,14 +171,14 @@
 
   function renderLegend() {
     var leg = map.querySelector('.tm-legend');
-    leg.innerHTML = ['ready', 'test', 'none'].map(function (s) {
-      return '<span><i class="tm-dot" data-s="' + s + '"></i>' + esc(STATUS[s]()) + '</span>';
+    leg.innerHTML = ['ready', 'partial', 'test', 'none'].map(function (s) {
+      var c = shapes.filter(function (x) { return x.el.getAttribute('data-s') === s; }).length;
+      return '<span><i class="tm-dot" data-s="' + s + '"></i>' + esc(STATUS[s]()) + ' <b class="tm-n">' + c + '</b></span>';
     }).join('');
     var n = entriesAll.length;
     var rdy = entriesAll.filter(function (e) { return !inTest(e); }).length;
-    var onMap = shapes.filter(function (s) { return s.el.getAttribute('data-s') === 'ready'; }).length;
-    map.querySelector('.tm-stats').textContent = n + ' ' + T('places', 'territoires') + ' · ' + rdy + ' ' + T('available', 'disponibles') +
-      ' · ' + onMap + ' ' + T('areas available on the map', 'zones disponibles sur la carte');
+    map.querySelector('.tm-stats').textContent = n + ' ' + T('places', 'territoires') + ' · ' + rdy + ' ' + T('ready', 'prêts') +
+      ' · ' + T('numbers = areas on the map', 'chiffres = zones sur la carte');
   }
 
   function buildSearch() {
@@ -270,6 +289,9 @@
       sce = entriesAll.find(function (e) { return e.id === 'eu-sce'; }) || null;
       base = [0, 0, geo.w, geo.h];
       view = base.slice();
+      var defs = document.createElementNS(NS, 'defs');
+      defs.innerHTML = '<pattern id="tm-hatch" patternUnits="userSpaceOnUse" width="3" height="3" patternTransform="rotate(45)"><rect class="tm-hatch-bg" width="3" height="3"></rect><rect class="tm-hatch-fg" width="1.4" height="3"></rect></pattern>';
+      svg.appendChild(defs);
       g = document.createElementNS(NS, 'g');
       var frag = document.createDocumentFragment();
       geo.f.forEach(function (f, i) {
@@ -277,7 +299,7 @@
         p.setAttribute('d', f.d);
         p.dataset.i = i;
         f.el = p;
-        p.setAttribute('data-s', statusOf(entriesFor(f)));
+        p.setAttribute('data-s', shapeStatus(f));
         if (f.s) p.setAttribute('data-sub', f.s);
         p.setAttribute('data-cc', f.c);
         shapes.push(f);
