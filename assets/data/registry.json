@@ -1991,7 +1991,7 @@
           "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/fr"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -6797,7 +6797,7 @@
           "url": "https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
