@@ -70,3 +70,4 @@
 .tm-note{margin-top:1rem;border-top:1px solid var(--line);padding-top:.75rem}
 
 @media (min-width:768px){.dark .tm-overlay::before{background:radial-gradient(closest-side,color-mix(in oklab,var(--ocean) 55%,transparent) 30%,transparent)}}
+.tm .tm-tip-sub{display:block;font-size:.75rem;opacity:.75;margin-top:.15rem}.tm .tm-sub{margin:.2rem 0 0;font-size:.8rem}
