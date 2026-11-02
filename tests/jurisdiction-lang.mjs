@@ -26,6 +26,25 @@ try {
     if (ui !== want) fallbacks.push(`${j.id}:${want}`);
     n++;
   }
+  // « Loi applicable » : pour une loi à plusieurs versions officielles (law_names), le nom suit la langue de la fiche ;
+  // sinon le nom officiel unique reste tel quel (ex. Portugal en français).
+  const lawOf = () => page.evaluate(() => [...document.querySelectorAll('dt')].find(d => /Gesetz|loi|law|legge|Lei|ley/i.test(d.textContent))?.nextElementSibling?.textContent.trim() || '');
+  for (const j of reg.filter(e => e.law_names && (!only.length || only.includes(e.id)))) {
+    await page.goto(`${base}/jurisdiction.html?id=${j.id}`, { waitUntil: 'networkidle' });
+    for (const [l, name] of Object.entries(j.law_names)) {
+      if (!READY.includes(l)) continue;
+      await page.selectOption('#jur-lang', l);
+      await page.waitForFunction((v) => document.documentElement.lang === v, l);
+      assert.equal(await lawOf(), name, `${j.id}/${l}: loi applicable pas dans la langue de la fiche`);
+    }
+  }
+  if (!only.length || only.includes('pt')) {
+    const pt = reg.find(e => e.id === 'pt');
+    await page.goto(`${base}/jurisdiction.html?id=pt`, { waitUntil: 'networkidle' });
+    await page.selectOption('#jur-lang', 'fr');
+    await page.waitForFunction(() => document.documentElement.lang === 'fr');
+    assert.equal(await lawOf(), pt.law_name, 'pt/fr: nom officiel de la loi');
+  }
   // Le choix d'une autre langue est mémorisé par territoire ; l'accueil reste en français.
   await page.goto(`${base}/jurisdiction.html?id=de`, { waitUntil: 'networkidle' });
   await page.selectOption('#jur-lang', 'fr');

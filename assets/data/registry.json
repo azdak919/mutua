@@ -2034,6 +2034,11 @@
             "form_options": true
           }
         }
+      },
+      "law_names": {
+        "de": "Obligationenrecht (OR), Art. 828 ff. — Die Genossenschaft",
+        "fr": "Code des obligations (CO), art. 828 ss — La société coopérative",
+        "it": "Codice delle obbligazioni (CO), art. 828 segg. — La società cooperativa"
       }
     },
     {

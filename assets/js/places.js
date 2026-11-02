@@ -29,7 +29,11 @@
     var base = (entry.names && (entry.names[locale()] || entry.names.en || entry.names.fr)) || entry.id;
     return String(base).replace(/^Alba \/ /, '').replace(/ \(national\)$/, '');
   }
-  function law(entry) {
+  // Loi à plusieurs versions officielles (law_names) : nom dans la langue de la page, sinon law_name.
+  function law(entry, l) {
+    var ln = entry.law_names;
+    var pl = String(l || (window.MutuaDesign && MutuaDesign.language) || locale() || '').split('-')[0];
+    if (ln && ln[pl]) return ln[pl];
     return String(entry.law_name || '').replace(/\s*\((verify|to verify|à vérifier)\)\s*$/i, '');
   }
   window.MutuaPlaces = { name: name, country: country, law: law };
