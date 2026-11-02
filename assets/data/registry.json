@@ -1991,7 +1991,7 @@
           "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/fr"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -2888,7 +2888,7 @@
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-877"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -2956,7 +2956,7 @@
           "url": "https://www.boe.es/buscar/act.php?id=BOA-d-2014-90375"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -3024,7 +3024,7 @@
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-13298"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -3092,7 +3092,7 @@
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12424"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -3160,7 +3160,7 @@
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-9331"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -3228,7 +3228,7 @@
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-2707"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -3296,7 +3296,7 @@
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-19625"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -3366,8 +3366,8 @@
           "url": "https://portaljuridic.gencat.cat/eli/es-ct/lo/2006/07/19/6"
         },
         "ui_ready": true,
-        "doc_ready": false,
-        "fallback": ""
+        "doc_ready": true,
+        "fallback": "es"
       },
       "ui_languages": [
         "ca",
@@ -3435,7 +3435,7 @@
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16345"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -3505,7 +3505,7 @@
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-9564"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -3576,7 +3576,7 @@
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-4233"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -3645,7 +3645,7 @@
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-9417"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -3713,7 +3713,7 @@
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-13672"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -3781,7 +3781,7 @@
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-191"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -3851,7 +3851,7 @@
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-30177"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -3920,7 +3920,7 @@
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-13944"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -3990,7 +3990,7 @@
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-17235"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -6797,7 +6797,7 @@
           "url": "https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [

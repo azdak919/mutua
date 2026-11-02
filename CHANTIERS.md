@@ -3,9 +3,10 @@
 Fichier de passation entre IA (Claude Code, Codex, Cursor, OpenCode…). Détails dans les issues étiquetées `chantier`.
 
 ## Index
-- [Carte des territoires : subdivisions (Pakistan, Espagne, Royaume-Uni…)](https://github.com/azdak919/mutua/issues/352)
+- Suisse et Portugal : verts sur la carte (loi propre, statuts testés) — https://github.com/azdak919/mutua-jurisdictions/issues/921
+- [Carte des territoires : subdivisions (Pakistan, Royaume-Uni… ; Espagne : 17 communautés disponibles)](https://github.com/azdak919/mutua/issues/352)
 - [Équateur : disponible sur la carte (en cours)](https://github.com/azdak919/mutua/issues/353)
-- [Europe : SCE disponible (siège DE, ES, NL) ; lois nationales coop. à faire, pays hachurés](https://github.com/azdak919/mutua/issues/354)
+- [Europe : SCE disponible (siège DE, ES, NL) ; lois nationales DE (GenG), NL (BW 2:3), ES (Ley 27/1999), IT (Codice civile) disponibles](https://github.com/azdak919/mutua/issues/354)
 
 ## Règles de travail (obligatoires pour toute IA)
 - Commits signés `Azdak <azdak-qc@proton.me>` avec `git commit -s`.
