@@ -687,6 +687,24 @@
       }
     },
     {
+      "id": "ec",
+      "key": "ec",
+      "name": "Équateur",
+      "name_en": "Ecuador",
+      "country": "EC",
+      "law": "Ley Orgánica de Economía Popular y Solidaria (LOEPS)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=ec",
+      "path": "EC",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
       "id": "ee",
       "key": "ee",
       "name": "Estonie",
@@ -3652,6 +3670,24 @@
       "last_verified": null,
       "generatorUrl": "web/generate.html?jur=dk",
       "path": "DK",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "ec",
+      "key": "ec",
+      "name": "Équateur",
+      "name_en": "Ecuador",
+      "country": "EC",
+      "law": "Ley Orgánica de Economía Popular y Solidaria (LOEPS)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=ec",
+      "path": "EC",
       "usable_in_studio": true,
       "runtime_readiness": {
         "status": "ready",

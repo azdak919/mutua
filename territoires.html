@@ -6,9 +6,11 @@
   <meta name="description" content="Trouvez votre province ou votre pays et commencez vos statuts de coopérative.">
   <title>Territoires — Mutua</title>
   <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/territoires-map.css">
   <script src="assets/design-system/mutua.js" defer></script>
   <script src="assets/js/places.js" defer></script>
   <script src="assets/js/atlas.js" defer></script>
+  <script src="assets/js/territoires-map.js" defer></script>
 </head>
 <body class="bg-background text-foreground antialiased">
 <a class="m-skip-link" href="#main" data-fr="Aller au contenu" data-en="Skip to content">Aller au contenu</a>
@@ -24,10 +26,30 @@
     </div>
   </div>
 </header>
-<main id="main" class="mx-auto w-full max-w-6xl px-4 py-12 md:px-6 md:py-16">
-  <h1 class="text-3xl font-semibold tracking-tight md:text-5xl" data-fr="Où sera votre coopérative ?" data-en="Where will your co-op be?">Où sera votre coopérative ?</h1>
-  <p class="mt-3 max-w-2xl text-lg text-muted-foreground" data-fr="Choisissez votre territoire : le parcours suit la loi qui s’y applique." data-en="Pick your place: the journey follows the law that applies there.">Choisissez votre territoire : le parcours suit la loi qui s’y applique.</p>
-  <form id="atlas-filters" role="search" class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-end">
+<main id="main">
+<section id="territoires-map" class="tm" aria-labelledby="tm-title">
+  <div class="tm-overlay">
+    <h1 id="tm-title" data-fr="Où sera votre coopérative ?" data-en="Where will your co-op be?">Où sera votre coopérative ?</h1>
+    <p data-fr="Choisissez votre territoire : le parcours suit la loi qui s’y applique." data-en="Pick your place: the journey follows the law that applies there.">Choisissez votre territoire : le parcours suit la loi qui s’y applique.</p>
+    <form class="tm-search" role="search" aria-label="Carte" data-fr-aria-label="Carte" data-en-aria-label="Map">
+      <label class="sr-only" for="tm-search" data-fr="Aller à un territoire" data-en="Go to a place">Aller à un territoire</label>
+      <input id="tm-search" type="search" list="tm-options" autocomplete="off" placeholder="Aller à… Québec, France, Texas" data-fr-placeholder="Aller à… Québec, France, Texas" data-en-placeholder="Go to… Québec, France, Texas">
+      <datalist id="tm-options"></datalist>
+      <button class="btn h-9 px-4" type="submit" data-fr="Voir" data-en="Go">Voir</button>
+    </form>
+  </div>
+  <div class="tm-stage">
+    <svg role="img" aria-labelledby="tm-svg-title" preserveAspectRatio="xMidYMid meet" viewBox="0 0 1000 520"><title id="tm-svg-title">Carte des territoires couverts par Mutua. La liste complète est sous la carte.</title></svg>
+    <span class="tm-hint" aria-hidden="true" data-fr="Glisser pour déplacer · molette ou pincer pour zoomer" data-en="Drag to pan · scroll or pinch to zoom">Glisser pour déplacer · molette ou pincer pour zoomer</span>
+    <div class="tm-zoom" role="group" aria-label="Zoom"><button type="button" data-zoom="in" aria-label="Zoom avant">+</button><button type="button" data-zoom="out" aria-label="Zoom arrière">−</button><button type="button" data-zoom="reset" aria-label="Vue d’ensemble">⤢</button></div>
+    <div class="tm-tip" hidden></div>
+  </div>
+  <div class="tm-bottom"><div class="tm-legend" aria-label="Légende"></div><div class="tm-stats">Chargement…</div></div>
+  <div class="tm-panel" role="dialog" aria-labelledby="tm-panel-title" tabindex="-1" hidden></div>
+</section>
+<div class="mx-auto w-full max-w-6xl px-4 py-10 md:px-6 md:py-14">
+  <h2 class="text-2xl font-semibold tracking-tight" data-fr="Tous les territoires" data-en="All places">Tous les territoires</h2>
+  <form id="atlas-filters" role="search" class="mt-6 flex flex-col gap-3 sm:flex-row sm:items-end">
     <label class="flex flex-1 flex-col gap-1.5 text-sm font-medium"><span data-fr="Territoire ou loi" data-en="Place or law">Territoire ou loi</span><input class="input h-11 bg-background" id="atlas-query" type="search" autocomplete="off" placeholder="Ex. Québec, Ontario, France…" data-fr-placeholder="Ex. Québec, Ontario, France…" data-en-placeholder="E.g. Québec, Ontario, France…"></label>
     <label class="flex flex-col gap-1.5 text-sm font-medium sm:w-48"><span data-fr="Niveau" data-en="Level">Niveau</span><select class="select h-11 w-full bg-background" id="atlas-level"><option value="" data-fr="Tous" data-en="All">Tous</option><option value="national" data-fr="Pays" data-en="Country">Pays</option><option value="subnational" data-fr="Province, État ou région" data-en="Province, state or region">Province, État ou région</option></select></label>
     <button class="btn h-11 px-4" data-variant="ghost" type="button" id="atlas-clear" data-fr="Effacer" data-en="Clear">Effacer</button>
@@ -35,6 +57,8 @@
   <p id="atlas-count" role="status" aria-live="polite" class="mt-6 text-sm text-muted-foreground">Chargement…</p>
   <div id="atlas-results" class="mt-4 flex flex-col gap-3" aria-busy="true"></div>
   <div class="mt-6 flex justify-center"><button class="btn h-10 px-5" data-variant="outline" id="atlas-more" type="button" hidden data-fr="Afficher plus" data-en="Show more">Afficher plus</button></div>
+  <p class="mt-8 text-xs text-muted-foreground" data-fr="Fond de carte : Natural Earth (domaine public)." data-en="Base map: Natural Earth (public domain).">Fond de carte : Natural Earth (domaine public).</p>
+</div>
 </main>
 <footer class="border-t">
   <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-5 gap-y-2 px-4 py-6 text-sm text-muted-foreground md:px-6">
