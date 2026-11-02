@@ -28,7 +28,15 @@
 
   var map, svg, g, tip, panel, view, base, shapes = [], byCountry = {}, bySub = {}, entriesAll = [];
 
+  // SCE (règlement UE 1435/2003) : utilisable dans les 27 États membres de l'UE et les 3 États de l'EEE hors UE.
+  var EEA = 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO'.split(' ');
+  var sce = null;
   function entriesFor(shape) {
+    var base = baseEntries(shape);
+    if (sce && !shape.s && EEA.indexOf(shape.c) >= 0 && base.indexOf(sce) < 0) base = base.concat([sce]);
+    return base;
+  }
+  function baseEntries(shape) {
     if (shape.s && bySub[shape.s]) return [bySub[shape.s]];
     var list = byCountry[shape.c] || [];
     if (shape.s) { // province sans fiche propre : lois nationales ou fédérales
@@ -149,7 +157,9 @@
     }).join('');
     var n = entriesAll.length;
     var rdy = entriesAll.filter(function (e) { return !inTest(e); }).length;
-    map.querySelector('.tm-stats').textContent = n + ' ' + T('places', 'territoires') + ' · ' + rdy + ' ' + T('available', 'disponibles');
+    var onMap = shapes.filter(function (s) { return s.el.getAttribute('data-s') === 'ready'; }).length;
+    map.querySelector('.tm-stats').textContent = n + ' ' + T('places', 'territoires') + ' · ' + rdy + ' ' + T('available', 'disponibles') +
+      ' · ' + onMap + ' ' + T('areas available on the map', 'zones disponibles sur la carte');
   }
 
   function buildSearch() {
@@ -257,6 +267,7 @@
         (byCountry[e.country] = byCountry[e.country] || []).push(e);
         if (e.subdivision) bySub[String(e.id).toLowerCase()] = e;
       });
+      sce = entriesAll.find(function (e) { return e.id === 'eu-sce'; }) || null;
       base = [0, 0, geo.w, geo.h];
       view = base.slice();
       g = document.createElementNS(NS, 'g');
