@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-02T08:59:41+00:00",
+  "generated_at": "2026-11-03T10:17:20+00:00",
   "source": "local public repository evidence only",
   "dependency_vulnerabilities": "unknown-without-remote-audit",
   "dco": {
