@@ -31,3 +31,4 @@ Quand un chantier avance ou se termine : cocher la liste de l'issue, fermer l'is
 
 - Afrique anglophone (#933) : UG, MW, MU sur la carte ; TZ, ZM, ZW, NA, BW, RW, ET non couverts (motifs dans mutua-jurisdictions/CHANTIERS.md).
 - Asie et Moyen-Orient (#933) : MY sur la carte ; BN, LK, AE, BT, BD, JO en relance (motifs dans mutua-jurisdictions/CHANTIERS.md).
+- Océanie (#933) : VU sur la carte ; NZ reste « Bientôt » ; TO, WS, SB, FJ et le reste en relance (motifs dans mutua-jurisdictions/CHANTIERS.md). Légende « Disponible » vérifiée : 117 → 118 avec MY, pas de bogue.
