@@ -252,11 +252,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "bg",
@@ -292,11 +288,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "bo",
@@ -602,11 +594,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "cf",
@@ -624,11 +612,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "cg",
@@ -646,11 +630,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "ch",
@@ -686,11 +666,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "cl",
@@ -726,11 +702,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "cn",
@@ -1288,34 +1260,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "bg",
-        "cs",
-        "da",
-        "de",
-        "el",
-        "en",
-        "es",
-        "et",
-        "fi",
-        "fr",
-        "ga",
-        "hr",
-        "hu",
-        "it",
-        "lt",
-        "lv",
-        "mt",
-        "nl",
-        "pl",
-        "pt",
-        "ro",
-        "sk",
-        "sl",
-        "sv"
-      ]
+      }
     },
     {
       "id": "fi",
@@ -1333,12 +1278,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fi",
-      "lang_official": [
-        "fi",
-        "sv"
-      ]
+      }
     },
     {
       "id": "fr",
@@ -1374,11 +1314,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "gb-ews",
@@ -1468,11 +1404,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "gq",
@@ -1490,11 +1422,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "gr",
@@ -1548,11 +1476,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "pt",
-      "lang_official": [
-        "pt"
-      ]
+      }
     },
     {
       "id": "hr",
@@ -1840,11 +1764,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "kr",
@@ -1970,11 +1890,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "mt",
@@ -2028,11 +1944,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "ng",
@@ -2410,11 +2322,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "sv",
@@ -2450,11 +2358,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "tg",
@@ -2472,11 +2376,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "th",
@@ -3792,11 +3692,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "bg",
@@ -3832,11 +3728,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "bo",
@@ -4142,11 +4034,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "cf",
@@ -4164,11 +4052,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "cg",
@@ -4186,11 +4070,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "ch",
@@ -4226,11 +4106,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "cl",
@@ -4266,11 +4142,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "cn",
@@ -4828,34 +4700,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "bg",
-        "cs",
-        "da",
-        "de",
-        "el",
-        "en",
-        "es",
-        "et",
-        "fi",
-        "fr",
-        "ga",
-        "hr",
-        "hu",
-        "it",
-        "lt",
-        "lv",
-        "mt",
-        "nl",
-        "pl",
-        "pt",
-        "ro",
-        "sk",
-        "sl",
-        "sv"
-      ]
+      }
     },
     {
       "id": "fi",
@@ -4873,12 +4718,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fi",
-      "lang_official": [
-        "fi",
-        "sv"
-      ]
+      }
     },
     {
       "id": "fr",
@@ -4914,11 +4754,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "gb-ews",
@@ -5008,11 +4844,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "gq",
@@ -5030,11 +4862,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "gr",
@@ -5088,11 +4916,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "pt",
-      "lang_official": [
-        "pt"
-      ]
+      }
     },
     {
       "id": "hr",
@@ -5380,11 +5204,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "kr",
@@ -5510,11 +5330,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "mt",
@@ -5568,11 +5384,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "ng",
@@ -5950,11 +5762,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "sv",
@@ -5990,11 +5798,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "tg",
@@ -6012,11 +5816,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "fr",
-      "lang_official": [
-        "fr"
-      ]
+      }
     },
     {
       "id": "th",
