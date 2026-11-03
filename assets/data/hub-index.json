@@ -18,11 +18,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "at",
@@ -274,11 +270,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "br",
@@ -296,11 +288,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "pt",
-      "lang_official": [
-        "pt"
-      ]
+      }
     },
     {
       "id": "ca-ab",
@@ -588,11 +576,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "cn",
@@ -646,11 +630,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "cu",
@@ -668,11 +648,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "cy",
@@ -762,11 +738,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "ec",
@@ -1306,11 +1278,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "hr",
@@ -1706,11 +1674,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "ng",
@@ -1800,11 +1764,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "pe",
@@ -1822,11 +1782,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "ph",
@@ -1934,11 +1890,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "ro",
@@ -2100,11 +2052,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "th",
@@ -2896,12 +2844,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es",
-        "en"
-      ]
+      }
     },
     {
       "id": "us-ri",
@@ -3135,11 +3078,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "vn",
@@ -3195,11 +3134,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "at",
@@ -3451,11 +3386,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "br",
@@ -3473,11 +3404,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "pt",
-      "lang_official": [
-        "pt"
-      ]
+      }
     },
     {
       "id": "ca-ab",
@@ -3765,11 +3692,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "cn",
@@ -3823,11 +3746,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "cu",
@@ -3845,11 +3764,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "cy",
@@ -3939,11 +3854,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "ec",
@@ -4483,11 +4394,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "hr",
@@ -4883,11 +4790,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "ng",
@@ -4977,11 +4880,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "pe",
@@ -4999,11 +4898,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "ph",
@@ -5111,11 +5006,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "ro",
@@ -5277,11 +5168,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "th",
@@ -6073,12 +5960,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es",
-        "en"
-      ]
+      }
     },
     {
       "id": "us-ri",
@@ -6312,11 +6194,7 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      },
-      "lang_default": "es",
-      "lang_official": [
-        "es"
-      ]
+      }
     },
     {
       "id": "vn",
@@ -6357,9 +6235,9 @@
   ],
   "in_test": [],
   "counts": {
-    "total": 173,
-    "peer": 173,
+    "total": 166,
+    "peer": 166,
     "SX": 0,
-    "ready": 173
+    "ready": 166
   }
 }
