@@ -5,6 +5,7 @@ Fichier de passation entre IA (Claude Code, Codex, Cursor, OpenCode…). Détail
 ## Index
 - Amérique latine : GT, SV, PA, DO, BO, PY, CU ajoutés ; AR, BR, CL, CO, MX, PE, UY, US-PR verts sur la carte ; HN, NI, CR, VE, HT en relance — https://github.com/azdak919/mutua-jurisdictions/issues/929
 - Reste de l'Europe : LI, SM ajoutés ; AT, PL, LI, SM verts ; pays UE sans modèle de statuts hachurés via eu-sce ; MC, AD, BY, Balkans, MD, UA en relance — https://github.com/azdak919/mutua-jurisdictions/issues/931
+- SCE : siège possible dans 12 pays de plus (CZ, DK, EE, FI, HR, IS, LV, MT, NO, SE, SI, SK) ; OHADA (AUSCOOP) : BJ, BF, CM, CF, KM, CG, CI, GA, GN, GW, GQ, ML, NE, CD, TD, TG ajoutés, SN complété ; KE, MA et Afrique anglophone en relance — https://github.com/azdak919/mutua-jurisdictions/issues/933
 - Nouvelle-Angleterre (MA, ME, CT, VT, NH, RI), Suisse et Portugal : verts sur la carte (lois propres sourcées, statuts testés) — https://github.com/azdak919/mutua-jurisdictions/issues/924
 - Sud des États-Unis : 11 territoires verts (DE, MD, VA, WV, NC, SC, OK, FL, KY, LA, DC) ; TN, GA, AL, MS, AR sans source lisible — https://github.com/azdak919/mutua-jurisdictions/issues/927
 - Carte : cadrage initial sans rien sous le titre ni la légende (test carte-cadrage)
