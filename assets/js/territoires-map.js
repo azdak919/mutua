@@ -60,7 +60,7 @@
   }
   function shapeStatus(shape) {
     var mine = own(shape);
-    if (mine && !inTest(mine)) return 'ready';
+    if (mine && !inTest(mine)) return (mine.publication && mine.publication.coverage === 'partial') ? 'partial' : 'ready';
     var others = entriesFor(shape).filter(function (e) { return e !== mine; });
     if (others.some(function (e) { return !inTest(e); })) return 'partial';
     if (mine || others.length) return 'test';
