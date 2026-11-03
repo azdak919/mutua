@@ -6,6 +6,7 @@ import { chromium } from 'playwright';
 import { base } from './helpers.mjs';
 
 const reg = JSON.parse(fs.readFileSync(new URL('../assets/data/registry.json', import.meta.url))).jurisdictions;
+const orient = JSON.parse(fs.readFileSync(new URL('../assets/data/orientation.json', import.meta.url)));
 const only = process.argv.slice(2);
 const browser = await chromium.launch({ headless: true });
 const page = await browser.newPage();
@@ -14,6 +15,8 @@ try {
   for (const j of reg) {
     if (only.length && !only.includes(j.id)) continue;
     if (j.publication && j.publication.visible_in_studio === false) continue;
+    const lo = orient.leaves[j.id];
+    if (!lo || !(lo.types || []).length) { assert.ok(!(await (async () => { await page.goto(`${base}/jurisdiction.html?id=${encodeURIComponent(j.id)}`, { waitUntil: 'networkidle' }); return page.locator('#orientation summary').isVisible(); })()), `${j.id}: questionnaire affiché sans type`); continue; }
     await page.goto(`${base}/jurisdiction.html?id=${encodeURIComponent(j.id)}`, { waitUntil: 'networkidle' });
     await page.locator('#orientation summary').click();
     const qs = page.locator('#orientation fieldset');

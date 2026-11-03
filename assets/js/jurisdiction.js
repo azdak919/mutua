@@ -190,7 +190,8 @@
     window.MutuaOrientation = orientationData;
     var leaf = MutuaOrient.leafOf(en.id);
     var t = MutuaOrient.textFor(en.id, ui);
-    if (!leaf || !t) return;
+    // Loi à forme unique (ex. AT, eGen) : aucun choix de type, donc pas de questionnaire.
+    if (!leaf || !t || !(leaf.types || []).length) { var sec = box.closest('section'); if (sec) sec.hidden = true; return; }
     document.getElementById('orientation-title').textContent = t.ui.hubTitle;
     MutuaOrient.mount(box, {
       jur: en.id, lang: ui, title: t.ui.title,
