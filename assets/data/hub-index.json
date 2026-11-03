@@ -1911,6 +1911,42 @@
       }
     },
     {
+      "id": "mu",
+      "key": "mu",
+      "name": "Maurice",
+      "name_en": "Mauritius",
+      "country": "MU",
+      "law": "Co-operatives Act 2016",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=mu",
+      "path": "MU",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "mw",
+      "key": "mw",
+      "name": "Malawi",
+      "name_en": "Malawi",
+      "country": "MW",
+      "law": "Cooperative Societies Act (Chapter 47:02)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=mw",
+      "path": "MW",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
       "id": "mx",
       "key": "mx",
       "name": "Mexique (national)",
@@ -2426,6 +2462,24 @@
       "last_verified": null,
       "generatorUrl": "web/generate.html?jur=tr",
       "path": "TR",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "ug",
+      "key": "ug",
+      "name": "Ouganda",
+      "name_en": "Uganda",
+      "country": "UG",
+      "law": "Cooperative Societies Act (Chapter 107)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=ug",
+      "path": "UG",
       "usable_in_studio": true,
       "runtime_readiness": {
         "status": "ready",
@@ -5351,6 +5405,42 @@
       }
     },
     {
+      "id": "mu",
+      "key": "mu",
+      "name": "Maurice",
+      "name_en": "Mauritius",
+      "country": "MU",
+      "law": "Co-operatives Act 2016",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=mu",
+      "path": "MU",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "mw",
+      "key": "mw",
+      "name": "Malawi",
+      "name_en": "Malawi",
+      "country": "MW",
+      "law": "Cooperative Societies Act (Chapter 47:02)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=mw",
+      "path": "MW",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
       "id": "mx",
       "key": "mx",
       "name": "Mexique (national)",
@@ -5866,6 +5956,24 @@
       "last_verified": null,
       "generatorUrl": "web/generate.html?jur=tr",
       "path": "TR",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "ug",
+      "key": "ug",
+      "name": "Ouganda",
+      "name_en": "Uganda",
+      "country": "UG",
+      "law": "Cooperative Societies Act (Chapter 107)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=ug",
+      "path": "UG",
       "usable_in_studio": true,
       "runtime_readiness": {
         "status": "ready",
