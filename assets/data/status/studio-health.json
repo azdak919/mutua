@@ -1,7 +1,7 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-10-31T06:59:50+00:00",
-  "source_commit": "ee63ec93970437a4189d8081d751323b382f2353",
+  "generated_at": "2026-11-03T19:38:13+00:00",
+  "source_commit": "2cd305752977b7d25b2e04bb079aa1f789da827f",
   "release": "static-main",
   "build": "static-files-present",
   "e2e": "not-run-in-projection",
@@ -15,8 +15,8 @@
     "HTML",
     "structured JSON"
   ],
-  "packs_total": 165,
-  "packs_ready": 165,
+  "packs_total": 198,
+  "packs_ready": 198,
   "accessibility": "automated-and-manual-tests-required",
   "repository": "mutua-studio"
 }
