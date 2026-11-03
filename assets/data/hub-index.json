@@ -237,6 +237,28 @@
       }
     },
     {
+      "id": "bf",
+      "key": "bf",
+      "name": "Burkina Faso",
+      "name_en": "Burkina Faso",
+      "country": "BF",
+      "law": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=bf",
+      "path": "BF",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      },
+      "lang_default": "fr",
+      "lang_official": [
+        "fr"
+      ]
+    },
+    {
       "id": "bg",
       "key": "bg",
       "name": "Bulgarie",
@@ -253,6 +275,28 @@
         "status": "ready",
         "missing": []
       }
+    },
+    {
+      "id": "bj",
+      "key": "bj",
+      "name": "Bénin",
+      "name_en": "Benin",
+      "country": "BJ",
+      "law": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=bj",
+      "path": "BJ",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      },
+      "lang_default": "fr",
+      "lang_official": [
+        "fr"
+      ]
     },
     {
       "id": "bo",
@@ -543,6 +587,72 @@
       }
     },
     {
+      "id": "cd",
+      "key": "cd",
+      "name": "République démocratique du Congo",
+      "name_en": "Democratic Republic of the Congo",
+      "country": "CD",
+      "law": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=cd",
+      "path": "CD",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      },
+      "lang_default": "fr",
+      "lang_official": [
+        "fr"
+      ]
+    },
+    {
+      "id": "cf",
+      "key": "cf",
+      "name": "République centrafricaine",
+      "name_en": "Central African Republic",
+      "country": "CF",
+      "law": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=cf",
+      "path": "CF",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      },
+      "lang_default": "fr",
+      "lang_official": [
+        "fr"
+      ]
+    },
+    {
+      "id": "cg",
+      "key": "cg",
+      "name": "République du Congo",
+      "name_en": "Republic of the Congo",
+      "country": "CG",
+      "law": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=cg",
+      "path": "CG",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      },
+      "lang_default": "fr",
+      "lang_official": [
+        "fr"
+      ]
+    },
+    {
       "id": "ch",
       "key": "ch",
       "name": "Suisse",
@@ -561,6 +671,28 @@
       }
     },
     {
+      "id": "ci",
+      "key": "ci",
+      "name": "Côte d’Ivoire",
+      "name_en": "Côte d'Ivoire",
+      "country": "CI",
+      "law": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=ci",
+      "path": "CI",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      },
+      "lang_default": "fr",
+      "lang_official": [
+        "fr"
+      ]
+    },
+    {
       "id": "cl",
       "key": "cl",
       "name": "Chili",
@@ -577,6 +709,28 @@
         "status": "ready",
         "missing": []
       }
+    },
+    {
+      "id": "cm",
+      "key": "cm",
+      "name": "Cameroun",
+      "name_en": "Cameroon",
+      "country": "CM",
+      "law": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=cm",
+      "path": "CM",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      },
+      "lang_default": "fr",
+      "lang_official": [
+        "fr"
+      ]
     },
     {
       "id": "cn",
@@ -1134,7 +1288,34 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      }
+      },
+      "lang_default": "fr",
+      "lang_official": [
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "ga",
+        "hr",
+        "hu",
+        "it",
+        "lt",
+        "lv",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "sl",
+        "sv"
+      ]
     },
     {
       "id": "fi",
@@ -1152,7 +1333,12 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      }
+      },
+      "lang_default": "fi",
+      "lang_official": [
+        "fi",
+        "sv"
+      ]
     },
     {
       "id": "fr",
@@ -1171,6 +1357,28 @@
         "status": "ready",
         "missing": []
       }
+    },
+    {
+      "id": "ga",
+      "key": "ga",
+      "name": "Gabon",
+      "name_en": "Gabon",
+      "country": "GA",
+      "law": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=ga",
+      "path": "GA",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      },
+      "lang_default": "fr",
+      "lang_official": [
+        "fr"
+      ]
     },
     {
       "id": "gb-ews",
@@ -1245,6 +1453,50 @@
       }
     },
     {
+      "id": "gn",
+      "key": "gn",
+      "name": "Guinée",
+      "name_en": "Guinea",
+      "country": "GN",
+      "law": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=gn",
+      "path": "GN",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      },
+      "lang_default": "fr",
+      "lang_official": [
+        "fr"
+      ]
+    },
+    {
+      "id": "gq",
+      "key": "gq",
+      "name": "Guinée équatoriale",
+      "name_en": "Equatorial Guinea",
+      "country": "GQ",
+      "law": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=gq",
+      "path": "GQ",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      },
+      "lang_default": "es",
+      "lang_official": [
+        "es"
+      ]
+    },
+    {
       "id": "gr",
       "key": "gr",
       "name": "Grèce",
@@ -1279,6 +1531,28 @@
         "status": "ready",
         "missing": []
       }
+    },
+    {
+      "id": "gw",
+      "key": "gw",
+      "name": "Guinée-Bissau",
+      "name_en": "Guinea-Bissau",
+      "country": "GW",
+      "law": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=gw",
+      "path": "GW",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      },
+      "lang_default": "pt",
+      "lang_official": [
+        "pt"
+      ]
     },
     {
       "id": "hr",
@@ -1551,6 +1825,28 @@
       }
     },
     {
+      "id": "km",
+      "key": "km",
+      "name": "Comores",
+      "name_en": "Comoros",
+      "country": "KM",
+      "law": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=km",
+      "path": "KM",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      },
+      "lang_default": "fr",
+      "lang_official": [
+        "fr"
+      ]
+    },
+    {
       "id": "kr",
       "key": "kr",
       "name": "Corée du Sud (national)",
@@ -1659,6 +1955,28 @@
       }
     },
     {
+      "id": "ml",
+      "key": "ml",
+      "name": "Mali",
+      "name_en": "Mali",
+      "country": "ML",
+      "law": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=ml",
+      "path": "ML",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      },
+      "lang_default": "fr",
+      "lang_official": [
+        "fr"
+      ]
+    },
+    {
       "id": "mt",
       "key": "mt",
       "name": "Malte",
@@ -1693,6 +2011,28 @@
         "status": "ready",
         "missing": []
       }
+    },
+    {
+      "id": "ne",
+      "key": "ne",
+      "name": "Niger",
+      "name_en": "Niger",
+      "country": "NE",
+      "law": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=ne",
+      "path": "NE",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      },
+      "lang_default": "fr",
+      "lang_official": [
+        "fr"
+      ]
     },
     {
       "id": "ng",
@@ -2070,7 +2410,11 @@
       "runtime_readiness": {
         "status": "ready",
         "missing": []
-      }
+      },
+      "lang_default": "fr",
+      "lang_official": [
+        "fr"
+      ]
     },
     {
       "id": "sv",
@@ -2089,6 +2433,50 @@
         "status": "ready",
         "missing": []
       }
+    },
+    {
+      "id": "td",
+      "key": "td",
+      "name": "Tchad",
+      "name_en": "Chad",
+      "country": "TD",
+      "law": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=td",
+      "path": "TD",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      },
+      "lang_default": "fr",
+      "lang_official": [
+        "fr"
+      ]
+    },
+    {
+      "id": "tg",
+      "key": "tg",
+      "name": "Togo",
+      "name_en": "Togo",
+      "country": "TG",
+      "law": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=tg",
+      "path": "TG",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      },
+      "lang_default": "fr",
+      "lang_official": [
+        "fr"
+      ]
     },
     {
       "id": "th",
