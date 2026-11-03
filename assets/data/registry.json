@@ -11,10 +11,10 @@
     "Global coverage — no grade ladder, no regional-club filter."
   ],
   "counts": {
-    "total": 166,
-    "peer": 166,
+    "total": 168,
+    "peer": 168,
     "SX": 0,
-    "ready": 166
+    "ready": 168
   },
   "jurisdictions": [
     {
@@ -41,7 +41,7 @@
           "url": "https://www.argentina.gob.ar/"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -66,8 +66,8 @@
       },
       "pack": {
         "path": "packs/ar/ar@1.0.0.json",
-        "content_hash": "sha256:ff1b1c8cc4af68147bde890a16a2fe9678a640c1d76d765751aa45abc8cf6735",
-        "source_commit": "fe224bc55834b8a20846d4d55d928639cc713790",
+        "content_hash": "sha256:4cf0fe8b82c6608b92e6aa785c06b3677d47fcf0c79e6ea905608dc3b4236c2f",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -109,7 +109,7 @@
           "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001680"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -134,8 +134,8 @@
       },
       "pack": {
         "path": "packs/at/at@1.0.0.json",
-        "content_hash": "sha256:2bea4dd5a617207b6a148cd13ea2d503fd1ec677d7c58c2f850f492ee89b0d77",
-        "source_commit": "fe224bc55834b8a20846d4d55d928639cc713790",
+        "content_hash": "sha256:e6d9f056c2ace1149c2c56a8ea55e09d8ec45178219db884e56b9880006e3087",
+        "source_commit": "e800e19cca8ed68e9ce7b96985b90cc8772da063",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -890,6 +890,72 @@
       }
     },
     {
+      "id": "bf",
+      "country": "BF",
+      "subdivision": null,
+      "names": {
+        "en": "Burkina Faso",
+        "fr": "Burkina Faso"
+      },
+      "deposit_languages": [
+        "fr"
+      ],
+      "languages": {
+        "official": [
+          "fr"
+        ],
+        "default": "fr",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+          "url": "https://www.ohada.org/droit-des-societes-cooperatives/"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "fr",
+        "en"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "BF",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/bf/bf@1.0.0.json",
+        "content_hash": "sha256:2f3ffcf49b198c6a2e67a70413ec3df37594e077baac1d60d7b6dd09f23e9082",
+        "source_commit": "02b9db39350565ef2715cc36aaed77b1c44e8bf4",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
       "id": "bg",
       "country": "BG",
       "subdivision": null,
@@ -962,6 +1028,140 @@
       }
     },
     {
+      "id": "bj",
+      "country": "BJ",
+      "subdivision": null,
+      "names": {
+        "en": "Benin",
+        "fr": "Bénin"
+      },
+      "deposit_languages": [
+        "fr"
+      ],
+      "languages": {
+        "official": [
+          "fr"
+        ],
+        "default": "fr",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+          "url": "https://www.ohada.org/droit-des-societes-cooperatives/"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "fr",
+        "en"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "BJ",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/bj/bj@1.0.0.json",
+        "content_hash": "sha256:b61efb81e3e83ca2c8b3795c39bb8dc86bb93ff036e7e8c5c497b1d4bc3052d3",
+        "source_commit": "02b9db39350565ef2715cc36aaed77b1c44e8bf4",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "bo",
+      "country": "BO",
+      "subdivision": null,
+      "names": {
+        "en": "Bolivia",
+        "es": "Bolivia",
+        "fr": "Bolivie"
+      },
+      "deposit_languages": [
+        "es"
+      ],
+      "languages": {
+        "official": [
+          "es"
+        ],
+        "default": "es",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Ley N.º 356 — Ley General de Cooperativas",
+          "url": "https://www.bcb.gob.bo/webdocs/normativa/2013%20-%20LEY%200356%20-%20General%20de%20Cooperativas.pdf"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "es",
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "BO",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Ley N.º 356 — Ley General de Cooperativas",
+      "source_url": "https://www.bcb.gob.bo/webdocs/normativa/2013%20-%20LEY%200356%20-%20General%20de%20Cooperativas.pdf",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/bo/bo@1.0.0.json",
+        "content_hash": "sha256:97696fec4b25527edcbe66d654891f86146d265a83518186b2c09e9d133396a2",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
       "id": "br",
       "country": "BR",
       "subdivision": null,
@@ -985,7 +1185,7 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l5764.htm"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -1010,8 +1210,8 @@
       },
       "pack": {
         "path": "packs/br/br@1.0.0.json",
-        "content_hash": "sha256:9bd4367313f67f4b802c6cdb179030d821429504c2a3f00d67ed37abd64f81f2",
-        "source_commit": "fe224bc55834b8a20846d4d55d928639cc713790",
+        "content_hash": "sha256:474b7a3962fccf39a6b1e8c6215aa2a54606dcb60e1c16575f1462c4b74d035a",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -1964,6 +2164,204 @@
       }
     },
     {
+      "id": "cd",
+      "country": "CD",
+      "subdivision": null,
+      "names": {
+        "en": "Democratic Republic of the Congo",
+        "fr": "République démocratique du Congo"
+      },
+      "deposit_languages": [
+        "fr"
+      ],
+      "languages": {
+        "official": [
+          "fr"
+        ],
+        "default": "fr",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+          "url": "https://www.ohada.org/droit-des-societes-cooperatives/"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "fr",
+        "en"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "CD",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/cd/cd@1.0.0.json",
+        "content_hash": "sha256:006cf6212c2461f0c351eb7f3d265103f3d3856365cc53bc5f9fed498394c173",
+        "source_commit": "02b9db39350565ef2715cc36aaed77b1c44e8bf4",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "cf",
+      "country": "CF",
+      "subdivision": null,
+      "names": {
+        "en": "Central African Republic",
+        "fr": "République centrafricaine"
+      },
+      "deposit_languages": [
+        "fr"
+      ],
+      "languages": {
+        "official": [
+          "fr"
+        ],
+        "default": "fr",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+          "url": "https://www.ohada.org/droit-des-societes-cooperatives/"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "fr",
+        "en"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "CF",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/cf/cf@1.0.0.json",
+        "content_hash": "sha256:d549fb709f88c65ea20f551f9a2ddfb9ed26a5525bb0029a80c1ff1344b5a690",
+        "source_commit": "02b9db39350565ef2715cc36aaed77b1c44e8bf4",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "cg",
+      "country": "CG",
+      "subdivision": null,
+      "names": {
+        "en": "Republic of the Congo",
+        "fr": "République du Congo"
+      },
+      "deposit_languages": [
+        "fr"
+      ],
+      "languages": {
+        "official": [
+          "fr"
+        ],
+        "default": "fr",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+          "url": "https://www.ohada.org/droit-des-societes-cooperatives/"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "fr",
+        "en"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "CG",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/cg/cg@1.0.0.json",
+        "content_hash": "sha256:7aee851621ee014dfa035d5bb6f939fe7cf77ba6de40784671d88216dbe32053",
+        "source_commit": "02b9db39350565ef2715cc36aaed77b1c44e8bf4",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
       "id": "ch",
       "country": "CH",
       "subdivision": null,
@@ -2024,13 +2422,84 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
             "intent_map": false,
+            "form_options": true
+          }
+        }
+      },
+      "law_names": {
+        "de": "Obligationenrecht (OR), Art. 828 ff. — Die Genossenschaft",
+        "fr": "Code des obligations (CO), art. 828 ss — La société coopérative",
+        "it": "Codice delle obbligazioni (CO), art. 828 segg. — La società cooperativa"
+      }
+    },
+    {
+      "id": "ci",
+      "country": "CI",
+      "subdivision": null,
+      "names": {
+        "en": "Côte d'Ivoire",
+        "fr": "Côte d’Ivoire"
+      },
+      "deposit_languages": [
+        "fr"
+      ],
+      "languages": {
+        "official": [
+          "fr"
+        ],
+        "default": "fr",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+          "url": "https://www.ohada.org/droit-des-societes-cooperatives/"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "fr",
+        "en"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "CI",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/ci/ci@1.0.0.json",
+        "content_hash": "sha256:27e16c985b8aff72275dc6c1a9f83f1364bf0c90e2050029d42d278d903a4a9b",
+        "source_commit": "02b9db39350565ef2715cc36aaed77b1c44e8bf4",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
             "form_options": true
           }
         }
@@ -2060,7 +2529,7 @@
           "url": "https://www.bcn.cl/leychile/navegar?idNorma=221322"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -2085,8 +2554,74 @@
       },
       "pack": {
         "path": "packs/cl/cl@1.0.0.json",
-        "content_hash": "sha256:72355d7f282d8c6bf30205354dc80d53e4327af34467a23521ed6183d4cea5aa",
-        "source_commit": "fe224bc55834b8a20846d4d55d928639cc713790",
+        "content_hash": "sha256:77684ef1627e224158ec39ee6020d56839acdb7d145f7b22eedc8d6fb9530f8a",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "cm",
+      "country": "CM",
+      "subdivision": null,
+      "names": {
+        "en": "Cameroon",
+        "fr": "Cameroun"
+      },
+      "deposit_languages": [
+        "fr"
+      ],
+      "languages": {
+        "official": [
+          "fr"
+        ],
+        "default": "fr",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+          "url": "https://www.ohada.org/droit-des-societes-cooperatives/"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "fr",
+        "en"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "CM",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/cm/cm@1.0.0.json",
+        "content_hash": "sha256:f6406dfefa6a3bc6999c7672638a1be011fb69a9e30879cf43deea593fc21872",
+        "source_commit": "02b9db39350565ef2715cc36aaed77b1c44e8bf4",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2265,7 +2800,7 @@
           "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=9211"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -2290,8 +2825,76 @@
       },
       "pack": {
         "path": "packs/co/co@1.0.0.json",
-        "content_hash": "sha256:c6813ecafe5e2db5766ec0494db403c33ac14dacaec1373ba82405324111a8d6",
-        "source_commit": "fe224bc55834b8a20846d4d55d928639cc713790",
+        "content_hash": "sha256:70d0b8968425dc5b174d30101484384e112e39fef0e0c913ba1987596bcf2606",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "cu",
+      "country": "CU",
+      "subdivision": null,
+      "names": {
+        "en": "Cuba",
+        "es": "Cuba",
+        "fr": "Cuba"
+      },
+      "deposit_languages": [
+        "es"
+      ],
+      "languages": {
+        "official": [
+          "es"
+        ],
+        "default": "es",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Decreto-Ley 89 de las cooperativas no agropecuarias",
+          "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-es12.pdf"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "es",
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "CU",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Decreto-Ley 89 de las cooperativas no agropecuarias",
+      "source_url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-es12.pdf",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/cu/cu@1.0.0.json",
+        "content_hash": "sha256:5b424169bfbb614d7477d07a83c5efe67645c4dc20822b1ef6e32ce7c97a92de",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2571,6 +3174,74 @@
         "path": "packs/dk/dk@1.0.0.json",
         "content_hash": "sha256:5cef577d4c398172496e86f2d2abd93dc697b2ec9201f76c12bac1101c1d178a",
         "source_commit": "fe224bc55834b8a20846d4d55d928639cc713790",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "do",
+      "country": "DO",
+      "subdivision": null,
+      "names": {
+        "en": "Dominican Republic",
+        "es": "República Dominicana",
+        "fr": "République dominicaine"
+      },
+      "deposit_languages": [
+        "es"
+      ],
+      "languages": {
+        "official": [
+          "es"
+        ],
+        "default": "es",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Ley N.º 127 sobre Asociaciones Cooperativas",
+          "url": "https://idecoop.gob.do/wp-content/uploads/2023/06/Ley-127-64-Sobre-Asociaciones-Cooperativas.pdf"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "es",
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "DO",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Ley N.º 127 sobre Asociaciones Cooperativas",
+      "source_url": "https://idecoop.gob.do/wp-content/uploads/2023/06/Ley-127-64-Sobre-Asociaciones-Cooperativas.pdf",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/do/do@1.0.0.json",
+        "content_hash": "sha256:2d9759ef67c0115de26645a984c535f8b4ff6d3a4bb938d4c1e5b2933b844b00",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -4150,8 +4821,8 @@
       },
       "pack": {
         "path": "packs/eu-sce/eu-sce@1.0.0.json",
-        "content_hash": "sha256:42bff8bc4ed3c4d090f139e74042b6f6824c9fa7d8997b3b94c02d9d5d32528b",
-        "source_commit": "fe224bc55834b8a20846d4d55d928639cc713790",
+        "content_hash": "sha256:ffe4b614d822fb68cc4f668a609451ccac61adfa27e3edcc5b09fe75d7a0b83a",
+        "source_commit": "02b9db39350565ef2715cc36aaed77b1c44e8bf4",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -4221,18 +4892,18 @@
       },
       "pack": {
         "path": "packs/fi/fi@1.0.0.json",
-        "content_hash": "sha256:a4f3d76d73e7d06bfc56680d66c09e9b7fa227645dce924043b74bf0d4c65b44",
-        "source_commit": "fe224bc55834b8a20846d4d55d928639cc713790",
+        "content_hash": "sha256:4612fb5eb20d118866492dc21c727aa4f74f1280c060be7f91f5c6041fcbe511",
+        "source_commit": "02b9db39350565ef2715cc36aaed77b1c44e8bf4",
         "readiness": {
           "status": "ready",
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
-            "concordance": false,
+            "concordance": true,
             "statuts": false,
             "intent_map": false,
             "form_options": true
@@ -4301,6 +4972,72 @@
             "concordance": true,
             "statuts": true,
             "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "ga",
+      "country": "GA",
+      "subdivision": null,
+      "names": {
+        "en": "Gabon",
+        "fr": "Gabon"
+      },
+      "deposit_languages": [
+        "fr"
+      ],
+      "languages": {
+        "official": [
+          "fr"
+        ],
+        "default": "fr",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+          "url": "https://www.ohada.org/droit-des-societes-cooperatives/"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "fr",
+        "en"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "GA",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/ga/ga@1.0.0.json",
+        "content_hash": "sha256:1c25edd01d1583961215e3f8f138ef33a671f9c66a9511469ee63ff8903fb9f0",
+        "source_commit": "02b9db39350565ef2715cc36aaed77b1c44e8bf4",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
             "form_options": true
           }
         }
@@ -4577,6 +5314,139 @@
       }
     },
     {
+      "id": "gn",
+      "country": "GN",
+      "subdivision": null,
+      "names": {
+        "en": "Guinea",
+        "fr": "Guinée"
+      },
+      "deposit_languages": [
+        "fr"
+      ],
+      "languages": {
+        "official": [
+          "fr"
+        ],
+        "default": "fr",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+          "url": "https://www.ohada.org/droit-des-societes-cooperatives/"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "fr",
+        "en"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "GN",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/gn/gn@1.0.0.json",
+        "content_hash": "sha256:6730ace34d3faaa831e962d404cae5aec849c25aafaa3cb5ad19248449d11229",
+        "source_commit": "02b9db39350565ef2715cc36aaed77b1c44e8bf4",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "gq",
+      "country": "GQ",
+      "subdivision": null,
+      "names": {
+        "en": "Equatorial Guinea",
+        "fr": "Guinée équatoriale"
+      },
+      "deposit_languages": [
+        "es"
+      ],
+      "languages": {
+        "official": [
+          "es"
+        ],
+        "default": "es",
+        "choice": "fixed",
+        "basis": "statute",
+        "source": {
+          "title": "Traité relatif à l’harmonisation du droit des affaires en Afrique (révisé à Québec, 2008), art. 42 : langues de travail français, anglais, espagnol, portugais",
+          "url": "https://www.ohada.org/traite-portant-revision-du-traite-relatif-a-lharmonisation-du-droit-des-affaires-en-afrique/"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "es",
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "GQ",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/gq/gq@1.0.0.json",
+        "content_hash": "sha256:ba4a49565c53669b969a35171c58a8a7dbda6ea190fa9d65c94ed1f425188a86",
+        "source_commit": "02b9db39350565ef2715cc36aaed77b1c44e8bf4",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
       "id": "gr",
       "country": "GR",
       "subdivision": null,
@@ -4646,6 +5516,141 @@
       "soon_reason": {
         "fr": "Aucun texte consolidé officiel de la loi grecque n° 1667/1986 n’est disponible librement : l’archive repose pour l’instant sur une consolidation privée.",
         "en": "No official consolidated text of Greek Law 1667/1986 is freely available: the archive currently relies on a private consolidation."
+      }
+    },
+    {
+      "id": "gt",
+      "country": "GT",
+      "subdivision": null,
+      "names": {
+        "en": "Guatemala",
+        "es": "Guatemala",
+        "fr": "Guatemala"
+      },
+      "deposit_languages": [
+        "es"
+      ],
+      "languages": {
+        "official": [
+          "es"
+        ],
+        "default": "es",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Ley General de Cooperativas (Decreto 82-78)",
+          "url": "https://www.inacop.gob.gt/wp-content/uploads/2023/06/Ley-General-de-Cooperativas-y-su-Reglamento.pdf"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "es",
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "GT",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Ley General de Cooperativas (Decreto 82-78)",
+      "source_url": "https://www.inacop.gob.gt/wp-content/uploads/2023/06/Ley-General-de-Cooperativas-y-su-Reglamento.pdf",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/gt/gt@1.0.0.json",
+        "content_hash": "sha256:da3c4c59378cb3104615409831e5ef79bad9ccbd08f17759f6bedc142cb93ae5",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "gw",
+      "country": "GW",
+      "subdivision": null,
+      "names": {
+        "en": "Guinea-Bissau",
+        "fr": "Guinée-Bissau"
+      },
+      "deposit_languages": [
+        "pt"
+      ],
+      "languages": {
+        "official": [
+          "pt"
+        ],
+        "default": "pt",
+        "choice": "fixed",
+        "basis": "statute",
+        "source": {
+          "title": "Traité relatif à l’harmonisation du droit des affaires en Afrique (révisé à Québec, 2008), art. 42 : langues de travail français, anglais, espagnol, portugais",
+          "url": "https://www.ohada.org/traite-portant-revision-du-traite-relatif-a-lharmonisation-du-droit-des-affaires-en-afrique/"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "pt",
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "GW",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/gw/gw@1.0.0.json",
+        "content_hash": "sha256:11d4fefd22030a39cad746cb7a4b922f698ed32a9c6d475fa37c470b797e3b28",
+        "source_commit": "02b9db39350565ef2715cc36aaed77b1c44e8bf4",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
       }
     },
     {
@@ -5674,6 +6679,72 @@
       }
     },
     {
+      "id": "km",
+      "country": "KM",
+      "subdivision": null,
+      "names": {
+        "en": "Comoros",
+        "fr": "Comores"
+      },
+      "deposit_languages": [
+        "fr"
+      ],
+      "languages": {
+        "official": [
+          "fr"
+        ],
+        "default": "fr",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+          "url": "https://www.ohada.org/droit-des-societes-cooperatives/"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "fr",
+        "en"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "KM",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/km/km@1.0.0.json",
+        "content_hash": "sha256:5ea9aebed77c16d0941a957288b04a808296169f362237042540aee6faa25f6e",
+        "source_commit": "02b9db39350565ef2715cc36aaed77b1c44e8bf4",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
       "id": "kr",
       "country": "KR",
       "subdivision": null,
@@ -5736,6 +6807,74 @@
             "concordance": true,
             "statuts": true,
             "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "li",
+      "country": "LI",
+      "subdivision": null,
+      "names": {
+        "en": "Liechtenstein",
+        "de": "Liechtenstein",
+        "fr": "Liechtenstein"
+      },
+      "deposit_languages": [
+        "de"
+      ],
+      "languages": {
+        "official": [
+          "de"
+        ],
+        "default": "de",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Personen- und Gesellschaftsrecht (PGR), Art. 428–495",
+          "url": "https://www.gesetze.li/konso/1926004000"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "de",
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "LI",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Personen- und Gesellschaftsrecht (PGR), Art. 428–495",
+      "source_url": "https://www.gesetze.li/konso/1926004000",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/li/li@1.0.0.json",
+        "content_hash": "sha256:a999e91502ea9bc9da89b32e1d96f799d9381aa002d5d29c232c83116fadb738",
+        "source_commit": "e800e19cca8ed68e9ce7b96985b90cc8772da063",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
             "form_options": true
           }
         }
@@ -6024,6 +7163,72 @@
       }
     },
     {
+      "id": "ml",
+      "country": "ML",
+      "subdivision": null,
+      "names": {
+        "en": "Mali",
+        "fr": "Mali"
+      },
+      "deposit_languages": [
+        "fr"
+      ],
+      "languages": {
+        "official": [
+          "fr"
+        ],
+        "default": "fr",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+          "url": "https://www.ohada.org/droit-des-societes-cooperatives/"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "fr",
+        "en"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "ML",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/ml/ml@1.0.0.json",
+        "content_hash": "sha256:0b7dd93260f8234ab4545b4f51dd83de2c7c1ed6387be242defc46c0794b5fe6",
+        "source_commit": "02b9db39350565ef2715cc36aaed77b1c44e8bf4",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
       "id": "mt",
       "country": "MT",
       "subdivision": null,
@@ -6093,6 +7298,138 @@
       }
     },
     {
+      "id": "mu",
+      "country": "MU",
+      "subdivision": null,
+      "names": {
+        "en": "Mauritius",
+        "fr": "Maurice"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "languages": {
+        "official": [
+          "en"
+        ],
+        "default": "en",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Co-operatives Act 2016",
+          "url": "https://cooperatives.govmu.org/Documents/pdfdoc/THE%20CO-OPERATIVES%20ACT%202016.pdf"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "MU",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Co-operatives Act 2016",
+      "source_url": "https://cooperatives.govmu.org/Documents/pdfdoc/THE%20CO-OPERATIVES%20ACT%202016.pdf",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/mu/mu@1.0.0.json",
+        "content_hash": "sha256:d3ad7d9219363c9da3642f893d553d723c9a84c71cf2b418cc7174320e424bb5",
+        "source_commit": "5e13ac58dde86bb2de83710dfbdf6c37c9c2b9db",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "mw",
+      "country": "MW",
+      "subdivision": null,
+      "names": {
+        "en": "Malawi",
+        "fr": "Malawi"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "languages": {
+        "official": [
+          "en"
+        ],
+        "default": "en",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Cooperative Societies Act (Chapter 47:02)",
+          "url": "https://media.malawilii.org/media/legislation/11935/source_file/67edf990617a4e46/1998-36.pdf"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "MW",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Cooperative Societies Act (Chapter 47:02)",
+      "source_url": "https://media.malawilii.org/media/legislation/11935/source_file/67edf990617a4e46/1998-36.pdf",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/mw/mw@1.0.0.json",
+        "content_hash": "sha256:6e835f6ece52cf4fe34b6dd7773c4b6f15ce4d01767ddc0986dbf6b160b6fee2",
+        "source_commit": "5e13ac58dde86bb2de83710dfbdf6c37c9c2b9db",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
       "id": "mx",
       "country": "MX",
       "subdivision": null,
@@ -6116,7 +7453,7 @@
           "url": "https://www.diputados.gob.mx/LeyesBiblio/"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -6141,8 +7478,8 @@
       },
       "pack": {
         "path": "packs/mx/mx@1.0.0.json",
-        "content_hash": "sha256:cf72fb747f580365016bc04418a3578400105e63410a7897febcbf901889e7e9",
-        "source_commit": "fe224bc55834b8a20846d4d55d928639cc713790",
+        "content_hash": "sha256:d36f10530c345125bfaea585d6e0c4323401ee7cfacced39613e99cc9a087957",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -6155,6 +7492,138 @@
             "concordance": true,
             "statuts": true,
             "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "my",
+      "country": "MY",
+      "subdivision": null,
+      "names": {
+        "en": "Malaysia",
+        "fr": "Malaisie"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "languages": {
+        "official": [
+          "en"
+        ],
+        "default": "en",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Co-operative Societies Act 1993",
+          "url": "https://www.skm.gov.my/images/01-utama/perundangan/akta-peraturan/act-502-final-1.10.2021.pdf"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "MY",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Co-operative Societies Act 1993",
+      "source_url": "https://www.skm.gov.my/images/01-utama/perundangan/akta-peraturan/act-502-final-1.10.2021.pdf",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/my/my@1.0.0.json",
+        "content_hash": "sha256:eb8b8de7b4daf21a28d8b2aeac04ff22f009203b2f678b520bf97a7f44f7e659",
+        "source_commit": "6fb848e25c1b8dc6da807707746cece33f95dd75",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "ne",
+      "country": "NE",
+      "subdivision": null,
+      "names": {
+        "en": "Niger",
+        "fr": "Niger"
+      },
+      "deposit_languages": [
+        "fr"
+      ],
+      "languages": {
+        "official": [
+          "fr"
+        ],
+        "default": "fr",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+          "url": "https://www.ohada.org/droit-des-societes-cooperatives/"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "fr",
+        "en"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "NE",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/ne/ne@1.0.0.json",
+        "content_hash": "sha256:8af644be048ee0a325c4b87bde802e39e2db9fa0e9adaac7481e75fae6c4c9f3",
+        "source_commit": "02b9db39350565ef2715cc36aaed77b1c44e8bf4",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
             "form_options": true
           }
         }
@@ -6436,6 +7905,74 @@
       }
     },
     {
+      "id": "pa",
+      "country": "PA",
+      "subdivision": null,
+      "names": {
+        "en": "Panama",
+        "es": "Panamá",
+        "fr": "Panama"
+      },
+      "deposit_languages": [
+        "es"
+      ],
+      "languages": {
+        "official": [
+          "es"
+        ],
+        "default": "es",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Ley N.º 17 de 1997 — Régimen Especial de las Cooperativas",
+          "url": "https://ipacoop.gob.pa/pdf/leyes/Ley17.pdf"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "es",
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "PA",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Ley N.º 17 de 1997 — Régimen Especial de las Cooperativas",
+      "source_url": "https://ipacoop.gob.pa/pdf/leyes/Ley17.pdf",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/pa/pa@1.0.0.json",
+        "content_hash": "sha256:51d6f8633c7fca453045a85563c2f42398812463afb5a6f79d87490df4918ffd",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
       "id": "pe",
       "country": "PE",
       "subdivision": null,
@@ -6459,7 +7996,7 @@
           "url": "https://www.gob.pe/institucion/produce/normas-legales/7658941-001-2026-produce"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -6484,8 +8021,8 @@
       },
       "pack": {
         "path": "packs/pe/pe@1.0.0.json",
-        "content_hash": "sha256:e0d65a1b6f05906839ab1779d0794a6402319f60c1bb99dd1e94adeb1b89b446",
-        "source_commit": "fe224bc55834b8a20846d4d55d928639cc713790",
+        "content_hash": "sha256:11e5c6754d6d234f1cb1104818cd8d445ee90ad195356fcf9aaf6b3ab2c41dbd",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -6729,7 +8266,7 @@
           "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000521"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -6754,8 +8291,8 @@
       },
       "pack": {
         "path": "packs/pl/pl@1.0.0.json",
-        "content_hash": "sha256:53e439051cb8cd977aee731466bc2b5b37511c41321007ed35a42f66a9fef1a6",
-        "source_commit": "fe224bc55834b8a20846d4d55d928639cc713790",
+        "content_hash": "sha256:6a25d5eaf39b142b06a7324ce71ec89127c6bb0f58c57582bf39561a6c5b562e",
+        "source_commit": "e800e19cca8ed68e9ce7b96985b90cc8772da063",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -6829,13 +8366,81 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
             "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "py",
+      "country": "PY",
+      "subdivision": null,
+      "names": {
+        "en": "Paraguay",
+        "es": "Paraguay",
+        "fr": "Paraguay"
+      },
+      "deposit_languages": [
+        "es"
+      ],
+      "languages": {
+        "official": [
+          "es"
+        ],
+        "default": "es",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Ley N.º 438/94 de Cooperativas",
+          "url": "https://www.bacn.gov.py/leyes-paraguayas/2373/ley-n-438-cooperativas"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "es",
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "PY",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Ley N.º 438/94 de Cooperativas",
+      "source_url": "https://www.bacn.gov.py/leyes-paraguayas/2373/ley-n-438-cooperativas",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/py/py@1.0.0.json",
+        "content_hash": "sha256:4785a2b1df6ed322d0f1905283dfb01f38d4aada207154e197cf2b72e7471c2e",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
             "form_options": true
           }
         }
@@ -7044,6 +8649,72 @@
             "concordance": true,
             "statuts": true,
             "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "sb",
+      "country": "SB",
+      "subdivision": null,
+      "names": {
+        "en": "Solomon Islands",
+        "fr": "Îles Salomon"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "languages": {
+        "official": [
+          "en"
+        ],
+        "default": "en",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Co-operative Societies Act [Cap 164]",
+          "url": "https://commerce.gov.sb/download/cooperative-societies-act-cap164/"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "SB",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Co-operative Societies Act [Cap 164]",
+      "source_url": "https://commerce.gov.sb/download/cooperative-societies-act-cap164/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/sb/sb@1.0.0.json",
+        "content_hash": "sha256:7a3be3ee8230b84a6c2ea062297184e588e919d7ff7b208c4e24de8e7f731804",
+        "source_commit": "088483b5f846d7232569d1e611f6fdcf7c603c87",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
             "form_options": true
           }
         }
@@ -7320,6 +8991,74 @@
       }
     },
     {
+      "id": "sm",
+      "country": "SM",
+      "subdivision": null,
+      "names": {
+        "en": "San Marino",
+        "it": "San Marino",
+        "fr": "Saint-Marin"
+      },
+      "deposit_languages": [
+        "it"
+      ],
+      "languages": {
+        "official": [
+          "it"
+        ],
+        "default": "it",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Legge 29 novembre 1991 n. 149 — Società cooperative",
+          "url": "https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17021262.html"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "it",
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "SM",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Legge 29 novembre 1991 n. 149 — Società cooperative",
+      "source_url": "https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17021262.html",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/sm/sm@1.0.0.json",
+        "content_hash": "sha256:57ccf3787e163ea415b566a19cb3dcadd6f1a26c406ebaad43c7d359bc8b2429",
+        "source_commit": "e800e19cca8ed68e9ce7b96985b90cc8772da063",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
       "id": "sn",
       "country": "SN",
       "subdivision": null,
@@ -7366,8 +9105,208 @@
       },
       "pack": {
         "path": "packs/sn/sn@1.0.0.json",
-        "content_hash": "sha256:6a12eea238d92b109ed9659e02222a12aedec93a9f6048444c6a9f1de152708c",
-        "source_commit": "fe224bc55834b8a20846d4d55d928639cc713790",
+        "content_hash": "sha256:ff788c35572bf4ee9c966ffa7934cd12a6d560e5bc96aac9d221746042b0326d",
+        "source_commit": "02b9db39350565ef2715cc36aaed77b1c44e8bf4",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "sv",
+      "country": "SV",
+      "subdivision": null,
+      "names": {
+        "en": "El Salvador",
+        "es": "El Salvador",
+        "fr": "Salvador"
+      },
+      "deposit_languages": [
+        "es"
+      ],
+      "languages": {
+        "official": [
+          "es"
+        ],
+        "default": "es",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Ley General de Asociaciones Cooperativas (Decreto Legislativo N.º 339)",
+          "url": "https://www.mag.gob.sv/wp-content/uploads/2021/06/43decreto-339-ley-general-de-asociaciones-cooperativas.pdf"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "es",
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "SV",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Ley General de Asociaciones Cooperativas (Decreto Legislativo N.º 339)",
+      "source_url": "https://www.mag.gob.sv/wp-content/uploads/2021/06/43decreto-339-ley-general-de-asociaciones-cooperativas.pdf",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/sv/sv@1.0.0.json",
+        "content_hash": "sha256:a713e453d1bf28c837be8726aa0245538cc70bea06a3ef88f24097bd8ce43ba4",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "td",
+      "country": "TD",
+      "subdivision": null,
+      "names": {
+        "en": "Chad",
+        "fr": "Tchad"
+      },
+      "deposit_languages": [
+        "fr"
+      ],
+      "languages": {
+        "official": [
+          "fr"
+        ],
+        "default": "fr",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+          "url": "https://www.ohada.org/droit-des-societes-cooperatives/"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "fr",
+        "en"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "TD",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/td/td@1.0.0.json",
+        "content_hash": "sha256:eb6b07678a8c177a155708ac8082391d5d89f37d1bf0985ea1cd20e66631cfc8",
+        "source_commit": "02b9db39350565ef2715cc36aaed77b1c44e8bf4",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "tg",
+      "country": "TG",
+      "subdivision": null,
+      "names": {
+        "en": "Togo",
+        "fr": "Togo"
+      },
+      "deposit_languages": [
+        "fr"
+      ],
+      "languages": {
+        "official": [
+          "fr"
+        ],
+        "default": "fr",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+          "url": "https://www.ohada.org/droit-des-societes-cooperatives/"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "fr",
+        "en"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "TG",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/tg/tg@1.0.0.json",
+        "content_hash": "sha256:8846908ffc9b15692daa15f1d5182b2abd2b51f69c1355b4c99939231ea7b1e2",
+        "source_commit": "02b9db39350565ef2715cc36aaed77b1c44e8bf4",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -7530,6 +9469,72 @@
       }
     },
     {
+      "id": "to",
+      "country": "TO",
+      "subdivision": null,
+      "names": {
+        "en": "Tonga",
+        "fr": "Tonga"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "languages": {
+        "official": [
+          "en"
+        ],
+        "default": "en",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Co-operative Societies Act (CAP. 17.02)",
+          "url": "https://ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1973/1973-0015/Co-operativeSocietiesAct_3.pdf"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "TO",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Co-operative Societies Act (CAP. 17.02)",
+      "source_url": "https://ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1973/1973-0015/Co-operativeSocietiesAct_3.pdf",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/to/to@1.0.0.json",
+        "content_hash": "sha256:78cc81fa1c380de273eb4b8f86acd184dac28bf627c3b28286ad8b4e5a74b83e",
+        "source_commit": "088483b5f846d7232569d1e611f6fdcf7c603c87",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
       "id": "tr",
       "country": "TR",
       "subdivision": null,
@@ -7592,6 +9597,72 @@
             "concordance": true,
             "statuts": true,
             "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "ug",
+      "country": "UG",
+      "subdivision": null,
+      "names": {
+        "en": "Uganda",
+        "fr": "Ouganda"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "languages": {
+        "official": [
+          "en"
+        ],
+        "default": "en",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Cooperative Societies Act (Chapter 107)",
+          "url": "https://media.ulii.org/media/legislation/116425/source_file/c4b52c0b5b19c9da/1991-8.pdf"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "UG",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Cooperative Societies Act (Chapter 107)",
+      "source_url": "https://media.ulii.org/media/legislation/116425/source_file/c4b52c0b5b19c9da/1991-8.pdf",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/ug/ug@1.0.0.json",
+        "content_hash": "sha256:0e862de1488172f0bc16ab4c5407576245f8bb46a7ebc15cc44d05ab5d545be4",
+        "source_commit": "5e13ac58dde86bb2de83710dfbdf6c37c9c2b9db",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
             "form_options": true
           }
         }
@@ -8032,7 +10103,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "Connecticut — Cooperative Associations (Conn. Gen. Stat. ch. 595)",
-      "source_url": "https://www.cga.ct.gov/",
+      "source_url": "https://www.cga.ct.gov/current/pub/chap_595.htm#sec_33-183",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -8047,9 +10118,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -8098,7 +10169,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "General Cooperative Association Act of 2010",
-      "source_url": "https://code.dccouncil.gov/",
+      "source_url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-903",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -8113,9 +10184,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -8164,7 +10235,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "6 Del. C. ch. 14 — Delaware Workers Cooperative Act",
-      "source_url": "https://legis.delaware.gov/",
+      "source_url": "https://delcode.delaware.gov/title6/c014/index.html",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -8179,9 +10250,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -8296,7 +10367,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "Florida Statutes chapters 618 and 619",
-      "source_url": "http://www.leg.state.fl.us/",
+      "source_url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0618/0618.html",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -8311,9 +10382,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -8827,7 +10898,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "KRS chapter 272",
-      "source_url": "https://legislature.ky.gov/",
+      "source_url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=13499",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -8842,9 +10913,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -8893,7 +10964,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "La. R.S. Title 12, Chapter 4",
-      "source_url": "https://www.legis.la.gov/",
+      "source_url": "https://legis.la.gov/Legis/Law.aspx?d=76505",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -8908,9 +10979,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -8959,7 +11030,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "M.G.L. chapter 157",
-      "source_url": "https://malegislature.gov/",
+      "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter157/Section1",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -8974,9 +11045,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -9025,7 +11096,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "Md. Code, Corps. & Ass’ns tit. 5 subtit. 5 — Cooperatives",
-      "source_url": "https://mgaleg.maryland.gov/",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gca&section=5-503",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -9040,9 +11111,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -9091,7 +11162,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "Cooperatives, 13 M.R.S. chapter 85 (subchapter 1, Consumer Cooperatives)",
-      "source_url": "https://legislature.maine.gov/",
+      "source_url": "https://legislature.maine.gov/statutes/13/title13sec1552.html",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -9106,9 +11177,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -9487,7 +11558,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "North Carolina — Mutual and Marketing Associations (N.C. Gen. Stat. ch. 54, subch. III-IV)",
-      "source_url": "https://www.ncleg.gov/",
+      "source_url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_54.html",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -9502,9 +11573,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -9684,8 +11755,8 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "N.H. RSA ch. 301-A — Consumers' Cooperative Associations",
-      "source_url": "https://www.gencourt.state.nh.us/",
+      "law_name": "N.H. RSA ch. 301 and 301-A — Cooperative Marketing and Consumers' Cooperative Associations",
+      "source_url": "https://gc.nh.gov/rsa/html/XXVII/301-A/301-A-2.htm",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -9700,9 +11771,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -10081,7 +12152,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "18 O.S. ch. 10 (§§ 421-437) — Cooperative Corporations",
-      "source_url": "http://www.oklegislature.gov/",
+      "source_url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=66818",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -10096,9 +12167,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -10266,7 +12337,7 @@
           "url": "https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Cooperativas/239-2004/239-2004.pdf"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -10291,8 +12362,8 @@
       },
       "pack": {
         "path": "packs/us-pr/us-pr@1.0.0.json",
-        "content_hash": "sha256:505e8f3264fc2a4e425261009ff5d3356b8396eb465bc96c10a57d56b17bd209",
-        "source_commit": "fe224bc55834b8a20846d4d55d928639cc713790",
+        "content_hash": "sha256:d683f80a4c845604ff535c09d3f5854f0d9b61fb61f484fb7921e1f0bec90c9a",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -10349,7 +12420,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "R.I. Gen. Laws chs. 7-6.2 and 7-8 — Workers’ and Consumers’ Cooperatives",
-      "source_url": "https://www.rilegislature.gov/",
+      "source_url": "https://webserver.rilegislature.gov/Statutes/TITLE7/7-6.2/7-6.2-3.htm",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -10364,9 +12435,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -10415,7 +12486,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "S.C. Code tit. 33 ch. 45 — Cooperative Associations Generally",
-      "source_url": "https://www.scstatehouse.gov/",
+      "source_url": "https://www.scstatehouse.gov/code/t33c045.php",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -10430,9 +12501,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -10745,7 +12816,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "Va. Code tit. 13.1 ch. 3 — Cooperative Associations",
-      "source_url": "https://lis.virginia.gov/",
+      "source_url": "https://law.lis.virginia.gov/vacodefull/title13.1/chapter3/",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -10760,9 +12831,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -10811,7 +12882,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "11 V.S.A. chapters 7 and 8",
-      "source_url": "https://legislature.vermont.gov/",
+      "source_url": "https://legislature.vermont.gov/statutes/section/11/007/00981",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -10826,9 +12897,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -11009,7 +13080,7 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "law_name": "W. Va. Code ch. 19 art. 4 — Cooperative Associations",
-      "source_url": "https://www.wvlegislature.gov/",
+      "source_url": "https://code.wvlegislature.gov/19-4-6/",
       "legal_system": "common_law",
       "publication": {
         "visible_in_atlas": true,
@@ -11024,9 +13095,9 @@
           "missing": []
         },
         "depth_signal": {
-          "label": "base",
-          "label_fr": "structure de base",
-          "label_en": "base structure",
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
           "signals": {
             "concordance": false,
             "statuts": false,
@@ -11126,7 +13197,7 @@
           "url": "https://www.impo.com.uy/bases/leyes/18407-2008"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -11151,8 +13222,8 @@
       },
       "pack": {
         "path": "packs/uy/uy@1.0.0.json",
-        "content_hash": "sha256:0c38f3789ac711563ee8ecdd652c517624a161e7249bc2b69241f8205fc508a1",
-        "source_commit": "fe224bc55834b8a20846d4d55d928639cc713790",
+        "content_hash": "sha256:fd9af89363ee60a5823648a37d224b41e90763a5208c4538d4007c3611f5250c",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -11221,6 +13292,72 @@
         "path": "packs/vn/vn@1.0.0.json",
         "content_hash": "sha256:686596cfb4b6220af90048e1cdf208df94ae0924c25273dba98156201183cb4d",
         "source_commit": "fe224bc55834b8a20846d4d55d928639cc713790",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "vu",
+      "country": "VU",
+      "subdivision": null,
+      "names": {
+        "en": "Vanuatu",
+        "fr": "Vanuatu"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "languages": {
+        "official": [
+          "en"
+        ],
+        "default": "en",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Co-operative Societies Act [CAP. 152]",
+          "url": "https://cooperative.gov.vu/images/docs/152%20Co-operative%20Societies%20Act%20consolided.pdf"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "VU",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Co-operative Societies Act [CAP. 152]",
+      "source_url": "https://cooperative.gov.vu/images/docs/152%20Co-operative%20Societies%20Act%20consolided.pdf",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/vu/vu@1.0.0.json",
+        "content_hash": "sha256:c5b3643ffb73e34c34ad713bb9b8e513c0aedff41ee6197c25ad387635445935",
+        "source_commit": "96143310da7de9e1ef0d126dc644aef964282d74",
         "readiness": {
           "status": "ready",
           "missing": []

@@ -33,7 +33,7 @@
   var EEA = 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO'.split(' ');
   var sce = null;
   // États dont le Studio applique déjà la loi de mise en œuvre de la SCE comme loi du siège (art. 8).
-  var SCE_SEATS = ['DE', 'ES', 'NL'];
+  var SCE_SEATS = ['DE', 'ES', 'NL', 'CZ', 'DK', 'EE', 'FI', 'HR', 'IS', 'LV', 'MT', 'NO', 'SE', 'SI', 'SK'];
   function entriesFor(shape) {
     var base = baseEntries(shape);
     if (sce && EEA.indexOf(shape.c) >= 0 && base.indexOf(sce) < 0) base = base.concat([sce]);
@@ -84,6 +84,26 @@
     return countryName(shape.c, shape.n);
   }
 
+  // Cadrage initial : sur grand écran, le titre, la recherche et la légende flottent sur la carte ;
+  // on place le monde dans la plus grande zone libre (sous le titre, ou à sa droite) pour que rien ne soit caché.
+  function framedBase(w, h) {
+    var ov = document.querySelector('#territoires-map .tm-overlay');
+    var leg = document.querySelector('#territoires-map .tm-bottom');
+    if (!ov || window.matchMedia('(max-width: 767px)').matches) return [0, 0, w, h];
+    var s = svg.getBoundingClientRect();
+    if (!s.height || !s.width) return [0, 0, w, h];
+    var o = ov.getBoundingClientRect(), l = leg ? leg.getBoundingClientRect() : { top: s.bottom, right: s.left };
+    var m = 12, bottom = Math.min(s.height, l.top - s.top - m);
+    var zones = [
+      { x: m, y: o.bottom - s.top + m, w: s.width - 2 * m, h: bottom - (o.bottom - s.top + m) },
+      { x: Math.max(o.right, l.right) - s.left + m, y: m, w: s.width - (Math.max(o.right, l.right) - s.left) - 2 * m, h: s.height - 2 * m }
+    ].filter(function (z) { return z.w > 200 && z.h > 150; });
+    if (!zones.length) return [0, 0, w, h];
+    var best = null;
+    zones.forEach(function (z) { var k = Math.max(w / z.w, h / z.h); if (!best || k < best.k) best = { z: z, k: k }; });
+    var k = best.k, z = best.z;
+    return [-z.x * k - (z.w * k - w) / 2, -z.y * k - (z.h * k - h) / 2, s.width * k, s.height * k].map(function (n) { return Math.round(n * 10) / 10; });
+  }
   function setView(v, animate) {
     if (!animate) { view = v; apply(); return; }
     var from = view.slice(), t0 = performance.now(), dur = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 650;
@@ -305,7 +325,7 @@
         if (e.subdivision) bySub[String(e.id).toLowerCase()] = e;
       });
       sce = entriesAll.find(function (e) { return e.id === 'eu-sce'; }) || null;
-      base = [0, 0, geo.w, geo.h];
+      base = framedBase(geo.w, geo.h);
       view = base.slice();
       var defs = document.createElementNS(NS, 'defs');
       defs.innerHTML = '<pattern id="tm-hatch" patternUnits="userSpaceOnUse" width="3" height="3" patternTransform="rotate(45)"><rect class="tm-hatch-bg" width="3" height="3"></rect><rect class="tm-hatch-fg" width="1.5" height="3"></rect></pattern>';
