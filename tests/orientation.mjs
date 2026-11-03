@@ -30,7 +30,8 @@ try {
         why: document.querySelector('.orientation__why')?.textContent || '', href: document.querySelector('.orientation__card--main .orientation__go')?.href || '' };
     });
     assert.ok(r.allowed.includes(r.rec), `${j.id}: ${r.rec} non permis`);
-    assert.ok(r.alt && r.alt !== r.rec, `${j.id}: pas d'autre possibilité`);
+    // Une loi qui ne permet qu'un seul type (ex. Cuba, DL 89 art. 9 : coopératives de travail) n'a pas d'autre possibilité.
+    if (r.allowed.length > 1) assert.ok(r.alt && r.alt !== r.rec, `${j.id}: pas d'autre possibilité`);
     assert.ok(r.why.length > 40 && !r.why.includes('{type}'), `${j.id}: explication`);
     assert.ok(r.href.includes(`jur=${encodeURIComponent(j.id)}`) && r.href.includes(`type=${encodeURIComponent(r.rec)}`), `${j.id}: lien Studio ${r.href}`);
     n++;

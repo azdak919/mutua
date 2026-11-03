@@ -3,6 +3,7 @@
 Fichier de passation entre IA (Claude Code, Codex, Cursor, OpenCode…). Détails dans les issues étiquetées `chantier`.
 
 ## Index
+- Amérique latine : GT, SV, PA, DO, BO, PY, CU ajoutés ; AR, BR, CL, CO, MX, PE, UY, US-PR verts sur la carte ; HN, NI, CR, VE, HT en relance — https://github.com/azdak919/mutua-jurisdictions/issues/929
 - Nouvelle-Angleterre (MA, ME, CT, VT, NH, RI), Suisse et Portugal : verts sur la carte (lois propres sourcées, statuts testés) — https://github.com/azdak919/mutua-jurisdictions/issues/924
 - Sud des États-Unis : 11 territoires verts (DE, MD, VA, WV, NC, SC, OK, FL, KY, LA, DC) ; TN, GA, AL, MS, AR sans source lisible — https://github.com/azdak919/mutua-jurisdictions/issues/927
 - Carte : cadrage initial sans rien sous le titre ni la légende (test carte-cadrage)
