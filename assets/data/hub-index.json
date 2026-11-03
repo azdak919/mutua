@@ -3495,6 +3495,24 @@
       }
     },
     {
+      "id": "vu",
+      "key": "vu",
+      "name": "Vanuatu",
+      "name_en": "Vanuatu",
+      "country": "VU",
+      "law": "Co-operative Societies Act [CAP. 152]",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=vu",
+      "path": "VU",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
       "id": "za",
       "key": "za",
       "name": "Afrique du Sud",
@@ -7000,6 +7018,24 @@
       "last_verified": null,
       "generatorUrl": "web/generate.html?jur=vn",
       "path": "VN",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "vu",
+      "key": "vu",
+      "name": "Vanuatu",
+      "name_en": "Vanuatu",
+      "country": "VU",
+      "law": "Co-operative Societies Act [CAP. 152]",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=vu",
+      "path": "VU",
       "usable_in_studio": true,
       "runtime_readiness": {
         "status": "ready",
