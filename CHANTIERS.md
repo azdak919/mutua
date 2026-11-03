@@ -28,3 +28,5 @@ Fichier de passation entre IA (Claude Code, Codex, Cursor, OpenCode…). Détail
 
 ## Tenir à jour
 Quand un chantier avance ou se termine : cocher la liste de l'issue, fermer l'issue, et mettre à jour cet index dans le même PR.
+
+- Afrique anglophone (#933) : UG, MW, MU sur la carte ; TZ, ZM, ZW, NA, BW, RW, ET non couverts (motifs dans mutua-jurisdictions/CHANTIERS.md).
