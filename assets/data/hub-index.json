@@ -255,6 +255,24 @@
       }
     },
     {
+      "id": "bo",
+      "key": "bo",
+      "name": "Bolivie",
+      "name_en": "Bolivia",
+      "country": "BO",
+      "law": "Ley N.º 356 — Ley General de Cooperativas",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=bo",
+      "path": "BO",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
       "id": "br",
       "key": "br",
       "name": "Brésil (national)",
@@ -615,6 +633,24 @@
       }
     },
     {
+      "id": "cu",
+      "key": "cu",
+      "name": "Cuba",
+      "name_en": "Cuba",
+      "country": "CU",
+      "law": "Decreto-Ley 89 de las cooperativas no agropecuarias",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=cu",
+      "path": "CU",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
       "id": "cy",
       "key": "cy",
       "name": "Chypre",
@@ -680,6 +716,24 @@
       "last_verified": null,
       "generatorUrl": "web/generate.html?jur=dk",
       "path": "DK",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "do",
+      "key": "do",
+      "name": "République dominicaine",
+      "name_en": "Dominican Republic",
+      "country": "DO",
+      "law": "Ley N.º 127 sobre Asociaciones Cooperativas",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=do",
+      "path": "DO",
       "usable_in_studio": true,
       "runtime_readiness": {
         "status": "ready",
@@ -1209,6 +1263,24 @@
       }
     },
     {
+      "id": "gt",
+      "key": "gt",
+      "name": "Guatemala",
+      "name_en": "Guatemala",
+      "country": "GT",
+      "law": "Ley General de Cooperativas (Decreto 82-78)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=gt",
+      "path": "GT",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
       "id": "hr",
       "key": "hr",
       "name": "Croatie",
@@ -1677,6 +1749,24 @@
       }
     },
     {
+      "id": "pa",
+      "key": "pa",
+      "name": "Panama",
+      "name_en": "Panama",
+      "country": "PA",
+      "law": "Ley N.º 17 de 1997 — Régimen Especial de las Cooperativas",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=pa",
+      "path": "PA",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
       "id": "pe",
       "key": "pe",
       "name": "Pérou",
@@ -1778,6 +1868,24 @@
       "last_verified": null,
       "generatorUrl": "web/generate.html?jur=pt",
       "path": "PT",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "py",
+      "key": "py",
+      "name": "Paraguay",
+      "name_en": "Paraguay",
+      "country": "PY",
+      "law": "Ley N.º 438/94 de Cooperativas",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=py",
+      "path": "PY",
       "usable_in_studio": true,
       "runtime_readiness": {
         "status": "ready",
@@ -1922,6 +2030,24 @@
       "last_verified": null,
       "generatorUrl": "web/generate.html?jur=sn",
       "path": "SN",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "sv",
+      "key": "sv",
+      "name": "Salvador",
+      "name_en": "El Salvador",
+      "country": "SV",
+      "law": "Ley General de Asociaciones Cooperativas (Decreto Legislativo N.º 339)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=sv",
+      "path": "SV",
       "usable_in_studio": true,
       "runtime_readiness": {
         "status": "ready",
@@ -3245,6 +3371,24 @@
       }
     },
     {
+      "id": "bo",
+      "key": "bo",
+      "name": "Bolivie",
+      "name_en": "Bolivia",
+      "country": "BO",
+      "law": "Ley N.º 356 — Ley General de Cooperativas",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=bo",
+      "path": "BO",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
       "id": "br",
       "key": "br",
       "name": "Brésil (national)",
@@ -3605,6 +3749,24 @@
       }
     },
     {
+      "id": "cu",
+      "key": "cu",
+      "name": "Cuba",
+      "name_en": "Cuba",
+      "country": "CU",
+      "law": "Decreto-Ley 89 de las cooperativas no agropecuarias",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=cu",
+      "path": "CU",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
       "id": "cy",
       "key": "cy",
       "name": "Chypre",
@@ -3670,6 +3832,24 @@
       "last_verified": null,
       "generatorUrl": "web/generate.html?jur=dk",
       "path": "DK",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "do",
+      "key": "do",
+      "name": "République dominicaine",
+      "name_en": "Dominican Republic",
+      "country": "DO",
+      "law": "Ley N.º 127 sobre Asociaciones Cooperativas",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=do",
+      "path": "DO",
       "usable_in_studio": true,
       "runtime_readiness": {
         "status": "ready",
@@ -4199,6 +4379,24 @@
       }
     },
     {
+      "id": "gt",
+      "key": "gt",
+      "name": "Guatemala",
+      "name_en": "Guatemala",
+      "country": "GT",
+      "law": "Ley General de Cooperativas (Decreto 82-78)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=gt",
+      "path": "GT",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
       "id": "hr",
       "key": "hr",
       "name": "Croatie",
@@ -4667,6 +4865,24 @@
       }
     },
     {
+      "id": "pa",
+      "key": "pa",
+      "name": "Panama",
+      "name_en": "Panama",
+      "country": "PA",
+      "law": "Ley N.º 17 de 1997 — Régimen Especial de las Cooperativas",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=pa",
+      "path": "PA",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
       "id": "pe",
       "key": "pe",
       "name": "Pérou",
@@ -4768,6 +4984,24 @@
       "last_verified": null,
       "generatorUrl": "web/generate.html?jur=pt",
       "path": "PT",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "py",
+      "key": "py",
+      "name": "Paraguay",
+      "name_en": "Paraguay",
+      "country": "PY",
+      "law": "Ley N.º 438/94 de Cooperativas",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=py",
+      "path": "PY",
       "usable_in_studio": true,
       "runtime_readiness": {
         "status": "ready",
@@ -4912,6 +5146,24 @@
       "last_verified": null,
       "generatorUrl": "web/generate.html?jur=sn",
       "path": "SN",
+      "usable_in_studio": true,
+      "runtime_readiness": {
+        "status": "ready",
+        "missing": []
+      }
+    },
+    {
+      "id": "sv",
+      "key": "sv",
+      "name": "Salvador",
+      "name_en": "El Salvador",
+      "country": "SV",
+      "law": "Ley General de Asociaciones Cooperativas (Decreto Legislativo N.º 339)",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "generatorUrl": "web/generate.html?jur=sv",
+      "path": "SV",
       "usable_in_studio": true,
       "runtime_readiness": {
         "status": "ready",
@@ -5983,9 +6235,9 @@
   ],
   "in_test": [],
   "counts": {
-    "total": 165,
-    "peer": 165,
+    "total": 166,
+    "peer": 166,
     "SX": 0,
-    "ready": 165
+    "ready": 166
   }
 }
