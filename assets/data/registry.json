@@ -11,10 +11,10 @@
     "Global coverage — no grade ladder, no regional-club filter."
   ],
   "counts": {
-    "total": 165,
-    "peer": 165,
+    "total": 166,
+    "peer": 166,
     "SX": 0,
-    "ready": 165
+    "ready": 166
   },
   "jurisdictions": [
     {
@@ -41,7 +41,7 @@
           "url": "https://www.argentina.gob.ar/"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -66,8 +66,8 @@
       },
       "pack": {
         "path": "packs/ar/ar@1.0.0.json",
-        "content_hash": "sha256:63d09a8d6a2b598a708bfbda755960d85647377976a15c9e79d9239e5dfce219",
-        "source_commit": "4fcba68681be23448781ad9cbbbd8cda27c55622",
+        "content_hash": "sha256:4cf0fe8b82c6608b92e6aa785c06b3677d47fcf0c79e6ea905608dc3b4236c2f",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -962,6 +962,74 @@
       }
     },
     {
+      "id": "bo",
+      "country": "BO",
+      "subdivision": null,
+      "names": {
+        "en": "Bolivia",
+        "es": "Bolivia",
+        "fr": "Bolivie"
+      },
+      "deposit_languages": [
+        "es"
+      ],
+      "languages": {
+        "official": [
+          "es"
+        ],
+        "default": "es",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Ley N.º 356 — Ley General de Cooperativas",
+          "url": "https://www.bcb.gob.bo/webdocs/normativa/2013%20-%20LEY%200356%20-%20General%20de%20Cooperativas.pdf"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "es",
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "BO",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Ley N.º 356 — Ley General de Cooperativas",
+      "source_url": "https://www.bcb.gob.bo/webdocs/normativa/2013%20-%20LEY%200356%20-%20General%20de%20Cooperativas.pdf",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/bo/bo@1.0.0.json",
+        "content_hash": "sha256:97696fec4b25527edcbe66d654891f86146d265a83518186b2c09e9d133396a2",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
       "id": "br",
       "country": "BR",
       "subdivision": null,
@@ -985,7 +1053,7 @@
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l5764.htm"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -1010,8 +1078,8 @@
       },
       "pack": {
         "path": "packs/br/br@1.0.0.json",
-        "content_hash": "sha256:1004d46bd49a3c076c15c1dec2bfa44ace29ffd57f15b0ddfb6152655b593fa0",
-        "source_commit": "4fcba68681be23448781ad9cbbbd8cda27c55622",
+        "content_hash": "sha256:474b7a3962fccf39a6b1e8c6215aa2a54606dcb60e1c16575f1462c4b74d035a",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2065,7 +2133,7 @@
           "url": "https://www.bcn.cl/leychile/navegar?idNorma=221322"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -2090,8 +2158,8 @@
       },
       "pack": {
         "path": "packs/cl/cl@1.0.0.json",
-        "content_hash": "sha256:dec2dbd1883af085765f0bc103849babbf68cc9813d54078efcfaaf4b32054a0",
-        "source_commit": "4fcba68681be23448781ad9cbbbd8cda27c55622",
+        "content_hash": "sha256:77684ef1627e224158ec39ee6020d56839acdb7d145f7b22eedc8d6fb9530f8a",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2270,7 +2338,7 @@
           "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=9211"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -2295,8 +2363,76 @@
       },
       "pack": {
         "path": "packs/co/co@1.0.0.json",
-        "content_hash": "sha256:c15b9453426d02739f70d868f149718eea7fe2b7b0b05148132ad1a9bd36c572",
-        "source_commit": "4fcba68681be23448781ad9cbbbd8cda27c55622",
+        "content_hash": "sha256:70d0b8968425dc5b174d30101484384e112e39fef0e0c913ba1987596bcf2606",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "cu",
+      "country": "CU",
+      "subdivision": null,
+      "names": {
+        "en": "Cuba",
+        "es": "Cuba",
+        "fr": "Cuba"
+      },
+      "deposit_languages": [
+        "es"
+      ],
+      "languages": {
+        "official": [
+          "es"
+        ],
+        "default": "es",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Decreto-Ley 89 de las cooperativas no agropecuarias",
+          "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-es12.pdf"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "es",
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "CU",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Decreto-Ley 89 de las cooperativas no agropecuarias",
+      "source_url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-es12.pdf",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/cu/cu@1.0.0.json",
+        "content_hash": "sha256:5b424169bfbb614d7477d07a83c5efe67645c4dc20822b1ef6e32ce7c97a92de",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2576,6 +2712,74 @@
         "path": "packs/dk/dk@1.0.0.json",
         "content_hash": "sha256:1d26c06cee8980d84eea9ce25d1db05356379b0bda2dcede046e201ac9505240",
         "source_commit": "4fcba68681be23448781ad9cbbbd8cda27c55622",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "do",
+      "country": "DO",
+      "subdivision": null,
+      "names": {
+        "en": "Dominican Republic",
+        "es": "República Dominicana",
+        "fr": "République dominicaine"
+      },
+      "deposit_languages": [
+        "es"
+      ],
+      "languages": {
+        "official": [
+          "es"
+        ],
+        "default": "es",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Ley N.º 127 sobre Asociaciones Cooperativas",
+          "url": "https://idecoop.gob.do/wp-content/uploads/2023/06/Ley-127-64-Sobre-Asociaciones-Cooperativas.pdf"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "es",
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "DO",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Ley N.º 127 sobre Asociaciones Cooperativas",
+      "source_url": "https://idecoop.gob.do/wp-content/uploads/2023/06/Ley-127-64-Sobre-Asociaciones-Cooperativas.pdf",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/do/do@1.0.0.json",
+        "content_hash": "sha256:2d9759ef67c0115de26645a984c535f8b4ff6d3a4bb938d4c1e5b2933b844b00",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -4654,6 +4858,74 @@
       }
     },
     {
+      "id": "gt",
+      "country": "GT",
+      "subdivision": null,
+      "names": {
+        "en": "Guatemala",
+        "es": "Guatemala",
+        "fr": "Guatemala"
+      },
+      "deposit_languages": [
+        "es"
+      ],
+      "languages": {
+        "official": [
+          "es"
+        ],
+        "default": "es",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Ley General de Cooperativas (Decreto 82-78)",
+          "url": "https://www.inacop.gob.gt/wp-content/uploads/2023/06/Ley-General-de-Cooperativas-y-su-Reglamento.pdf"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "es",
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "GT",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Ley General de Cooperativas (Decreto 82-78)",
+      "source_url": "https://www.inacop.gob.gt/wp-content/uploads/2023/06/Ley-General-de-Cooperativas-y-su-Reglamento.pdf",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/gt/gt@1.0.0.json",
+        "content_hash": "sha256:da3c4c59378cb3104615409831e5ef79bad9ccbd08f17759f6bedc142cb93ae5",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
       "id": "hr",
       "country": "HR",
       "subdivision": null,
@@ -6121,7 +6393,7 @@
           "url": "https://www.diputados.gob.mx/LeyesBiblio/"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -6146,8 +6418,8 @@
       },
       "pack": {
         "path": "packs/mx/mx@1.0.0.json",
-        "content_hash": "sha256:c3d29403a953ecec923c0ba72f343a105fec006e059f43aafd31a6c551b17aa0",
-        "source_commit": "4fcba68681be23448781ad9cbbbd8cda27c55622",
+        "content_hash": "sha256:d36f10530c345125bfaea585d6e0c4323401ee7cfacced39613e99cc9a087957",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -6441,6 +6713,74 @@
       }
     },
     {
+      "id": "pa",
+      "country": "PA",
+      "subdivision": null,
+      "names": {
+        "en": "Panama",
+        "es": "Panamá",
+        "fr": "Panama"
+      },
+      "deposit_languages": [
+        "es"
+      ],
+      "languages": {
+        "official": [
+          "es"
+        ],
+        "default": "es",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Ley N.º 17 de 1997 — Régimen Especial de las Cooperativas",
+          "url": "https://ipacoop.gob.pa/pdf/leyes/Ley17.pdf"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "es",
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "PA",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Ley N.º 17 de 1997 — Régimen Especial de las Cooperativas",
+      "source_url": "https://ipacoop.gob.pa/pdf/leyes/Ley17.pdf",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/pa/pa@1.0.0.json",
+        "content_hash": "sha256:51d6f8633c7fca453045a85563c2f42398812463afb5a6f79d87490df4918ffd",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
       "id": "pe",
       "country": "PE",
       "subdivision": null,
@@ -6464,7 +6804,7 @@
           "url": "https://www.gob.pe/institucion/produce/normas-legales/7658941-001-2026-produce"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -6489,8 +6829,8 @@
       },
       "pack": {
         "path": "packs/pe/pe@1.0.0.json",
-        "content_hash": "sha256:c60cbdcaae9d3d9b101f682f41309aab54b19967bf73955a833222d4198ffc40",
-        "source_commit": "4fcba68681be23448781ad9cbbbd8cda27c55622",
+        "content_hash": "sha256:11e5c6754d6d234f1cb1104818cd8d445ee90ad195356fcf9aaf6b3ab2c41dbd",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -6841,6 +7181,74 @@
             "concordance": false,
             "statuts": false,
             "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "py",
+      "country": "PY",
+      "subdivision": null,
+      "names": {
+        "en": "Paraguay",
+        "es": "Paraguay",
+        "fr": "Paraguay"
+      },
+      "deposit_languages": [
+        "es"
+      ],
+      "languages": {
+        "official": [
+          "es"
+        ],
+        "default": "es",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Ley N.º 438/94 de Cooperativas",
+          "url": "https://www.bacn.gov.py/leyes-paraguayas/2373/ley-n-438-cooperativas"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "es",
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "PY",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Ley N.º 438/94 de Cooperativas",
+      "source_url": "https://www.bacn.gov.py/leyes-paraguayas/2373/ley-n-438-cooperativas",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/py/py@1.0.0.json",
+        "content_hash": "sha256:4785a2b1df6ed322d0f1905283dfb01f38d4aada207154e197cf2b72e7471c2e",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
             "form_options": true
           }
         }
@@ -7373,6 +7781,74 @@
         "path": "packs/sn/sn@1.0.0.json",
         "content_hash": "sha256:231c1b4e472a25a39df5cfac216d1d348456839cbf3e56b6b21162922399a312",
         "source_commit": "4fcba68681be23448781ad9cbbbd8cda27c55622",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "enriched",
+          "label_fr": "données locales enrichies",
+          "label_en": "locally enriched data",
+          "signals": {
+            "concordance": true,
+            "statuts": true,
+            "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "sv",
+      "country": "SV",
+      "subdivision": null,
+      "names": {
+        "en": "El Salvador",
+        "es": "El Salvador",
+        "fr": "Salvador"
+      },
+      "deposit_languages": [
+        "es"
+      ],
+      "languages": {
+        "official": [
+          "es"
+        ],
+        "default": "es",
+        "choice": "fixed",
+        "basis": "language_of_the_law",
+        "source": {
+          "title": "Ley General de Asociaciones Cooperativas (Decreto Legislativo N.º 339)",
+          "url": "https://www.mag.gob.sv/wp-content/uploads/2021/06/43decreto-339-ley-general-de-asociaciones-cooperativas.pdf"
+        },
+        "ui_ready": true,
+        "doc_ready": true,
+        "fallback": ""
+      },
+      "ui_languages": [
+        "es",
+        "en",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "SV",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "law_name": "Ley General de Asociaciones Cooperativas (Decreto Legislativo N.º 339)",
+      "source_url": "https://www.mag.gob.sv/wp-content/uploads/2021/06/43decreto-339-ley-general-de-asociaciones-cooperativas.pdf",
+      "legal_system": "civil_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/sv/sv@1.0.0.json",
+        "content_hash": "sha256:a713e453d1bf28c837be8726aa0245538cc70bea06a3ef88f24097bd8ce43ba4",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -10271,7 +10747,7 @@
           "url": "https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Cooperativas/239-2004/239-2004.pdf"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -10296,8 +10772,8 @@
       },
       "pack": {
         "path": "packs/us-pr/us-pr@1.0.0.json",
-        "content_hash": "sha256:456276e89bcc7968ea9ede18f9d9b2ba0ada563782c88ae1c0d0bded0bae6625",
-        "source_commit": "4fcba68681be23448781ad9cbbbd8cda27c55622",
+        "content_hash": "sha256:d683f80a4c845604ff535c09d3f5854f0d9b61fb61f484fb7921e1f0bec90c9a",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -11131,7 +11607,7 @@
           "url": "https://www.impo.com.uy/bases/leyes/18407-2008"
         },
         "ui_ready": true,
-        "doc_ready": false,
+        "doc_ready": true,
         "fallback": ""
       },
       "ui_languages": [
@@ -11156,8 +11632,8 @@
       },
       "pack": {
         "path": "packs/uy/uy@1.0.0.json",
-        "content_hash": "sha256:2885b73081b57b4b8f6c4ba7b94686532aeb00bfe73db0ed148d0beb8cdadc87",
-        "source_commit": "4fcba68681be23448781ad9cbbbd8cda27c55622",
+        "content_hash": "sha256:fd9af89363ee60a5823648a37d224b41e90763a5208c4538d4007c3611f5250c",
+        "source_commit": "d319d95e8ccda1b15b661d5188b29da1fe23ec90",
         "readiness": {
           "status": "ready",
           "missing": []
