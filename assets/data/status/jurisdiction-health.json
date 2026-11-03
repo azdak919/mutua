@@ -1,8 +1,8 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-10-31T06:59:50+00:00",
+  "generated_at": "2026-11-03T10:09:52+00:00",
   "source": "mutua-jurisdictions/registry/registry.json",
-  "source_commit": "529020c40dc9bd237bf7a96c8b6539387853b3eb",
+  "source_commit": "4a1706fc6832e2e566f30cb3d23e4cb16e289231",
   "items": [
     {
       "id": "ar",
@@ -278,12 +278,75 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "bf",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "bg",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
       "source_url": "https://dv.parliament.bg/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "bj",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "bo",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.bcb.gob.bo/webdocs/normativa/2013%20-%20LEY%200356%20-%20General%20de%20Cooperativas.pdf",
       "readiness": "ready",
       "depth_signal": {
         "label": "enriched",
@@ -614,6 +677,69 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "cd",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "cf",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "cg",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "ch",
       "grade": "peer",
       "status": "active",
@@ -622,13 +748,34 @@
       "source_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/fr#art_828",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
           "concordance": false,
           "statuts": false,
           "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "ci",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
           "form_options": true
         }
       },
@@ -641,6 +788,27 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "source_url": "https://www.bcn.cl/leychile/navegar?idNorma=221322",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "cm",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
       "readiness": "ready",
       "depth_signal": {
         "label": "enriched",
@@ -704,6 +872,27 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "source_url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=9211",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "cu",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-es12.pdf",
       "readiness": "ready",
       "depth_signal": {
         "label": "enriched",
@@ -788,6 +977,48 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "source_url": "https://www.retsinformation.dk/eli/lta/2026/639",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "do",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://idecoop.gob.do/wp-content/uploads/2023/06/Ley-127-64-Sobre-Asociaciones-Cooperativas.pdf",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "ec",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.seps.gob.ec/wp-content/uploads/LEY-ORGANICA-DE-ECONOMIA-POPULAR-Y-SOLIDARIA-1.pdf",
       "readiness": "ready",
       "depth_signal": {
         "label": "enriched",
@@ -1252,11 +1483,11 @@
       "source_url": "https://finlex.fi/fi/lainsaadanto/2013/421",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
-          "concordance": false,
+          "concordance": true,
           "statuts": false,
           "intent_map": false,
           "form_options": true
@@ -1280,6 +1511,27 @@
           "concordance": true,
           "statuts": true,
           "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "ga",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
           "form_options": true
         }
       },
@@ -1370,12 +1622,96 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "gn",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "gq",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "gr",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
       "source_url": "https://www.et.gr/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "gt",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.inacop.gob.gt/wp-content/uploads/2023/06/Ley-General-de-Cooperativas-y-su-Reglamento.pdf",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "gw",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
       "readiness": "ready",
       "depth_signal": {
         "label": "enriched",
@@ -1706,6 +2042,27 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "km",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "kr",
       "grade": "peer",
       "status": "active",
@@ -1721,6 +2078,27 @@
           "concordance": true,
           "statuts": true,
           "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "li",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.gesetze.li/konso/1926004000",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
           "form_options": true
         }
       },
@@ -1811,12 +2189,75 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "ml",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "mt",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
       "source_url": "https://legislation.mt/eli/cap/442/eng",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "mu",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://cooperatives.govmu.org/Documents/pdfdoc/THE%20CO-OPERATIVES%20ACT%202016.pdf",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "mw",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://media.malawilii.org/media/legislation/11935/source_file/67edf990617a4e46/1998-36.pdf",
       "readiness": "ready",
       "depth_signal": {
         "label": "enriched",
@@ -1847,6 +2288,48 @@
           "concordance": true,
           "statuts": true,
           "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "my",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.skm.gov.my/images/01-utama/perundangan/akta-peraturan/act-502-final-1.10.2021.pdf",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "ne",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
           "form_options": true
         }
       },
@@ -1931,6 +2414,27 @@
           "concordance": false,
           "statuts": false,
           "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "pa",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://ipacoop.gob.pa/pdf/leyes/Ley17.pdf",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
           "form_options": true
         }
       },
@@ -2050,13 +2554,34 @@
       "source_url": "https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
           "concordance": false,
           "statuts": false,
           "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "py",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.bacn.gov.py/leyes-paraguayas/2373/ley-n-438-cooperativas",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
           "form_options": true
         }
       },
@@ -2120,6 +2645,27 @@
           "concordance": true,
           "statuts": true,
           "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "sb",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://commerce.gov.sb/download/cooperative-societies-act-cap164/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
           "form_options": true
         }
       },
@@ -2210,7 +2756,91 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "sm",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17021262.html",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "sn",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "sv",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.mag.gob.sv/wp-content/uploads/2021/06/43decreto-339-ley-general-de-asociaciones-cooperativas.pdf",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "td",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "tg",
       "grade": "peer",
       "status": "active",
       "last_verified": null,
@@ -2273,6 +2903,27 @@
       "repository": "mutua-jurisdictions"
     },
     {
+      "id": "to",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1973/1973-0015/Co-operativeSocietiesAct_3.pdf",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
       "id": "tr",
       "grade": "peer",
       "status": "active",
@@ -2288,6 +2939,27 @@
           "concordance": true,
           "statuts": true,
           "intent_map": false,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "ug",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://media.ulii.org/media/legislation/116425/source_file/c4b52c0b5b19c9da/1991-8.pdf",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
           "form_options": true
         }
       },
@@ -2425,12 +3097,12 @@
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://www.cga.ct.gov/",
+      "source_url": "https://www.cga.ct.gov/current/pub/chap_595.htm#sec_33-183",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
           "concordance": false,
           "statuts": false,
@@ -2446,12 +3118,12 @@
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://code.dccouncil.gov/",
+      "source_url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-903",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
           "concordance": false,
           "statuts": false,
@@ -2467,12 +3139,12 @@
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://legis.delaware.gov/",
+      "source_url": "https://delcode.delaware.gov/title6/c014/index.html",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
           "concordance": false,
           "statuts": false,
@@ -2509,12 +3181,12 @@
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "http://www.leg.state.fl.us/",
+      "source_url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0618/0618.html",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
           "concordance": false,
           "statuts": false,
@@ -2677,12 +3349,12 @@
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://legislature.ky.gov/",
+      "source_url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=13499",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
           "concordance": false,
           "statuts": false,
@@ -2698,12 +3370,12 @@
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://www.legis.la.gov/",
+      "source_url": "https://legis.la.gov/Legis/Law.aspx?d=76505",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
           "concordance": false,
           "statuts": false,
@@ -2719,12 +3391,12 @@
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://malegislature.gov/",
+      "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter157/Section1",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
           "concordance": false,
           "statuts": false,
@@ -2740,12 +3412,12 @@
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://mgaleg.maryland.gov/",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gca&section=5-503",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
           "concordance": false,
           "statuts": false,
@@ -2761,12 +3433,12 @@
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://legislature.maine.gov/",
+      "source_url": "https://legislature.maine.gov/statutes/13/title13sec1552.html",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
           "concordance": false,
           "statuts": false,
@@ -2887,12 +3559,12 @@
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://www.ncleg.gov/",
+      "source_url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_54.html",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
           "concordance": false,
           "statuts": false,
@@ -2950,12 +3622,12 @@
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://www.gencourt.state.nh.us/",
+      "source_url": "https://gc.nh.gov/rsa/html/XXVII/301-A/301-A-2.htm",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
           "concordance": false,
           "statuts": false,
@@ -3076,12 +3748,12 @@
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "http://www.oklegislature.gov/",
+      "source_url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=66818",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
           "concordance": false,
           "statuts": false,
@@ -3160,12 +3832,12 @@
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://www.rilegislature.gov/",
+      "source_url": "https://webserver.rilegislature.gov/Statutes/TITLE7/7-6.2/7-6.2-3.htm",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
           "concordance": false,
           "statuts": false,
@@ -3181,12 +3853,12 @@
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://www.scstatehouse.gov/",
+      "source_url": "https://www.scstatehouse.gov/code/t33c045.php",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
           "concordance": false,
           "statuts": false,
@@ -3244,15 +3916,15 @@
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://capitol.texas.gov/",
+      "source_url": "https://statutes.capitol.texas.gov/Docs/BO/htm/BO.251.htm",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
-          "concordance": false,
-          "statuts": false,
+          "concordance": true,
+          "statuts": true,
           "intent_map": false,
           "form_options": true
         }
@@ -3286,12 +3958,12 @@
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://lis.virginia.gov/",
+      "source_url": "https://law.lis.virginia.gov/vacodefull/title13.1/chapter3/",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
           "concordance": false,
           "statuts": false,
@@ -3307,12 +3979,12 @@
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://legislature.vermont.gov/",
+      "source_url": "https://legislature.vermont.gov/statutes/section/11/007/00981",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
           "concordance": false,
           "statuts": false,
@@ -3370,12 +4042,12 @@
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://www.wvlegislature.gov/",
+      "source_url": "https://code.wvlegislature.gov/19-4-6/",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
           "concordance": false,
           "statuts": false,
@@ -3434,6 +4106,27 @@
       "last_verified": null,
       "maintainer_status": "maintained",
       "source_url": "https://congbao.chinhphu.vn/van-ban/luat-so-17-2023-qh15-39829.htm",
+      "readiness": "ready",
+      "depth_signal": {
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
+        "signals": {
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
+          "form_options": true
+        }
+      },
+      "repository": "mutua-jurisdictions"
+    },
+    {
+      "id": "vu",
+      "grade": "peer",
+      "status": "active",
+      "last_verified": null,
+      "maintainer_status": "maintained",
+      "source_url": "https://cooperative.gov.vu/images/docs/152%20Co-operative%20Societies%20Act%20consolided.pdf",
       "readiness": "ready",
       "depth_signal": {
         "label": "enriched",
