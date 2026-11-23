@@ -1,7 +1,7 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-16T09:07:57+00:00",
-  "source_commit": "8552635307e69801355eaa94aed12dabc37c69a8",
+  "generated_at": "2026-11-23T10:26:12+00:00",
+  "source_commit": "668ffb770282169b6165761d5218c06c44f5b1ad",
   "bots": [
     {
       "id": "bot-automerge-structural",
@@ -12,6 +12,16 @@
       "repository": "mutua-ops",
       "review_required": false,
       "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/bot-automerge-structural.yml"
+    },
+    {
+      "id": "ci-en-echec",
+      "file": ".github/workflows/ci-en-echec.yml",
+      "status": "unknown",
+      "last_run": null,
+      "duration": null,
+      "repository": "mutua-ops",
+      "review_required": false,
+      "logs_url": "https://github.com/azdak919/mutua-ops/actions/workflows/ci-en-echec.yml"
     },
     {
       "id": "dco",
