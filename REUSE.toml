@@ -3,7 +3,7 @@ SPDX-PackageName = "mutua"
 SPDX-PackageDownloadLocation = "https://github.com/azdak919/mutua"
 
 [[annotations]]
-path = ["*.html", "assets/**/*.css", "assets/**/*.js", "tests/**", "scripts/**", "package.json", "package-lock.json", ".github/**", ".gitignore", "spec/schemas/**", "spec/00_CORE/*.json", "ecosystem.yaml"]
+path = ["*.html", "assets/**/*.css", "assets/**/*.js", "tests/**", "scripts/**", "package.json", "package-lock.json", ".github/**", ".gitignore", "spec/schemas/**", "spec/00_CORE/*.json", "ecosystem.yaml", "_config.yml"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 Charles Tison"
 SPDX-License-Identifier = "Apache-2.0"
