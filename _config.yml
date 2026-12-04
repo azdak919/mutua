@@ -1,0 +1,22 @@
+# GitHub Pages (Jekyll) publie la racine du dépôt.
+# exclude remplace la liste par défaut : les entrées d’origine sont répétées.
+exclude:
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  # Fichiers de travail : restent dans le dépôt, jamais sur le site.
+  - AGENTS.md
+  - CHANTIERS.md
+  - RELICENSING-AUDIT.md
+  - docs/
+  - scripts/
+  - tests/
+  - package.json
+  - package-lock.json
