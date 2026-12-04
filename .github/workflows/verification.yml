@@ -76,6 +76,9 @@ jobs:
       - name: Liens de la vitrine
         run: node tests/links.mjs
 
+      - name: Fichiers internes hors du site Pages
+        run: node tests/no-public-internal-files.mjs
+
       - name: CI smoke (hub)
         env:
           MUTUA_TEST_BASE: http://127.0.0.1:${{ env.CI_PORT }}
