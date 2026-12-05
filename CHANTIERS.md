@@ -12,6 +12,7 @@ Fichier de passation entre IA (Claude Code, Codex, Cursor, OpenCode…). Détail
 - Suisse et Portugal : verts sur la carte (loi propre, statuts testés) — https://github.com/azdak919/mutua-jurisdictions/issues/921
 - [Carte des territoires : subdivisions (Pakistan, Royaume-Uni… ; Espagne : 17 communautés disponibles)](https://github.com/azdak919/mutua/issues/352)
 - [Équateur : disponible sur la carte (en cours)](https://github.com/azdak919/mutua/issues/353)
+- [Québec PL 111 : schéma de gouvernance (CIC, sans but lucratif, sous-groupes d'utilisateurs, sièges par catégorie)](https://github.com/azdak919/mutua-jurisdictions/issues/949)
 - [Europe : SCE disponible (siège DE, ES, NL) ; lois nationales DE (GenG), NL (BW 2:3), ES (Ley 27/1999), IT (Codice civile) disponibles](https://github.com/azdak919/mutua/issues/354)
 
 ## Règles de travail (obligatoires pour toute IA)
