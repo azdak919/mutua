@@ -82,7 +82,21 @@
         "sector": { "type": "string" },
         "theme": { "type": "string" },
         "registeredOfficeCity": { "type": "string" },
-        "coopTypeLocalId": { "type": "string" }
+        "coopTypeLocalId": { "type": "string" },
+        "communityInterest": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["enabled"],
+          "description": "Operated in the interest of a named community (e.g. Québec C-67.2 art. 3 al. 2, 9 par. 4° and 16.1, acronym CIC). Only meaningful where the jurisdiction pack allows it.",
+          "properties": {
+            "enabled": { "type": "boolean" },
+            "collectivity": { "type": "string", "description": "The community served, as written in the articles" }
+          }
+        },
+        "nonProfit": {
+          "type": "boolean",
+          "description": "Declared non-profit: no patronage returns and no interest on preferred shares where the pack forbids them (e.g. Québec art. 148 al. 1)."
+        }
       }
     },
     "Mission": {
@@ -109,6 +123,11 @@
         "voting": { "type": "boolean", "default": true },
         "countsInQuorum": { "type": "boolean", "default": true },
         "patronageEligible": { "type": "boolean" },
+        "subgroup": {
+          "type": "string",
+          "enum": ["producer", "consumer"],
+          "description": "User members only: distinct user groups where the law requires them (e.g. Québec solidarity co-operatives, art. 226.1 par. 1° and 226.6)."
+        },
         "source": { "type": "string" },
         "normative_level": { "type": "string" }
       }
@@ -128,6 +147,24 @@
         "sizeMin": { "type": "integer", "minimum": 1 },
         "sizeMax": { "type": "integer", "minimum": 1 },
         "sizeTarget": { "type": "integer", "minimum": 1 },
+        "seatAllocation": {
+          "type": "array",
+          "description": "Seats reserved per member class or for external persons. Packs may cap some classes (e.g. Québec: support members and external directors at most one third, art. 226.6 al. 3).",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["seats"],
+            "properties": {
+              "memberClassId": { "type": "string" },
+              "kind": { "type": "string", "enum": ["member_class", "external"], "default": "member_class" },
+              "seats": { "type": "integer", "minimum": 0 }
+            }
+          }
+        },
+        "boardCommittee": {
+          "type": "boolean",
+          "description": "Committee of the board; the board's composition rules may apply (e.g. Québec art. 108.1 al. 2)."
+        },
         "independentFrom": {
           "type": "array",
           "items": { "type": "string" },
