@@ -79,6 +79,9 @@ jobs:
       - name: Fichiers internes hors du site Pages
         run: node tests/no-public-internal-files.mjs
 
+      - name: Schéma de gouvernance (exemple Québec CIC, PL 111)
+        run: node tests/governance-schema.mjs
+
       - name: CI smoke (hub)
         env:
           MUTUA_TEST_BASE: http://127.0.0.1:${{ env.CI_PORT }}
