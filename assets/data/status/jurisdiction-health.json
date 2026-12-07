@@ -1,8 +1,8 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-07T11:07:07+00:00",
+  "generated_at": "2026-12-07T15:25:45+00:00",
   "source": "mutua-jurisdictions/registry/registry.json",
-  "source_commit": "26b8ea746972a9b62b8b2a5b5169c2326f69bde6",
+  "source_commit": "ff5351f388ffb9394cfdc661dcb8c01df08bc3d4",
   "items": [
     {
       "id": "ar",
@@ -1751,7 +1751,7 @@
       "id": "hu",
       "grade": "peer",
       "status": "active",
-      "last_verified": null,
+      "last_verified": "2026-12-07",
       "maintainer_status": "maintained",
       "source_url": "https://njt.hu/jogszabaly/2013-5-00-00",
       "readiness": "ready",
