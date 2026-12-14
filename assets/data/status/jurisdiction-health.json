@@ -1,8 +1,8 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-07T15:25:45+00:00",
+  "generated_at": "2026-12-14T16:58:52+00:00",
   "source": "mutua-jurisdictions/registry/registry.json",
-  "source_commit": "ff5351f388ffb9394cfdc661dcb8c01df08bc3d4",
+  "source_commit": "443df6711c13874ccf222c32a07c11da9fbb7381",
   "items": [
     {
       "id": "ar",
@@ -2108,18 +2108,18 @@
       "id": "lt",
       "grade": "peer",
       "status": "active",
-      "last_verified": null,
+      "last_verified": "2026-12-14",
       "maintainer_status": "maintained",
-      "source_url": "https://e-seimas.lrs.lt/",
+      "source_url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.5474",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
-          "concordance": false,
-          "statuts": false,
-          "intent_map": false,
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
           "form_options": true
         }
       },
