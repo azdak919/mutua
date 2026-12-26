@@ -68,14 +68,19 @@
   }
   // « 2 provinces sur 8 disponibles » : pour les pays découpés en territoires.
   function subSummary(shape) {
-    if (!shape.s) return '';
+    if (!shape.c) return '';
     var seen = {}, ready = 0, total = 0;
     shapes.forEach(function (x) {
-      if (x.c !== shape.c || !x.s || seen[x.s]) return;
+      // « ~ » : morceau de carte sans fiche propre (ex. territoire de la baie de Jervis), hors décompte.
+      if (x.c !== shape.c || !x.s || /~$/.test(x.s) || seen[x.s]) return;
       seen[x.s] = 1; total += 1;
       if (shapeStatus(x) === 'ready') ready += 1;
     });
     if (total < 2) return '';
+    // Fiche pays (forme sans code de subdivision) : « N régions sur M prêtes ».
+    if (!shape.s) {
+      return T(ready + ' of ' + total + ' regions ready', ready + (ready > 1 ? ' régions' : ' région') + ' sur ' + total + ' ' + (ready > 1 ? 'prêtes' : 'prête'));
+    }
     return T(ready + ' of ' + total + ' regions available', ready + (ready > 1 ? ' territoires' : ' territoire') + ' sur ' + total + (ready > 1 ? ' disponibles' : ' disponible'));
   }
   function labelOf(shape) {
@@ -238,7 +243,16 @@
       var targets = sh ? [sh] : shapes.filter(function (s) { return e ? s.c === e.country : norm(countryName(s.c, s.n)).indexOf(q) === 0; });
       if (!targets.length) return;
       flyTo(targets.map(function (s) { return s.el; }));
-      if (sh) openPanel(sh, sh.el);
+      // Recherche du nom d'un pays découpé en régions (États-Unis, Inde…) : ouvrir la fiche pays.
+      var cc = e && e.country;
+      var byCountryName = cc && [countryName(cc), cc].some(function (n) { return norm(n) === q; });
+      var countryHasSubs = cc && shapes.some(function (s) { return s.c === cc && s.s; });
+      if (byCountryName && countryHasSubs && targets.length) {
+        var first = shapes.find(function (s) { return s.c === cc; }) || targets[0];
+        openPanel({ c: cc, n: countryName(cc, first.n) }, first.el);
+        targets.forEach(function (s) { s.el.classList.add('is-selected'); });
+      }
+      else if (sh) openPanel(sh, sh.el);
       else if (e && e.country) {
         var all = targets[0];
         openPanel({ c: all.c, n: countryName(all.c, all.n) }, all.el);
