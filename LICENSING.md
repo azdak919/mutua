@@ -1,6 +1,6 @@
 # Licences de Mutua
 
-**Titulaire :** azdak919
+**Titulaire :** Charles Tison
 
 Mutua utilise trois licences, partout dans l'écosystème :
 

@@ -1,70 +1,88 @@
 # Mutua
 
-**Des coopératives claires, sous la loi de leur lieu.**  
-*Clarté collective.*
+**Des coopératives claires, sous la loi de leur lieu.**
 
-Mutua est l’infrastructure ouverte qui aide à concevoir une coopérative sous la loi de son lieu, avec des règles cohérentes, une maturité honnête et une résistance à la capture.
+Mutua est une infrastructure ouverte qui aide à concevoir une coopérative sous la loi de son territoire, avec des règles cohérentes, un état de maturité transparent et une gouvernance résistante à la capture.
 
-## Fonctionnalités (v1.0.0)
+- **Site principal :** <https://azdak919.github.io/mutua/>
+- **Mutua Studio :** <https://azdak919.github.io/mutua-studio/>
+- **Tableau de bord technique :** [`forge.html`](./forge.html)
+- **Statut public :** [`status.html`](./status.html)
 
-- **155 territoires** dans l'Atlas, dont les 17 communautés autonomes espagnoles et les provinces, États et Länder qui ont leur propre loi ; chacun affiche « Prêt » ou « En test ». Seul `<J>/publication.json` masque un territoire.
-- **Questionnaire d'orientation** : 6 à 10 questions, recommande le type de coop permis par la loi locale.
-- **Interface multilingue** : s'ouvre dans la langue de la juridiction ; 38 langues, droite à gauche pour l'arabe et l'hébreu ; anglais et français en option.
-- **Documents dans la langue de la juridiction** (fr, en, es, de, it, nl, pt ; d'autres suivent), annexes en français et en anglais en option.
-- **Avis juridique unique en page 2**, dans la langue de la juridiction, puis en français, puis en anglais.
-- **Minimums légaux** (convocation, quorum, conseil) et **fondateurs nommés** avec signatures.
-- **Lois archivées article par article**, avec la source et le lien officiel.
-- **Audit PDF automatique** de toutes les juridictions en CI.
-- **Basecoat + Tailwind CSS v4**.
-- Auteur : **Charles Tison** <charles@tison.pro>. Historique : [CHANGELOG.md](./CHANGELOG.md).
+## Aperçu (v1.0.0)
 
-## Start here
+- **155 territoires dans l’Atlas** (dont les 17 communautés autonomes espagnoles ainsi que les provinces, États et Länder dotés de leur propre loi) ; chaque territoire affiche honnêtement son état (« Prêt » ou « En test ») et seul `<J>/publication.json` peut le masquer.
+- **Questionnaire d’orientation :** 6 à 10 questions qui recommandent le type de coopérative permis par la loi locale.
+- **Interface multilingue :** ouverture dans la langue de la juridiction (38 langues, sens droite à gauche pris en charge pour l’arabe et l’hébreu), avec français et anglais en option.
+- **Documents juridiques cohérents :** rédigés dans la langue de la juridiction, minimums légaux vérifiés (convocation, quorum, conseil), fondateurs nommés avec signatures et avis juridique unique en page 2.
+- **Lois archivées article par article**, avec la source et le lien officiel, et audit PDF automatique en intégration continue.
+- **Interface :** Basecoat et Tailwind CSS v4.
 
-| Step | Link |
-|------|------|
-| Constitution | [`SOUL.md`](./SOUL.md) |
-| Licensing | [`LICENSING.md`](./LICENSING.md) |
-| Stewardship | [`MUTUA-STEWARDSHIP-COVENANT.md`](./MUTUA-STEWARDSHIP-COVENANT.md) |
-| Stewards / succession | [`STEWARDS.md`](./STEWARDS.md) |
-| Governance | [`GOVERNANCE.md`](./GOVERNANCE.md) |
-| Focus group protocol | [`docs/FOCUS-GROUP-PROTOCOL.md`](./docs/FOCUS-GROUP-PROTOCOL.md) |
-| Atlas | [`territoires.html`](./territoires.html) — voir [`docs/atlas.md`](./docs/atlas.md) |
-| Studio | https://azdak919.github.io/mutua-studio/ |
-| Statut public | [`status.html`](./status.html) |
-| Dashboard technique | [`forge.html`](./forge.html) |
+Historique des versions : [`CHANGELOG.md`](./CHANGELOG.md).
 
-## Ecosystem
+## Points d’entrée
 
-| Product | Repository |
-|---------|------------|
-| **Mutua** (hub) | this repo |
-| **Mutua Standard** | [mutua-spec](https://github.com/azdak919/mutua-spec) |
-| **Mutua Atlas** | registry in [mutua-jurisdictions](https://github.com/azdak919/mutua-jurisdictions) + [atlas.html](./atlas.html) |
-| **Mutua Studio** | [mutua-studio](https://github.com/azdak919/mutua-studio) |
-| **Mutua Forge** | [mutua-ops](https://github.com/azdak919/mutua-ops) |
+| Document ou page | Lien |
+| --- | --- |
+| Principes fondateurs | [`SOUL.md`](./SOUL.md) |
+| Matrice des licences | [`LICENSING.md`](./LICENSING.md) |
+| Pacte d’intendance | [`MUTUA-STEWARDSHIP-COVENANT.md`](./MUTUA-STEWARDSHIP-COVENANT.md) |
+| Intendants et succession | [`STEWARDS.md`](./STEWARDS.md) |
+| Gouvernance | [`GOVERNANCE.md`](./GOVERNANCE.md) |
+| Protocole de groupes de discussion | [`docs/FOCUS-GROUP-PROTOCOL.md`](./docs/FOCUS-GROUP-PROTOCOL.md) |
+| Atlas des territoires | [`territoires.html`](./territoires.html) et [`atlas.html`](./atlas.html) — voir [`docs/atlas.md`](./docs/atlas.md) |
 
-See [ECOSYSTEM.md](./ECOSYSTEM.md).
+## Écosystème
 
-## Local et tests
+| Projet | Dépôt |
+| --- | --- |
+| **Mutua** (portail, Atlas et système de design canonique) | ce dépôt |
+| **Mutua Standard** | [`mutua-spec`](https://github.com/azdak919/mutua-spec) |
+| **Mutua Jurisdictions** (règles juridiques locales et registre) | [`mutua-jurisdictions`](https://github.com/azdak919/mutua-jurisdictions) |
+| **Mutua Studio** (parcours fondateur et compilateur) | [`mutua-studio`](https://github.com/azdak919/mutua-studio) |
+| **Mutua Forge** (projections et outillage) | [`mutua-ops`](https://github.com/azdak919/mutua-ops) |
+
+Détails dans [`ECOSYSTEM.md`](./ECOSYSTEM.md).
+
+## Démarrage local et tests
 
 ```bash
-python3 -m http.server 8080 --directory ..
-# ouvrir http://localhost:8080/work/
-npm install
+git clone https://github.com/azdak919/mutua.git
+cd mutua
+npm ci
 npm test
-npm run test:visual
 ```
 
-Ce dépôt possède le Hub, Atlas et le design system canonique. Les projections sûres sont générées par `mutua-ops`; les règles juridiques restent dans `mutua-jurisdictions`. Responsabilité et contact : owner `azdak919`, processus dans [CONTRIBUTING.md](./CONTRIBUTING.md).
+Pour afficher le site localement :
 
-## License and reuse
+```bash
+python3 -m http.server 8080
+# Ouvrir http://localhost:8080/
+```
 
-See [`LICENSING.md`](./LICENSING.md). Site code: Apache-2.0. Hub content: CC-BY-4.0. Charter and statute templates and generated documents: CC-BY-SA-4.0. Trademarks: [`TRADEMARKS.md`](./TRADEMARKS.md). Studio outputs: [`OUTPUTS.md`](./OUTPUTS.md).
+Autres commandes utiles définies dans `package.json` :
 
-## Contributing
+- `npm run build:css` : reconstruit la feuille de style Tailwind.
+- `npm run build:hub-index` : régénère l’index du portail.
+- `npm run test:visual` : lance les vérifications visuelles.
 
-See [CONTRIBUTING.md](./CONTRIBUTING.md). DCO sign-off required on commits.
+Ce dépôt héberge le portail, l’Atlas et le système de design canonique. Les projections dérivées sont générées par `mutua-ops` et les règles juridiques restent dans `mutua-jurisdictions`.
+
+## Contribution
+
+Voir [`CONTRIBUTING.md`](./CONTRIBUTING.md). Tous les commits exigent une signature DCO (`git commit -s`).
+
+## Licence et réutilisation
+
+| Contenu | Licence | Référence |
+| --- | --- | --- |
+| Code du site, scripts, schémas et tests | Apache-2.0 | [`LICENSE`](./LICENSE) |
+| Contenu éditorial du portail et documentation | CC-BY-4.0 | [`LICENSES/CC-BY-4.0.txt`](./LICENSES/CC-BY-4.0.txt) |
+| Modèles de charte, statuts et documents générés | CC-BY-SA-4.0 | [`OUTPUTS.md`](./OUTPUTS.md) |
+| Nom, logo et badges officiels | Droits réservés | [`TRADEMARKS.md`](./TRADEMARKS.md) |
+
+Matrice complète de l’écosystème : [`LICENSING.md`](./LICENSING.md).
 
 ## Auteur
 
-Mutua est une œuvre de **Charles Tison** (© 2026). Le dépôt est hébergé par le compte GitHub `azdak919`. Coordonnées : [charles@tison.pro](mailto:charles@tison.pro) (voir `AUTHORS`).
+Mutua est une œuvre de **Charles Tison** (© 2026). Le dépôt est hébergé sur le compte GitHub `azdak919`. Coordonnées : [charles@tison.pro](mailto:charles@tison.pro) (voir [`AUTHORS`](./AUTHORS)).
