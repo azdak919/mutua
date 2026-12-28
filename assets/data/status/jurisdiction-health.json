@@ -1,8 +1,8 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-28T09:27:58+00:00",
+  "generated_at": "2026-12-28T17:28:05+00:00",
   "source": "mutua-jurisdictions/registry/registry.json",
-  "source_commit": "4f79feaed1eafc21a5cc7d8e40a4c226942174b9",
+  "source_commit": "47b49d4ed0604bb76b22b3d547e4c40682cc9468",
   "items": [
     {
       "id": "ar",
@@ -2864,18 +2864,18 @@
       "id": "th",
       "grade": "peer",
       "status": "active",
-      "last_verified": null,
+      "last_verified": "2026-12-28",
       "maintainer_status": "maintained",
-      "source_url": "https://www.moac.go.th/law_agri-files-391991791823",
+      "source_url": "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/VlFkZG96TWJlM1QvaG9iSjBRRFBOdz09",
       "readiness": "ready",
       "depth_signal": {
-        "label": "base",
-        "label_fr": "structure de base",
-        "label_en": "base structure",
+        "label": "enriched",
+        "label_fr": "données locales enrichies",
+        "label_en": "locally enriched data",
         "signals": {
-          "concordance": false,
-          "statuts": false,
-          "intent_map": false,
+          "concordance": true,
+          "statuts": true,
+          "intent_map": true,
           "form_options": true
         }
       },
