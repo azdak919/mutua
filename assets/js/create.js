@@ -53,7 +53,7 @@
       var enabled = !!select.value;
       start.setAttribute('aria-disabled', String(!enabled));
       start.href = enabled
-        ? 'https://azdak919.github.io/mutua-studio/web/generate.html?jur=' + encodeURIComponent(select.value)
+        ? 'https://mutua-studio.le-radar.ca/web/generate.html?jur=' + encodeURIComponent(select.value)
         : '#';
       if (enabled && help) {
         var opt = select.options[select.selectedIndex];

@@ -150,7 +150,7 @@
     var name = localName(entry);
     var law = window.MutuaPlaces ? MutuaPlaces.law(entry, ui) : entry.law_name;
     var country = localCountry(entry);
-    var studio = 'https://azdak919.github.io/mutua-studio/web/generate.html?jur=' + encodeURIComponent(entry.id);
+    var studio = 'https://mutua-studio.le-radar.ca/web/generate.html?jur=' + encodeURIComponent(entry.id);
     var src = entry.source_url || '';
     var soon = entry.publication && entry.publication.visible_in_studio === false;
     document.title = name + ' — Mutua';

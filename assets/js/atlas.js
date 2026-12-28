@@ -68,7 +68,7 @@
     } catch (_) { return code; }
   }
   function studioUrl(entry) {
-    return 'https://azdak919.github.io/mutua-studio/web/generate.html?jur=' + encodeURIComponent(entry.id);
+    return 'https://mutua-studio.le-radar.ca/web/generate.html?jur=' + encodeURIComponent(entry.id);
   }
   function depthLabel(entry) {
     var ds = (entry.pack && entry.pack.depth_signal) || entry.depthSignal || {};
