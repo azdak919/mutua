@@ -178,7 +178,7 @@
         return '<li><div class="tm-row"><a class="tm-name" href="jurisdiction.html?id=' + encodeURIComponent(e.id) + '">' + esc(name(e)) + '</a>' +
           '<span class="tm-pill" data-s="' + s + '">' + esc(STATUS[s]()) + '</span></div>' +
           (law(e) ? '<p class="tm-muted">' + esc(law(e)) + '</p>' : '') +
-          '<div class="tm-actions"><a class="btn h-9 px-4" href="https://azdak919.github.io/mutua-studio/web/generate.html?jur=' + encodeURIComponent(e.id) + (e === sce && !shape.s && SCE_SEATS.indexOf(shape.c) >= 0 ? '&seat=' + shape.c : '') + '">' + esc(T('Start my bylaws', 'Commencer mes statuts')) + '</a>' +
+          '<div class="tm-actions"><a class="btn h-9 px-4" href="https://mutua-studio.le-radar.ca/web/generate.html?jur=' + encodeURIComponent(e.id) + (e === sce && !shape.s && SCE_SEATS.indexOf(shape.c) >= 0 ? '&seat=' + shape.c : '') + '">' + esc(T('Start my bylaws', 'Commencer mes statuts')) + '</a>' +
           '<a class="btn h-9 px-3" data-variant="ghost" href="jurisdiction.html?id=' + encodeURIComponent(e.id) + '">' + esc(T('Details', 'Fiche')) + '</a>' +
           (src ? '<a class="btn h-9 px-3" data-variant="ghost" rel="noopener" target="_blank" href="' + esc(src) + '">' + esc(T('Source', 'Source')) + ' ↗</a>' : '') +
           '</div></li>';

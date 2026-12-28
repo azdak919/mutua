@@ -4,8 +4,8 @@
 
 Mutua est une infrastructure ouverte qui aide à concevoir une coopérative sous la loi de son territoire, avec des règles cohérentes, un état de maturité transparent et une gouvernance résistante à la capture.
 
-- **Site principal :** <https://azdak919.github.io/mutua/>
-- **Mutua Studio :** <https://azdak919.github.io/mutua-studio/>
+- **Site principal :** <https://mutua.le-radar.ca/>
+- **Mutua Studio :** <https://mutua-studio.le-radar.ca/>
 - **Tableau de bord technique :** [`forge.html`](./forge.html)
 - **Statut public :** [`status.html`](./status.html)
 

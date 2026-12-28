@@ -6,6 +6,9 @@ repos:
   studio: mutua-studio
   ops: mutua-ops
 pages_base: "https://azdak919.github.io"
+pages_urls:
+  hub: "https://mutua.le-radar.ca/"
+  studio: "https://mutua-studio.le-radar.ca/"
 canonical_soul: "https://github.com/azdak919/mutua/blob/main/SOUL.md"
 products:
   - Mutua
