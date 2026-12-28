@@ -1,8 +1,8 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-21T08:31:43+00:00",
+  "generated_at": "2026-12-28T09:27:58+00:00",
   "source": "mutua-jurisdictions/registry/registry.json",
-  "source_commit": "71d61ddcbdb2039cb7ef11f789b04e32c291a9c0",
+  "source_commit": "4f79feaed1eafc21a5cc7d8e40a4c226942174b9",
   "items": [
     {
       "id": "ar",
@@ -1018,7 +1018,7 @@
       "status": "active",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "source_url": "https://www.seps.gob.ec/wp-content/uploads/LEY-ORGANICA-DE-ECONOMIA-POPULAR-Y-SOLIDARIA-1.pdf",
+      "source_url": "https://www.seps.gob.ec/wp-content/uploads/LEY-ORGANICA-DE-ECONOMIA-POPULAR-Y-SOLIDARIA-2.pdf",
       "readiness": "ready",
       "depth_signal": {
         "label": "enriched",
