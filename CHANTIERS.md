@@ -16,7 +16,7 @@ Fichier de passation entre IA (Claude Code, Codex, Cursor, OpenCode…). Détail
 - [Europe : SCE disponible (siège DE, ES, NL) ; lois nationales DE (GenG), NL (BW 2:3), ES (Ley 27/1999), IT (Codice civile) disponibles](https://github.com/azdak919/mutua/issues/354)
 
 ## Règles de travail (obligatoires pour toute IA)
-- Commits signés `Azdak <azdak-qc@proton.me>` avec `git commit -s`.
+- Commits signés `Charles Tison <charles@tison.pro>` avec `git commit -s`.
 - Ajouter les fichiers un par un ; jamais `git add -A` ni `git add .`.
 - Aucun force-push, aucune réécriture d'historique.
 - Ne jamais fusionner si la CI est rouge.
